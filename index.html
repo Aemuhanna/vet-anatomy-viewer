@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vet Anatomy 3D viewer</title>
+<meta name="claude:search" content="A 3D anatomy viewer for a veterinary teaching app: turn and zoom a dog, a dromedary camel and their detailed hearts, show or hide skin, muscles, bones and organs, and click any structure to read its name, Latin term and article. The hearts can be cut open with a slider. Dark green toolbar over a light 3D stage, like a museum specimen viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--green:#0d5c3b;--green2:#0a4a2f;--gold:#c9a340;--ink:light-dark(#1b1f1c,#eef0ec);--paper:light-dark(#ffffff,#16201b);--line:light-dark(#d9dcd6,#2c3a33);--muted:light-dark(#5b645e,#a9b3ac);--stage:light-dark(#ebe8e1,#202824)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--stage);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+button,input{font:inherit}
+button{cursor:pointer;border:0;border-radius:8px;min-height:44px;padding:0 16px;font-weight:600}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{background:var(--green);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:8px max(16px,2vw)}
+header h1{font-size:19px;margin:0;font-weight:700;white-space:nowrap}
+header h1 span{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+nav button,.tool{background:var(--green2);color:#fff}
+nav button[aria-pressed=true]{background:var(--gold);color:#1b1f1c}
+.tools{display:flex;gap:6px;flex-wrap:wrap}
+main{position:relative;overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+.panel{position:absolute;background:var(--paper);color:var(--ink);border-radius:12px;box-shadow:0 6px 24px #0003}
+#bar{left:50%;bottom:16px;transform:translateX(-50%);display:flex;flex-wrap:wrap;gap:6px;padding:8px;justify-content:center;max-width:calc(100% - 32px)}
+#bar button{background:var(--green);color:#fff;min-width:96px}
+#bar button[aria-pressed=false]{background:#59625d;color:#e6e9e4}
+#bar label{display:flex;align-items:center;gap:8px;padding:0 8px;font-weight:600}
+#bar input[type=range]{width:min(260px,40vw);accent-color:var(--gold);height:44px}
+#bar .gold{background:var(--gold);color:#1b1f1c}
+#card{left:16px;bottom:96px;width:min(420px,calc(100% - 32px));padding:16px 18px;border-top:5px solid var(--gold)}
+#card h2{margin:0;font-size:24px;line-height:1.15;color:var(--ink)}
+#card .lat{margin:4px 0 0;color:var(--muted)}
+#card .lat i{color:var(--ink)}
+#card p.sum{margin:10px 0 12px;max-height:9.5em;overflow:auto}
+#card .acts{display:flex;flex-wrap:wrap;gap:6px}
+#card .acts button{background:var(--green);color:#fff}
+#card .acts .gold{background:var(--gold);color:#1b1f1c}
+#card .acts .plain{background:transparent;color:var(--ink);border:1px solid var(--line)}
+aside{top:0;right:0;bottom:0;width:min(520px,100%);border-radius:0;overflow:auto;padding:20px 24px 40px;z-index:3}
+aside h2{font-size:30px;line-height:1.1;margin:8px 0 4px}
+aside h3{font-size:18px;margin:22px 0 4px;color:var(--green)}
+:root[data-theme=dark] aside h3{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) aside h3{color:var(--gold)}}
+aside p{margin:0 0 10px}
+aside .close{position:sticky;top:0;float:right;background:var(--green);color:#fff}
+aside .credit{margin-top:24px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+#list input{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-size:16px;margin:8px 0}
+#list details{border-bottom:1px solid var(--line)}
+#list summary{cursor:pointer;padding:10px 0;font-weight:600}
+#list ul{list-style:none;margin:0 0 8px;padding:0}
+#list li button{background:none;color:var(--ink);font-weight:400;text-align:left;width:100%;min-height:36px;padding:4px 8px;border-radius:6px}
+#list li button:hover{background:var(--stage)}
+#list li small{color:var(--muted)}
+#tag{position:absolute;left:16px;top:14px;padding:6px 12px;background:var(--gold);color:#1b1f1c;border-radius:8px;font-weight:700;font-size:14px}
+#load{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;font-weight:600;color:var(--muted)}
+#hint{position:absolute;left:16px;top:14px;font-size:14px;color:var(--muted)}
+#tag:not([hidden])~#hint{top:52px}
+[hidden]{display:none!important}
+@media(max-width:700px){#card{bottom:150px}header h1{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Vet Anatomy <span>3D</span></h1>
+  <nav id="models" aria-label="Model">
+    <button data-m="dog">Dog</button>
+    <button data-m="camel">Camel</button>
+    <button data-m="dog-heart">Dog heart</button>
+    <button data-m="camel-heart">Camel heart</button>
+  </nav>
+  <div class="tools">
+    <button class="tool" id="btnList">Structures</button>
+    <button class="tool" id="btnColour" aria-pressed="false">Atlas colours</button>
+    <button class="tool" id="btnReset">Reset</button>
+    <button class="tool" id="btnAbout">About</button>
+  </div>
+</header>
+<main id="stage">
+  <canvas id="view" aria-label="3D model. Drag to turn, scroll or pinch to zoom, right-drag to move, click a structure to name it."></canvas>
+  <div id="tag" hidden></div>
+  <div id="hint">Drag to turn · scroll to zoom · right-drag to move · click any structure</div>
+  <div id="load">Loading…</div>
+  <div id="bar" class="panel"></div>
+  <section id="card" class="panel" hidden aria-live="polite">
+    <h2 id="cName"></h2>
+    <p class="lat" id="cLat"></p>
+    <p class="sum" id="cSum"></p>
+    <div class="acts" id="cActs"></div>
+  </section>
+  <aside id="article" class="panel" hidden></aside>
+  <aside id="list" class="panel" hidden>
+    <button class="close" id="listClose">Close</button>
+    <h2>Structures</h2>
+    <input id="q" type="search" placeholder="Search by English or Latin name" aria-label="Search structures">
+    <div id="groups"></div>
+  </aside>
+  <aside id="about" class="panel" hidden>
+    <button class="close" data-close="about">Close</button>
+    <h2>About this viewer</h2>
+    <p>This is the 3D content of <b>Vet Anatomy AR</b>, an Android augmented-reality app for veterinary students, shown in the browser without the camera. It works like the app: choose an animal, show or hide its layers, click any structure for its name, Latin term and body system, read its article, view it alone, and look inside the heart.</p>
+    <h3>The models</h3>
+    <p><b>Dog</b> (237 structures): imported from the open-source Vet Atlas project and improved by the team. Vet Atlas content is licensed CC BY-SA 4.0, and some bone meshes CC BY-NC-SA. The dog's articles are from Vet Atlas.</p>
+    <p><b>Dromedary camel</b> (389 structures, preliminary): made by AI, based on real-life proportions and available textbooks. Its known errors are still being corrected, and its descriptions are still to be written.</p>
+    <p><b>Detailed hearts</b> (34 dog and 35 camel parts): made the same way, by AI from textbooks and published studies of the camel heart. Their articles were written for this project.</p>
+    <h3>Project</h3>
+    <p>Graduation project, College of Computer Sciences and Information Technology, King Faisal University: <i>An Augmented Reality System for Exploring Veterinary Anatomy</i>. By Zainab Alramadan and Rahmah Jawad, supervised by Dr. Ahad Shabib Alotaibi.</p>
+  </aside>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+{
+const MODELS = {
+  'dog': { label: 'Dog', kind: 'animal', heart: 'dog-heart', view: [1, 0.35, 0.75] },
+  'camel': { label: 'Dromedary camel', kind: 'animal', heart: 'camel-heart', tag: 'Preliminary model', view: [1, 0.3, 0.7] },
+  'dog-heart': { label: 'Dog heart', kind: 'heart', animal: 'dog' },
+  'camel-heart': { label: 'Camel heart', kind: 'heart', animal: 'camel' }
+};
+const LAYERS = ['Skin', 'Muscles', 'Bones', 'Organs'];
+const CUTS = ['Cut: facing you', 'Cut: 4 chambers', 'Cut: left side', 'Cut: across'];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Article bodies carry <i> and <b> for Latin terms; everything else is shown as text.
+const rich = s => esc(s).replace(/&lt;(\/?)(i|b|em|strong)&gt;/g, '<$1$2>');
+const rgb = v => Array.isArray(v) ? v.map(Number) : String(v).trim().split(/\s+/).map(Number);
+
+const canvas = $('view');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.localClippingEnabled = true;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 0.005, 100);
+scene.add(camera);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x6f675a, 0.62));
+const key = new THREE.DirectionalLight(0xffffff, 0.75); key.position.set(0.6, 1, 0.8); camera.add(key);
+const fill = new THREE.DirectionalLight(0xffffff, 0.25); fill.position.set(-1, -0.3, -0.5); camera.add(fill);
+const controls = new THREE.OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.dampingFactor = 0.12;
+
+const loader = new THREE.GLTFLoader();
+const cache = {};
+const clip = new THREE.Plane(new THREE.Vector3(0, 0, -1), 1e6);
+const gold = new THREE.Color(0xc9a340);
+let cur = null, sel = null, alone = false, atlas = false, cutMode = 1, cutAmount = 0;
+
+function resize() {
+  const r = $('stage').getBoundingClientRect();
+  renderer.setSize(r.width, r.height, false);
+  camera.aspect = r.width / Math.max(1, r.height); camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe($('stage'));
+
+function backFaceDarker(mat) {
+  // Exposed insides of the walls are drawn darker, as in the app's cutaway shader.
+  mat.onBeforeCompile = sh => {
+    sh.fragmentShader = sh.fragmentShader.replace('#include <dithering_fragment>',
+      '#include <dithering_fragment>\n if (!gl_FrontFacing) gl_FragColor.rgb *= 0.55;');
+  };
+}
+
+// Puts a GLB back together: 12-byte header, then the JSON chunk and the binary chunk, each 4-byte aligned.
+function rebuildGlb(json, b64) {
+  const pad = n => n + (4 - n % 4) % 4;
+  let text = JSON.stringify(json);
+  while (new TextEncoder().encode(text).length % 4) text += ' ';
+  const js = new TextEncoder().encode(text);
+  const raw = atob(b64), bin = new Uint8Array(pad(raw.length));
+  for (let i = 0; i < raw.length; i++) bin[i] = raw.charCodeAt(i);
+  const total = 12 + 8 + js.length + 8 + bin.length;
+  const out = new ArrayBuffer(total), v = new DataView(out), u = new Uint8Array(out);
+  v.setUint32(0, 0x46546C67, true); v.setUint32(4, 2, true); v.setUint32(8, total, true);
+  v.setUint32(12, js.length, true); v.setUint32(16, 0x4E4F534A, true); u.set(js, 20);
+  const at = 20 + js.length;
+  v.setUint32(at, bin.length, true); v.setUint32(at + 4, 0x004E4942, true); u.set(bin, at + 8);
+  return out;
+}
+
+async function load(id) {
+  if (cache[id]) return cache[id];
+  const info = MODELS[id];
+  $('load').hidden = false; $('load').textContent = 'Loading ' + info.label + '…';
+  const data = await (await fetch('models/' + id + '.json')).json();
+  // The mesh is a GLB stored as JSON ({gltf, bin}), read in pieces so the wait shows real progress.
+  // A host with a per-file size limit (GitHub's upload page) gets the file cut into
+  // <id>.model.part1.json, part2… instead; the bytes are joined back here.
+  let res = await fetch('models/' + id + '.model.json');
+  const split = !res.ok;
+  const parts = [];
+  let got = 0;
+  for (let n = 1; ; n++) {
+    if (split) {
+      res = await fetch('models/' + id + '.model.part' + n + '.json');
+      if (!res.ok) { if (n === 1) throw new Error(res.status); break; }
+    }
+    const reader = res.body.getReader();
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      parts.push(value); got += value.length;
+      $('load').textContent = 'Loading ' + info.label + ': ' + (got / 1048576).toFixed(1) + ' MB';
+    }
+    if (!split) break;
+  }
+  const pack = JSON.parse(await new Blob(parts).text());
+  const gltf = await new Promise((ok, fail) => loader.parse(rebuildGlb(pack.gltf, pack.bin), '', ok, fail));
+  const natural = {};
+  for (const n of data.natural || []) natural[n.key] = new THREE.Color().setRGB(...rgb(n.rgb)).convertSRGBToLinear();
+  const byName = {};
+  for (const p of data.parts) byName[THREE.PropertyBinding.sanitizeNodeName(p.name)] = p;
+  const meshes = [];
+  gltf.scene.traverse(o => {
+    if (!o.isMesh) return;
+    let n = o, part = null;
+    while (n && !(part = byName[n.name])) n = n.parent;
+    if (!part) return;
+    const k = (o.material.name || '').replace(/^M_/, '');
+    const mat = new THREE.MeshStandardMaterial({ color: natural[k] || new THREE.Color(0.7, 0.6, 0.55), roughness: 0.62, metalness: 0 });
+    if (info.kind === 'heart') { mat.side = THREE.DoubleSide; mat.clippingPlanes = [clip]; backFaceDarker(mat); }
+    mat.userData.natural = mat.color.clone();
+    mat.userData.atlas = part.atlas ? new THREE.Color().setRGB(...rgb(part.atlas)).convertSRGBToLinear() : mat.color.clone();
+    o.material = mat;
+    o.userData.part = part;
+    meshes.push(o);
+  });
+  const articles = {};
+  for (const a of data.articles || []) articles[a.id] = a;
+  const m = { id, info, data, root: gltf.scene, meshes, articles, layers: Object.fromEntries(LAYERS.map(l => [l, true])) };
+  if (info.kind === 'heart') {
+    const f = data.frame, v = a => new THREE.Vector3(-a[0], a[1], a[2]);
+    m.frame = { o: v(f.origin), x: v(f.x).normalize(), y: v(f.y).normalize(), z: v(f.z).normalize(), s: f.scale };
+    m.centre = m.frame.o.clone().addScaledVector(m.frame.x, 0.03 * f.scale).addScaledVector(m.frame.y, -0.15 * f.scale);
+  }
+  cache[id] = m;
+  return m;
+}
+
+function fit(m) {
+  const box = new THREE.Box3().setFromObject(m.root);
+  const c = box.getCenter(new THREE.Vector3()), size = box.getSize(new THREE.Vector3()).length();
+  // A heart opens facing its 4-chamber cut (the frame's z), the side the app removes.
+  const dir = m.frame ? m.frame.z.clone().addScaledVector(m.frame.y, 0.2).normalize() : new THREE.Vector3(...m.info.view).normalize();
+  const dist = size / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2)) * (m.frame ? 1.15 : 0.95);
+  controls.target.copy(c);
+  camera.position.copy(c).addScaledVector(dir, dist);
+  camera.near = size / 200; camera.far = size * 20; camera.updateProjectionMatrix();
+  controls.minDistance = size * 0.08; controls.maxDistance = size * 4;
+  controls.update();
+}
+
+async function show(id) {
+  for (const b of document.querySelectorAll('#models button')) b.setAttribute('aria-pressed', b.dataset.m === id);
+  let m;
+  try { m = await load(id); } catch (e) { $('load').textContent = 'Could not load ' + MODELS[id].label + '.'; return; }
+  if (cur) scene.remove(cur.root);
+  cur = m; scene.add(m.root);
+  $('load').hidden = true;
+  $('tag').hidden = !m.info.tag; $('tag').textContent = m.info.tag || '';
+  select(null); setAlone(false); applyColours();
+  if (m.info.kind === 'heart') { cutAmount = 0; } else { for (const l of LAYERS) m.layers[l] = true; applyLayers(); }
+  fit(m); drawBar(); fillList();
+  try { history.replaceState(null, '', '#' + id); } catch (e) {}
+}
+
+function drawBar() {
+  const bar = $('bar');
+  if (cur.info.kind === 'animal') {
+    bar.innerHTML = LAYERS.map(l => `<button data-l="${l}" aria-pressed="${cur.layers[l]}">${l}</button>`).join('');
+  } else {
+    bar.innerHTML = `<label>Cut <input id="cut" type="range" min="0" max="1" step="0.01" value="${cutAmount}" aria-label="Cut the heart open"></label>
+      <button id="cutDir">${CUTS[cutMode]}</button><button id="overview">Overview</button>
+      <button class="gold" id="exit" title="Back to the whole animal">Exit</button>`;
+  }
+}
+
+function applyLayers() {
+  for (const o of cur.meshes) {
+    const p = o.userData.part;
+    o.visible = (cur.info.kind === 'heart' || cur.layers[p.layer] !== false) && (!alone || p === sel);
+  }
+}
+function applyColours() {
+  for (const m of Object.values(cache)) for (const o of m.meshes) o.material.color.copy(atlas ? o.material.userData.atlas : o.material.userData.natural);
+}
+function setAlone(v) { alone = v && !!sel; if (cur) applyLayers(); }
+
+function select(part) {
+  sel = part;
+  if (!part) { $('card').hidden = true; alone = false; if (cur) applyLayers(); return; }
+  $('card').hidden = false;
+  $('cName').textContent = part.display || part.name;
+  $('cLat').innerHTML = (part.latin ? '<i>' + esc(part.latin) + '</i>' : '') + (part.group ? ' · ' + esc(part.group) : '');
+  $('cSum').textContent = part.summary || (cur.id === 'camel' ? 'The description of this structure is still to be written.' : '');
+  drawActs();
+}
+function drawActs() {
+  const p = sel, a = [];
+  if (articleOf(p)) a.push('<button class="gold" data-a="more">More</button>');
+  a.push(`<button data-a="alone">${alone ? 'Show all' : 'View alone'}</button>`);
+  if (cur.info.heart && /^heart$/i.test(p.name)) a.push('<button class="gold" data-a="inside">Look inside</button>');
+  a.push('<button class="plain" data-a="close">Close</button>');
+  $('cActs').innerHTML = a.join('');
+}
+const articleOf = p => p && (cur.articles[p.structure] || null);
+
+function openArticle(title, latin, sections, credit) {
+  const el = $('article');
+  el.innerHTML = '<button class="close" data-close="article">Close</button>' +
+    `<h2>${esc(title)}</h2>` + (latin ? `<p><i>${esc(latin)}</i></p>` : '') +
+    sections.map(s => (s.heading ? `<h3>${esc(s.heading)}</h3>` : '') +
+      String(s.body || '').split(/\n\s*\n/).map(t => `<p>${rich(t)}</p>`).join('')).join('') +
+    (credit ? `<p class="credit">${esc(credit)}</p>` : '');
+  el.hidden = false; el.scrollTop = 0;
+}
+
+// Clicks: a short press that barely moves picks a structure; anything else turns the model.
+let down = null;
+canvas.addEventListener('pointerdown', e => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; });
+canvas.addEventListener('pointerup', e => {
+  if (!down || !cur || e.button !== 0) return;
+  const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y), dt = performance.now() - down.t;
+  down = null;
+  if (moved > 6 || dt > 500) return;
+  const r = canvas.getBoundingClientRect();
+  const ray = new THREE.Raycaster();
+  ray.setFromCamera({ x: (e.clientX - r.left) / r.width * 2 - 1, y: -(e.clientY - r.top) / r.height * 2 + 1 }, camera);
+  const hits = ray.intersectObjects(cur.meshes.filter(o => o.visible), false);
+  const cutOn = cur.info.kind === 'heart' && cutAmount > 0.001;
+  const hit = hits.find(h => !cutOn || clip.distanceToPoint(h.point) >= 0);
+  if (hit) select(hit.object.userData.part); // a miss keeps the selection, as in the app
+});
+
+$('models').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.m); });
+$('bar').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.l) {
+    cur.layers[b.dataset.l] = !cur.layers[b.dataset.l];
+    if (sel && !cur.layers[sel.layer]) select(null);
+    applyLayers(); drawBar();
+  } else if (b.id === 'cutDir') { cutMode = (cutMode + 1) % CUTS.length; b.textContent = CUTS[cutMode]; }
+  else if (b.id === 'overview') openArticle(cur.info.label, '', [{ heading: 'Overview', body: cur.data.overview }], cur.data.credit);
+  else if (b.id === 'exit') show(cur.info.animal);
+});
+$('bar').addEventListener('input', e => { if (e.target.id === 'cut') cutAmount = +e.target.value; });
+$('cActs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const a = b.dataset.a;
+  if (a === 'more') { const x = articleOf(sel); openArticle(x.title || sel.display, sel.latin, x.sections || [], cur.data.credit); }
+  else if (a === 'alone') { setAlone(!alone); drawActs(); }
+  else if (a === 'inside') show(cur.info.heart);
+  else if (a === 'close') select(null);
+});
+document.addEventListener('click', e => { const c = e.target.closest('[data-close]'); if (c) $(c.dataset.close).hidden = true; });
+$('btnAbout').onclick = () => { $('about').hidden = false; };
+$('btnReset').onclick = () => { if (!cur) return; select(null); if (cur.info.kind === 'animal') { for (const l of LAYERS) cur.layers[l] = true; applyLayers(); } else cutAmount = 0; fit(cur); drawBar(); };
+$('btnColour').onclick = () => { atlas = !atlas; $('btnColour').setAttribute('aria-pressed', atlas); applyColours(); };
+$('btnList').onclick = () => { $('list').hidden = false; $('q').focus(); };
+$('listClose').onclick = () => { $('list').hidden = true; };
+addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  for (const id of ['article', 'list', 'about']) if (!$(id).hidden) { $(id).hidden = true; return; }
+  if (sel) select(null);
+});
+
+function fillList() {
+  const q = $('q').value.trim().toLowerCase();
+  const groups = {};
+  for (const p of cur.data.parts) {
+    if (q && !((p.display || '') + ' ' + (p.latin || '') + ' ' + p.name).toLowerCase().includes(q)) continue;
+    const g = (p.layer ? p.layer + ' · ' : '') + (p.group || 'Other');
+    (groups[g] = groups[g] || []).push(p);
+  }
+  const keys = Object.keys(groups).sort((a, b) => (LAYERS.indexOf(a.split(' · ')[0]) - LAYERS.indexOf(b.split(' · ')[0])) || a.localeCompare(b));
+  $('groups').innerHTML = keys.length ? keys.map(g => `<details${q ? ' open' : ''}><summary>${esc(g)} (${groups[g].length})</summary><ul>` +
+    groups[g].map(p => `<li><button data-p="${esc(p.name)}">${esc(p.display || p.name)}${p.latin ? ` <small><i>${esc(p.latin)}</i></small>` : ''}</button></li>`).join('') +
+    '</ul></details>').join('') : '<p>No structure matches.</p>';
+}
+$('q').addEventListener('input', fillList);
+$('groups').addEventListener('click', e => {
+  const b = e.target.closest('button[data-p]'); if (!b) return;
+  const p = cur.data.parts.find(x => x.name === b.dataset.p);
+  if (cur.info.kind === 'animal' && !cur.layers[p.layer]) { cur.layers[p.layer] = true; applyLayers(); drawBar(); }
+  select(p);
+  // A structure picked from the list may lie under other layers: show it alone ("Show all" undoes it).
+  setAlone(true); drawActs();
+  // Turn the camera to the structure so it can be found.
+  const box = new THREE.Box3();
+  for (const o of cur.meshes) if (o.userData.part === p) box.expandByObject(o);
+  if (!box.isEmpty()) {
+    const c = box.getCenter(new THREE.Vector3());
+    const off = camera.position.clone().sub(controls.target).normalize();
+    const d = Math.max(box.getSize(new THREE.Vector3()).length() * 2.2, controls.minDistance);
+    controls.target.copy(c); camera.position.copy(c).addScaledVector(off, d);
+  }
+  if (innerWidth < 900) $('list').hidden = true;
+});
+
+function updateCut() {
+  if (!cur || cur.info.kind !== 'heart') return;
+  if (cutAmount <= 0.001) { clip.set(new THREE.Vector3(0, 0, -1), 1e6); return; }
+  const f = cur.frame;
+  const n = [null, f.z, f.x, f.y][cutMode]?.clone() || camera.position.clone().sub(cur.centre).normalize();
+  const point = cur.centre.clone().addScaledVector(n, 1.05 * f.s * (1 - 2 * cutAmount));
+  // The app's plane normal points to the removed side; three.js removes the negative side.
+  clip.setFromNormalAndCoplanarPoint(n.clone().negate(), point);
+}
+
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  controls.update();
+  updateCut();
+  if (cur) {
+    const glow = sel ? 0.25 + 0.2 * Math.sin(clock.getElapsedTime() * 4) : 0;
+    for (const o of cur.meshes) o.material.emissive.copy(gold).multiplyScalar(o.userData.part === sel ? glow : 0);
+  }
+  renderer.render(scene, camera);
+});
+
+resize();
+const start = location.hash.slice(1);
+show(MODELS[start] ? start : 'dog');
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (MODELS[h] && (!cur || cur.id !== h)) show(h); });
+}
+</script>
+</body>
+</html>
