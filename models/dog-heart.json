@@ -1,0 +1,3274 @@
+{
+ "species": "Dog",
+ "natural": [
+  {
+   "key": "myocardium",
+   "rgb": [
+    0.55,
+    0.13,
+    0.13
+   ]
+  },
+  {
+   "key": "papillary",
+   "rgb": [
+    0.62,
+    0.18,
+    0.17
+   ]
+  },
+  {
+   "key": "fossa",
+   "rgb": [
+    0.72,
+    0.46,
+    0.42
+   ]
+  },
+  {
+   "key": "valve",
+   "rgb": [
+    0.93,
+    0.88,
+    0.76
+   ]
+  },
+  {
+   "key": "chordae",
+   "rgb": [
+    0.96,
+    0.93,
+    0.84
+   ]
+  },
+  {
+   "key": "fibrous",
+   "rgb": [
+    0.9,
+    0.89,
+    0.84
+   ]
+  },
+  {
+   "key": "oxygenated",
+   "rgb": [
+    0.8,
+    0.16,
+    0.15
+   ]
+  },
+  {
+   "key": "deoxygenated",
+   "rgb": [
+    0.26,
+    0.33,
+    0.7
+   ]
+  },
+  {
+   "key": "conduction",
+   "rgb": [
+    0.98,
+    0.82,
+    0.18
+   ]
+  },
+  {
+   "key": "bone",
+   "rgb": [
+    0.92,
+    0.88,
+    0.75
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name": "Aorta",
+   "display": "Aorta",
+   "latin": "Aorta ascendens, Arcus aortae, Aorta descendens",
+   "group": "Great vessels",
+   "summary": "The main artery of the body. It rises from the left ventricle, arches caudally over the heart base and runs back along the spine as the descending aorta.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Aorta",
+   "materials": [
+    "oxygenated"
+   ],
+   "atlas": [
+    0.85,
+    0.12,
+    0.12
+   ],
+   "anchors": [
+    -0.00502,
+    0.0525,
+    0.01078,
+    0.00789,
+    -0.01039,
+    0.02172,
+    0.01432,
+    0.02739,
+    0.03294,
+    0.00323,
+    0.01144,
+    0.02167,
+    -0.00699,
+    0.04009,
+    -0.00617,
+    -0.00096,
+    0.0353,
+    0.02147
+   ],
+   "systole": false
+  },
+  {
+   "name": "Pulmonary_trunk",
+   "display": "Pulmonary trunk and arteries",
+   "latin": "Truncus pulmonalis, Aa. pulmonales",
+   "group": "Great vessels",
+   "summary": "The wide artery carrying deoxygenated blood from the right ventricle to the lungs. It divides into the right and left pulmonary arteries.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Pulmonary_trunk",
+   "materials": [
+    "deoxygenated"
+   ],
+   "atlas": [
+    0.18,
+    0.3,
+    0.85
+   ],
+   "anchors": [
+    -0.02262,
+    0.02303,
+    0.03733,
+    0.0071,
+    -0.01307,
+    0.03589,
+    0.01209,
+    0.02755,
+    0.01446,
+    0.00381,
+    0.01417,
+    0.0374,
+    -0.00648,
+    0.02728,
+    0.02433,
+    -0.00339,
+    -0.00111,
+    0.04594
+   ],
+   "systole": false
+  },
+  {
+   "name": "Cranial_vena_cava",
+   "display": "Cranial vena cava",
+   "latin": "Vena cava cranialis",
+   "group": "Great vessels",
+   "summary": "The large vein that returns deoxygenated blood from the head, neck, forelimbs and part of the chest wall to the right atrium.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Cranial_vena_cava",
+   "materials": [
+    "deoxygenated"
+   ],
+   "atlas": [
+    0.2,
+    0.55,
+    0.85
+   ],
+   "anchors": [
+    0.03461,
+    0.04211,
+    0.02898,
+    0.01751,
+    0.02105,
+    0.01905,
+    0.02848,
+    0.03335,
+    0.01577,
+    0.02148,
+    0.0343,
+    0.0293,
+    0.03047,
+    0.0201,
+    0.0171,
+    0.02383,
+    0.04513,
+    0.02893
+   ],
+   "systole": false
+  },
+  {
+   "name": "Caudal_vena_cava",
+   "display": "Caudal vena cava",
+   "latin": "Vena cava caudalis",
+   "group": "Great vessels",
+   "summary": "The large vein that returns deoxygenated blood from the abdomen, pelvis and hindlimbs to the right atrium.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Caudal_vena_cava",
+   "materials": [
+    "deoxygenated"
+   ],
+   "atlas": [
+    0.12,
+    0.42,
+    0.65
+   ],
+   "anchors": [
+    0.01851,
+    0.01617,
+    -0.01873,
+    0.01484,
+    0.01704,
+    -0.00552,
+    0.0071,
+    0.01589,
+    -0.01524,
+    0.02193,
+    0.00894,
+    -0.01035,
+    0.01545,
+    0.00698,
+    -0.01935,
+    0.01401,
+    0.0189,
+    -0.01309
+   ],
+   "systole": false
+  },
+  {
+   "name": "Azygos_vein",
+   "display": "Azygos vein",
+   "latin": "Vena azygos dextra",
+   "group": "Great vessels",
+   "summary": "A vein running along the thoracic vertebrae that drains the chest wall. In the dog it is the right azygos vein, which ends in the cranial vena cava.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Azygos_vein",
+   "materials": [
+    "deoxygenated"
+   ],
+   "atlas": [
+    0.35,
+    0.45,
+    0.75
+   ],
+   "anchors": [
+    0.02751,
+    0.04121,
+    0.0135,
+    0.02032,
+    0.03903,
+    -0.0026,
+    0.02146,
+    0.03807,
+    0.00681,
+    0.02637,
+    0.03181,
+    0.01389,
+    0.02516,
+    0.04257,
+    0.00177,
+    0.0241,
+    0.03709,
+    0.01717
+   ],
+   "systole": false
+  },
+  {
+   "name": "Pulmonary_veins",
+   "display": "Pulmonary veins",
+   "latin": "Venae pulmonales",
+   "group": "Great vessels",
+   "summary": "Veins returning oxygenated blood from the lungs to the left atrium. The dog model shows five openings into the atrium.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Pulmonary_veins",
+   "materials": [
+    "oxygenated"
+   ],
+   "atlas": [
+    0.95,
+    0.3,
+    0.45
+   ],
+   "anchors": [
+    -0.02781,
+    0.03122,
+    0.00913,
+    0.00806,
+    0.02317,
+    -0.00164,
+    -0.01516,
+    0.02223,
+    -0.01043,
+    -0.00376,
+    0.03299,
+    -0.00641,
+    -0.02596,
+    0.02466,
+    -0.00263,
+    -0.01688,
+    0.02755,
+    -0.00171
+   ],
+   "systole": false
+  },
+  {
+   "name": "Arch_branches",
+   "display": "Branches of the aortic arch",
+   "latin": "Truncus brachiocephalicus, A. subclavia sinistra",
+   "group": "Great vessels",
+   "summary": "The arteries leaving the aortic arch for the head, neck and forelimbs: the brachiocephalic trunk and the left subclavian artery, shown here as one part.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Arch_branches",
+   "materials": [
+    "oxygenated"
+   ],
+   "atlas": [
+    0.92,
+    0.35,
+    0.25
+   ],
+   "anchors": [
+    0.00425,
+    0.05564,
+    0.0331,
+    0.01079,
+    0.04177,
+    0.02616,
+    0.01358,
+    0.04778,
+    0.03671,
+    -0.00068,
+    0.04635,
+    0.02642,
+    0.01052,
+    0.05041,
+    0.02876,
+    0.00035,
+    0.04898,
+    0.03356
+   ],
+   "systole": false
+  },
+  {
+   "name": "Interatrial_septum",
+   "display": "Interatrial septum",
+   "latin": "Septum interatriale",
+   "group": "Heart wall",
+   "summary": "The thin wall between the right and left atria. Its fossa ovalis marks where blood crossed between the atria before birth.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Interatrial_septum",
+   "materials": [
+    "myocardium"
+   ],
+   "atlas": [
+    0.7,
+    0.52,
+    0.8
+   ],
+   "anchors": [
+    0.0093,
+    0.02169,
+    0.01231,
+    0.00394,
+    0.00593,
+    0.00761,
+    0.00698,
+    0.01686,
+    0.0006,
+    0.00347,
+    0.01294,
+    0.01659,
+    0.00364,
+    0.01439,
+    0.00821,
+    0.0071,
+    0.02259,
+    0.0054
+   ],
+   "systole": false
+  },
+  {
+   "name": "Fossa_ovalis",
+   "display": "Fossa ovalis",
+   "latin": "Fossa ovalis",
+   "group": "Heart wall",
+   "summary": "A shallow oval hollow on the right side of the interatrial septum: the sealed remnant of the fetal foramen ovale.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Fossa_ovalis",
+   "materials": [
+    "fossa"
+   ],
+   "atlas": [
+    0.86,
+    0.72,
+    0.95
+   ],
+   "anchors": [
+    0.00834,
+    0.01835,
+    0.01489,
+    0.00542,
+    0.01093,
+    0.01127,
+    0.00757,
+    0.01686,
+    0.00834,
+    0.00357,
+    0.01437,
+    0.01626,
+    0.00468,
+    0.01748,
+    0.01189,
+    0.00761,
+    0.01365,
+    0.01461
+   ],
+   "systole": false
+  },
+  {
+   "name": "Right_atrium",
+   "display": "Right atrium and auricle",
+   "latin": "Atrium dextrum, Auricula dextra",
+   "group": "Heart wall",
+   "summary": "The chamber that collects deoxygenated blood from the venae cavae and the coronary sinus. The heart's pacemaker, the sinoatrial node, is in its wall.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Right_atrium",
+   "materials": [
+    "myocardium"
+   ],
+   "atlas": [
+    0.4,
+    0.62,
+    0.9
+   ],
+   "anchors": [
+    0.02869,
+    -0.00524,
+    0.03669,
+    0.0066,
+    0.0187,
+    -0.00829,
+    0.03811,
+    0.00947,
+    0.00559,
+    0.01124,
+    0.01481,
+    0.02142,
+    0.00906,
+    -0.01203,
+    0.02007,
+    0.02263,
+    0.02586,
+    0.0063
+   ],
+   "systole": false
+  },
+  {
+   "name": "Left_atrium",
+   "display": "Left atrium and auricle",
+   "latin": "Atrium sinistrum, Auricula sinistra",
+   "group": "Heart wall",
+   "summary": "The chamber that receives oxygenated blood from the lungs through the pulmonary veins and passes it to the left ventricle. Its auricle is a pouch on the left side.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Left_atrium",
+   "materials": [
+    "myocardium"
+   ],
+   "atlas": [
+    0.9,
+    0.48,
+    0.38
+   ],
+   "anchors": [
+    -0.02296,
+    -0.00136,
+    0.03415,
+    0.00609,
+    0.01914,
+    -0.00816,
+    -0.02409,
+    0.02809,
+    0.01172,
+    -0.00013,
+    0.01346,
+    0.01984,
+    -0.00308,
+    -0.02078,
+    0.03269,
+    -0.0017,
+    0.03309,
+    0.00817
+   ],
+   "systole": false
+  },
+  {
+   "name": "Interventricular_septum",
+   "display": "Interventricular septum",
+   "latin": "Septum interventriculare",
+   "group": "Heart wall",
+   "summary": "The muscular wall between the two ventricles. It contracts with the left ventricle and carries the atrioventricular bundle and its branches.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Interventricular_septum",
+   "materials": [
+    "myocardium"
+   ],
+   "atlas": [
+    0.62,
+    0.32,
+    0.62
+   ],
+   "anchors": [
+    -0.01541,
+    -0.04012,
+    -0.03196,
+    0.00604,
+    -0.00356,
+    0.03022,
+    0.00524,
+    0.00133,
+    -0.01686,
+    -0.00691,
+    -0.03161,
+    0.00555,
+    0.00848,
+    -0.02766,
+    -0.02074,
+    -0.01561,
+    -0.01402,
+    -0.02479
+   ],
+   "systole": false
+  },
+  {
+   "name": "Right_ventricle",
+   "display": "Right ventricle",
+   "latin": "Ventriculus dexter",
+   "group": "Heart wall",
+   "summary": "The thinner-walled chamber that pumps deoxygenated blood into the pulmonary trunk and lungs. It wraps round the right and cranial side of the left ventricle.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Right_ventricle",
+   "materials": [
+    "myocardium"
+   ],
+   "atlas": [
+    0.25,
+    0.45,
+    0.8
+   ],
+   "anchors": [
+    -0.0007,
+    -0.05375,
+    -0.03094,
+    0.00266,
+    -0.00996,
+    0.04261,
+    0.01959,
+    0.00507,
+    -0.01682,
+    0.01764,
+    -0.03464,
+    0.00639,
+    -0.00135,
+    -0.01853,
+    -0.03293,
+    -0.01147,
+    -0.03849,
+    -0.00513
+   ],
+   "systole": false
+  },
+  {
+   "name": "Left_ventricle",
+   "display": "Left ventricle",
+   "latin": "Ventriculus sinister",
+   "group": "Heart wall",
+   "summary": "The thick-walled chamber that pumps oxygenated blood into the aorta and round the whole body. It forms the apex of the heart.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Left_ventricle",
+   "materials": [
+    "myocardium"
+   ],
+   "atlas": [
+    0.78,
+    0.22,
+    0.2
+   ],
+   "anchors": [
+    -0.01626,
+    -0.04994,
+    -0.04156,
+    -0.00615,
+    -0.00904,
+    0.02782,
+    0.01291,
+    -0.00043,
+    -0.02779,
+    -0.0362,
+    -0.01036,
+    -0.01547,
+    -0.00773,
+    -0.04768,
+    0.00324,
+    -0.01293,
+    0.02134,
+    -0.00491
+   ],
+   "systole": false
+  },
+  {
+   "name": "Fibrous_skeleton",
+   "display": "Fibrous skeleton of the heart",
+   "latin": "Skeleton cordis",
+   "group": "Valves and their supports",
+   "summary": "Rings of dense connective tissue round the four valve openings, joined by the fibrous trigones. It anchors the valves and muscle and insulates the atria from the ventricles.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Fibrous_skeleton",
+   "materials": [
+    "fibrous"
+   ],
+   "atlas": [
+    0.95,
+    0.95,
+    0.88
+   ],
+   "anchors": [
+    -0.00033,
+    -0.01336,
+    0.04075,
+    -0.0107,
+    0.01197,
+    -0.00266,
+    0.02786,
+    -0.00777,
+    0.00619,
+    -0.00134,
+    -0.00072,
+    0.01795,
+    0.01074,
+    0.00425,
+    0.00052,
+    -0.01859,
+    0.00205,
+    0.01141
+   ],
+   "systole": false
+  },
+  {
+   "name": "Papillary_muscles_left",
+   "display": "Papillary muscles of the left ventricle",
+   "latin": "M. papillaris subauricularis, M. papillaris subatrialis",
+   "group": "Valves and their supports",
+   "summary": "Two large cone-shaped muscles of the left ventricular wall, subauricular and subatrial. Through the chordae tendineae they hold the mitral cusps closed in systole.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Papillary_muscles_left",
+   "materials": [
+    "papillary"
+   ],
+   "atlas": [
+    0.95,
+    0.55,
+    0.2
+   ],
+   "anchors": [
+    -0.02286,
+    -0.03801,
+    -0.01656,
+    -0.01356,
+    -0.00515,
+    -0.00873,
+    -0.02368,
+    -0.0182,
+    -0.03185,
+    -0.01423,
+    -0.02431,
+    -0.00475,
+    -0.0167,
+    -0.01737,
+    -0.01838,
+    -0.01277,
+    -0.01314,
+    0.00112
+   ],
+   "systole": false
+  },
+  {
+   "name": "Papillary_muscles_right",
+   "display": "Papillary muscles of the right ventricle",
+   "latin": "M. papillaris magnus, Mm. papillares parvi, M. papillaris subarteriosus",
+   "group": "Valves and their supports",
+   "summary": "The great, small and subarterial papillary muscles of the right ventricle. Through the chordae tendineae they stop the right atrioventricular cusps turning back in systole.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Papillary_muscles_right",
+   "materials": [
+    "papillary"
+   ],
+   "atlas": [
+    0.3,
+    0.75,
+    0.7
+   ],
+   "anchors": [
+    0.01713,
+    -0.03929,
+    -0.01497,
+    0.00098,
+    -0.03181,
+    0.01882,
+    0.01685,
+    -0.01187,
+    -0.02826,
+    0.01546,
+    -0.01133,
+    0.0062,
+    0.01417,
+    -0.03175,
+    0.00362,
+    0.01185,
+    -0.01942,
+    -0.01091
+   ],
+   "systole": false
+  },
+  {
+   "name": "Septomarginal_trabecula",
+   "display": "Septomarginal trabecula (moderator band)",
+   "latin": "Trabecula septomarginalis",
+   "group": "Valves and their supports",
+   "summary": "A muscular band crossing the right ventricle from the septum to the great papillary muscle. It carries part of the right bundle branch.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Septomarginal_trabecula",
+   "materials": [
+    "papillary"
+   ],
+   "atlas": [
+    0.2,
+    0.7,
+    0.45
+   ],
+   "anchors": [
+    0.01709,
+    -0.03262,
+    -0.00902,
+    0.00561,
+    -0.02842,
+    -0.01541,
+    0.01137,
+    -0.029,
+    -0.01118,
+    0.00857,
+    -0.03053,
+    -0.0136,
+    0.01401,
+    -0.03029,
+    -0.00884,
+    0.01304,
+    -0.03151,
+    -0.01137
+   ],
+   "systole": false
+  },
+  {
+   "name": "Mitral_valve",
+   "display": "Mitral valve (left atrioventricular valve)",
+   "latin": "Valva atrioventricularis sinistra",
+   "group": "Valves and their supports",
+   "summary": "The two-cusped valve between the left atrium and left ventricle. It closes as the ventricle contracts, so blood goes into the aorta and not back into the atrium.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Mitral_valve",
+   "materials": [
+    "valve"
+   ],
+   "atlas": [
+    0.98,
+    0.8,
+    0.35
+   ],
+   "anchors": [
+    -0.01051,
+    0.01908,
+    0.02453,
+    -0.00308,
+    0.00915,
+    0.00041,
+    -0.01448,
+    0.00384,
+    0.0141,
+    -0.00176,
+    0.02136,
+    0.01106,
+    -0.00115,
+    0.0074,
+    0.0142,
+    -0.0141,
+    0.01573,
+    0.00714
+   ],
+   "systole": true
+  },
+  {
+   "name": "Tricuspid_valve",
+   "display": "Tricuspid valve (right atrioventricular valve)",
+   "latin": "Valva atrioventricularis dextra",
+   "group": "Valves and their supports",
+   "summary": "The valve between the right atrium and right ventricle; in the dog it has two main cusps. It closes in systole so blood goes to the lungs and not back into the atrium.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Tricuspid_valve",
+   "materials": [
+    "valve"
+   ],
+   "atlas": [
+    0.55,
+    0.88,
+    0.55
+   ],
+   "anchors": [
+    0.02932,
+    0.00975,
+    0.01744,
+    0.00773,
+    -0.00301,
+    0.00966,
+    0.02595,
+    -0.00436,
+    0.00374,
+    0.01523,
+    0.00376,
+    0.02191,
+    0.01773,
+    0.00842,
+    0.00739,
+    0.01944,
+    -0.00767,
+    0.01558
+   ],
+   "systole": true
+  },
+  {
+   "name": "Aortic_valve",
+   "display": "Aortic valve",
+   "latin": "Valva aortae",
+   "group": "Valves and their supports",
+   "summary": "Three pocket-shaped semilunar cusps at the exit of the left ventricle. They stop blood flowing back from the aorta when the ventricle relaxes.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Aortic_valve",
+   "materials": [
+    "valve"
+   ],
+   "atlas": [
+    1.0,
+    0.62,
+    0.55
+   ],
+   "anchors": [
+    0.0026,
+    -0.00445,
+    0.0235,
+    0.0083,
+    -0.00013,
+    0.01304,
+    0.00914,
+    -0.00718,
+    0.01838,
+    0.00022,
+    0.00033,
+    0.01659,
+    0.00637,
+    -0.00021,
+    0.01971,
+    0.00497,
+    0.00314,
+    0.01562
+   ],
+   "systole": true
+  },
+  {
+   "name": "Pulmonary_valve",
+   "display": "Pulmonary valve",
+   "latin": "Valva trunci pulmonalis",
+   "group": "Valves and their supports",
+   "summary": "Three semilunar cusps at the exit of the right ventricle. They stop blood returning from the pulmonary trunk when the ventricle relaxes.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Pulmonary_valve",
+   "materials": [
+    "valve"
+   ],
+   "atlas": [
+    0.6,
+    0.75,
+    1.0
+   ],
+   "anchors": [
+    0.00225,
+    -0.00959,
+    0.04108,
+    -0.00043,
+    -0.00578,
+    0.029,
+    -0.00507,
+    -0.00934,
+    0.03598,
+    0.00673,
+    -0.00913,
+    0.03341,
+    0.00145,
+    -0.00514,
+    0.03577,
+    0.00493,
+    -0.00415,
+    0.03171
+   ],
+   "systole": true
+  },
+  {
+   "name": "Chordae_tendineae_left",
+   "display": "Chordae tendineae of the mitral valve",
+   "latin": "Chordae tendineae",
+   "group": "Valves and their supports",
+   "summary": "Fine tendinous cords tying the mitral cusps to the left papillary muscles, so the cusps cannot turn back into the atrium.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Chordae_tendineae_left",
+   "materials": [
+    "chordae"
+   ],
+   "atlas": [
+    0.98,
+    0.92,
+    0.7
+   ],
+   "anchors": [
+    -0.01097,
+    0.01924,
+    0.02408,
+    -0.01391,
+    -0.00705,
+    -0.00932,
+    -0.00883,
+    0.00063,
+    0.01172,
+    -0.00394,
+    0.01657,
+    0.00905,
+    -0.01184,
+    0.00734,
+    0.00016,
+    -0.01004,
+    -0.00872,
+    0.00423
+   ],
+   "systole": true
+  },
+  {
+   "name": "Chordae_tendineae_right",
+   "display": "Chordae tendineae of the tricuspid valve",
+   "latin": "Chordae tendineae",
+   "group": "Valves and their supports",
+   "summary": "Fine tendinous cords tying the cusps of the right atrioventricular valve to the papillary muscles of the right ventricle.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Chordae_tendineae_right",
+   "materials": [
+    "chordae"
+   ],
+   "atlas": [
+    0.8,
+    0.95,
+    0.8
+   ],
+   "anchors": [
+    0.02926,
+    0.00951,
+    0.0175,
+    0.01448,
+    -0.01186,
+    0.00638,
+    0.01324,
+    0.00275,
+    0.01565,
+    0.02158,
+    0.00848,
+    0.00716,
+    0.02195,
+    -0.00304,
+    0.01015,
+    0.02283,
+    0.00079,
+    0.0205
+   ],
+   "systole": true
+  },
+  {
+   "name": "Left_coronary_artery",
+   "display": "Left coronary artery",
+   "latin": "Arteria coronaria sinistra",
+   "group": "Coronary vessels",
+   "summary": "Supplies most of the heart wall in the dog. Its paraconal branch runs down the left groove and its circumflex branch continues into the subsinuosal groove on the right.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Left_coronary_artery",
+   "materials": [
+    "oxygenated"
+   ],
+   "atlas": [
+    1.0,
+    0.35,
+    0.1
+   ],
+   "anchors": [
+    0.00443,
+    -0.05061,
+    -0.03383,
+    -0.0167,
+    0.02745,
+    -0.0076,
+    -0.00429,
+    -0.028,
+    0.02761,
+    0.01389,
+    -0.00267,
+    -0.03013,
+    -0.03704,
+    -0.03024,
+    -0.00433,
+    -0.02933,
+    0.00151,
+    0.02002
+   ],
+   "systole": false
+  },
+  {
+   "name": "Right_coronary_artery",
+   "display": "Right coronary artery",
+   "latin": "Arteria coronaria dextra",
+   "group": "Coronary vessels",
+   "summary": "Supplies the right atrium and right ventricle. In the dog it is the smaller coronary artery and does not supply the subsinuosal groove.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Right_coronary_artery",
+   "materials": [
+    "oxygenated"
+   ],
+   "atlas": [
+    0.95,
+    0.15,
+    0.45
+   ],
+   "anchors": [
+    0.01805,
+    -0.04025,
+    -0.00547,
+    0.02841,
+    0.00947,
+    -0.00568,
+    0.00939,
+    -0.01249,
+    0.02688,
+    0.02648,
+    -0.01646,
+    -0.01784,
+    0.02715,
+    -0.01967,
+    0.00839,
+    0.03253,
+    -0.00345,
+    0.00599
+   ],
+   "systole": false
+  },
+  {
+   "name": "Great_cardiac_vein_and_coronary_sinus",
+   "display": "Great cardiac vein and coronary sinus",
+   "latin": "Vena cordis magna, Sinus coronarius",
+   "group": "Coronary vessels",
+   "summary": "The main vein of the heart wall. It rises in the paraconal groove, runs round the coronary groove and widens into the coronary sinus, which opens into the right atrium.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Great_cardiac_vein_and_coronary_sinus",
+   "materials": [
+    "deoxygenated"
+   ],
+   "atlas": [
+    0.45,
+    0.25,
+    0.75
+   ],
+   "anchors": [
+    -0.00915,
+    -0.05579,
+    -0.00927,
+    -0.01364,
+    0.03009,
+    -0.00755,
+    -0.01518,
+    -0.01414,
+    0.03408,
+    0.02726,
+    0.00909,
+    -0.00706,
+    -0.02844,
+    0.00962,
+    0.01351,
+    -0.00619,
+    -0.03776,
+    0.01754
+   ],
+   "systole": false
+  },
+  {
+   "name": "Middle_cardiac_vein",
+   "display": "Middle cardiac vein",
+   "latin": "Vena cordis media",
+   "group": "Coronary vessels",
+   "summary": "The vein in the subsinuosal groove on the right side of the heart. It drains the caudal parts of both ventricles into the coronary sinus.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Middle_cardiac_vein",
+   "materials": [
+    "deoxygenated"
+   ],
+   "atlas": [
+    0.55,
+    0.4,
+    0.85
+   ],
+   "anchors": [
+    0.01161,
+    -0.02699,
+    -0.04149,
+    0.0258,
+    0.01016,
+    -0.00613,
+    0.01422,
+    -0.00131,
+    -0.02919,
+    0.01734,
+    0.00575,
+    -0.01795,
+    0.01227,
+    -0.01216,
+    -0.03691,
+    0.02221,
+    0.00919,
+    -0.01399
+   ],
+   "systole": false
+  },
+  {
+   "name": "Sinoatrial_node",
+   "display": "Sinoatrial node (pacemaker)",
+   "latin": "Nodus sinuatrialis",
+   "group": "Conduction system",
+   "summary": "The heart's natural pacemaker, in the wall of the right atrium where the cranial vena cava enters. Every normal heartbeat starts here. Drawn enlarged.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Sinoatrial_node",
+   "materials": [
+    "conduction"
+   ],
+   "atlas": [
+    1.0,
+    0.9,
+    0.1
+   ],
+   "anchors": [
+    0.03105,
+    0.02176,
+    0.01769,
+    0.02984,
+    0.01547,
+    0.01479,
+    0.0295,
+    0.0193,
+    0.01516,
+    0.03054,
+    0.01718,
+    0.01694,
+    0.03154,
+    0.01956,
+    0.01675,
+    0.02962,
+    0.01956,
+    0.01737
+   ],
+   "systole": false
+  },
+  {
+   "name": "Atrioventricular_node",
+   "display": "Atrioventricular node",
+   "latin": "Nodus atrioventricularis",
+   "group": "Conduction system",
+   "summary": "A small node in the lower interatrial septum that delays the impulse before it passes to the ventricles. Drawn enlarged.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Atrioventricular_node",
+   "materials": [
+    "conduction"
+   ],
+   "atlas": [
+    0.95,
+    0.75,
+    0.05
+   ],
+   "anchors": [
+    0.01051,
+    0.00542,
+    0.0069,
+    0.00688,
+    0.005,
+    0.00683,
+    0.00858,
+    0.00666,
+    0.00584,
+    0.00883,
+    0.00411,
+    0.00586,
+    0.00862,
+    0.0049,
+    0.008,
+    0.00953,
+    0.00544,
+    0.00505
+   ],
+   "systole": false
+  },
+  {
+   "name": "Atrioventricular_bundle",
+   "display": "Atrioventricular bundle (bundle of His)",
+   "latin": "Fasciculus atrioventricularis",
+   "group": "Conduction system",
+   "summary": "The single path that carries the impulse from the atrioventricular node through the fibrous skeleton into the ventricles. Drawn enlarged.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Atrioventricular_bundle",
+   "materials": [
+    "conduction"
+   ],
+   "atlas": [
+    0.85,
+    0.95,
+    0.15
+   ],
+   "anchors": [
+    0.00752,
+    -0.00891,
+    0.00628,
+    0.00885,
+    0.00553,
+    0.00651,
+    0.00738,
+    -0.00093,
+    0.00759,
+    0.00679,
+    -0.00547,
+    0.00545,
+    0.00841,
+    0.00208,
+    0.00583,
+    0.00767,
+    -0.00423,
+    0.00724
+   ],
+   "systole": false
+  },
+  {
+   "name": "Left_bundle_branch",
+   "display": "Left bundle branch",
+   "latin": "Crus sinistrum fasciculi atrioventricularis",
+   "group": "Conduction system",
+   "summary": "A broad sheet of conducting fibres spreading down the left side of the septum to the left ventricle and its papillary muscles. Drawn enlarged.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Left_bundle_branch",
+   "materials": [
+    "conduction"
+   ],
+   "atlas": [
+    0.7,
+    0.9,
+    0.2
+   ],
+   "anchors": [
+    -0.02187,
+    -0.01646,
+    -0.02455,
+    0.00562,
+    -0.0112,
+    0.00541,
+    -0.0076,
+    -0.02815,
+    -0.00723,
+    -0.00489,
+    -0.01358,
+    -0.02266,
+    0.00106,
+    -0.01752,
+    -0.00585,
+    -0.01779,
+    -0.02964,
+    -0.01034
+   ],
+   "systole": false
+  },
+  {
+   "name": "Right_bundle_branch",
+   "display": "Right bundle branch",
+   "latin": "Crus dextrum fasciculi atrioventricularis",
+   "group": "Conduction system",
+   "summary": "A thin cord of conducting fibres running down the right side of the septum and through the septomarginal trabecula to the right ventricle. Drawn enlarged.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Right_bundle_branch",
+   "materials": [
+    "conduction"
+   ],
+   "atlas": [
+    0.98,
+    0.65,
+    0.25
+   ],
+   "anchors": [
+    0.01631,
+    -0.03213,
+    -0.009,
+    0.01168,
+    -0.01035,
+    0.00358,
+    0.01018,
+    -0.02014,
+    -0.00617,
+    0.00691,
+    -0.02961,
+    -0.01412,
+    0.00933,
+    -0.01515,
+    -0.00086,
+    0.00895,
+    -0.02486,
+    -0.01095
+   ],
+   "systole": false
+  },
+  {
+   "name": "Purkinje_fibres",
+   "display": "Purkinje fibres",
+   "latin": "Rami subendocardiales",
+   "group": "Conduction system",
+   "summary": "The fine network that spreads the impulse through the walls of both ventricles, so that they contract almost at once. Drawn enlarged.",
+   "source": "Built for this project from textbook descriptions; shapes and proportions are approximate.",
+   "fidelity": "illustrative",
+   "structure": "Purkinje_fibres",
+   "materials": [
+    "conduction"
+   ],
+   "atlas": [
+    1.0,
+    0.95,
+    0.45
+   ],
+   "anchors": [
+    -0.025,
+    -0.02787,
+    -0.02842,
+    0.02211,
+    -0.01976,
+    0.00567,
+    -0.00926,
+    -0.02336,
+    -0.0008,
+    0.0186,
+    -0.02656,
+    -0.02429,
+    -0.01249,
+    -0.00739,
+    -0.02004,
+    0.00972,
+    -0.04336,
+    -0.00969
+   ],
+   "systole": false
+  }
+ ],
+ "articles": [
+  {
+   "id": "Aorta",
+   "title": "Aorta",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The aorta starts at the aortic valve. Its first part, the ascending aorta, is widened by three bulges, the aortic sinuses, one behind each cusp; the coronary arteries arise from two of them. It then curves as the aortic arch, which gives off the large branches for the head, neck and forelimbs, and continues as the descending (thoracic) aorta. Its thick wall is rich in elastic fibres."
+    },
+    {
+     "heading": "Position",
+     "body": "The ascending aorta leaves the centre of the heart base, with the pulmonary trunk on its left and the right auricle curving round its front. The arch turns dorsally and caudally, passing to the left of the trachea and oesophagus and over the bifurcation of the pulmonary trunk. A short fibrous band, the <i>ligamentum arteriosum</i>, ties the arch to the pulmonary trunk."
+    },
+    {
+     "heading": "Function",
+     "body": "The elastic wall stretches as the ventricle ejects and recoils afterwards. This stores part of each stroke and keeps blood flowing to the body during diastole, smoothing the pulsing output of the heart. Pressure receptors in the wall of the arch report blood pressure to the brainstem."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Before birth the ductus arteriosus joins the pulmonary trunk to the aorta. If it stays open (patent ductus arteriosus), blood shunts from the aorta into the pulmonary trunk, causing a continuous murmur at the left heart base. It is one of the commonest congenital defects of dogs, more frequent in females and in breeds such as Poodles and Pomeranians, and is closed surgically or with a catheter-placed device. In persistent right aortic arch, the arch and the ligamentum arteriosum encircle the oesophagus, so puppies regurgitate food at weaning."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nOliveira P et al. Retrospective review of congenital heart disease in 976 dogs. <i>J Vet Intern Med</i> 2011; 25: 477-483.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Pulmonary_trunk",
+   "title": "Pulmonary trunk and arteries",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "A short, wide artery starting at the pulmonary valve, with three small sinuses behind its cusps. Its wall is thinner than that of the aorta. It divides into the right and left pulmonary arteries, one for each lung; the model shows only their first part, as in a heart removed from the chest. Near the bifurcation the <i>ligamentum arteriosum</i> connects it to the aortic arch."
+    },
+    {
+     "heading": "Position",
+     "body": "It leaves the conus arteriosus on the left, cranial side of the heart base and curves dorsally and caudally round the left side of the ascending aorta. It divides above the left atrium, under the aortic arch. The right pulmonary artery runs to the right between the aorta and the roof of the left atrium."
+    },
+    {
+     "heading": "Function",
+     "body": "It carries the whole output of the right ventricle to the lungs at low pressure. In the fetus most of this blood bypassed the lungs through the ductus arteriosus into the aorta. After birth the lungs expand, their resistance falls and the ductus closes, leaving the ligamentum arteriosum."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Adult heartworms (<i>Dirofilaria immitis</i>), spread by mosquitoes, live mainly in the pulmonary arteries. They damage the arterial lining, causing pulmonary hypertension and overloading the right ventricle. In pulmonic stenosis, the fast jet through the narrowed valve dilates the trunk beyond it (post-stenotic dilation), which can show on chest radiographs as a bulge at the left heart base."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Cranial_vena_cava",
+   "title": "Cranial vena cava",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "A wide, thin-walled vein formed at the thoracic inlet by the union of the right and left brachiocephalic veins, which collect the jugular and subclavian veins. On its way to the heart it receives the internal thoracic veins and, in many species, the azygos vein. It has no valve at its opening into the atrium."
+    },
+    {
+     "heading": "Position",
+     "body": "It runs caudally in the cranial mediastinum, to the right of the brachiocephalic trunk and ventral to the trachea, and opens into the dorsal, cranial part of the right atrium. The sinoatrial node lies in the atrial wall at this junction."
+    },
+    {
+     "heading": "Function",
+     "body": "It delivers venous blood from the cranial part of the body to the right atrium. Return is helped by the fall in chest pressure during inspiration, which draws blood towards the heart, and by the pull of the ventricles as their base moves towards the apex during contraction."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Central venous catheters placed through the jugular vein end in the cranial vena cava, where central venous pressure can be measured. A persistent left cranial vena cava, a remnant of a fetal vein, is an occasional finding in dogs. It drains into the coronary sinus and is usually harmless, but it must be recognised during surgery on the left side of the chest."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Caudal_vena_cava",
+   "title": "Caudal vena cava",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The largest vein of the body. It collects blood from the hindlimbs, pelvis and kidneys and, through the hepatic veins, from the liver, which itself receives the blood of the gut through the portal vein. In the thorax it is short and wide, with no valve at its opening into the atrium."
+    },
+    {
+     "heading": "Position",
+     "body": "It passes through the diaphragm at the <i>foramen venae cavae</i>, crosses the caudal thorax in a fold of mediastinum (<i>plica venae cavae</i>) beside the accessory lobe of the right lung, and enters the caudal part of the right atrium, dorsal to the opening of the coronary sinus."
+    },
+    {
+     "heading": "Function",
+     "body": "It returns blood from the caudal part of the body to the right atrium. In the fetus its stream, carrying oxygenated blood from the placenta, was aimed at the foramen ovale and so passed largely into the left atrium, reaching the brain and heart muscle without going through the lungs."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Raised right atrial pressure, from right heart failure or fluid round the heart, distends the caudal vena cava and the hepatic veins, and fluid may collect in the abdomen (ascites). In caval syndrome, a severe form of heartworm disease, worms obstruct the right atrium, the tricuspid valve and the caudal vena cava, causing sudden collapse and destruction of red blood cells. It is an emergency, treated by removing the worms through the jugular vein."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Azygos_vein",
+   "title": "Azygos vein",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The azygos vein runs along the bodies of the thoracic vertebrae, collecting the intercostal veins and veins of the oesophagus and bronchi. Depending on the species, mammals have a right azygos vein, a left one, or both. Because it begins in the abdomen and ends near the heart, it links the territories of the cranial and caudal venae cavae."
+    },
+    {
+     "heading": "Position",
+     "body": "The model shows a right azygos vein. It runs cranially along the right side of the vertebral bodies, arches ventrally over the root of the right lung and opens into the cranial vena cava just before that vein enters the right atrium."
+    },
+    {
+     "heading": "Function",
+     "body": "It returns blood from the thoracic wall and part of the lumbar region to the heart. It can also act as a bypass if one of the venae cavae is blocked. In the pig and in ruminants a left azygos vein is present, which opens instead into the coronary sinus."
+    },
+    {
+     "heading": "In the dog",
+     "body": "The dog has a right azygos vein. It begins in the abdomen, enters the thorax through the aortic hiatus of the diaphragm, and ends in the cranial vena cava. In rare dogs with an interrupted caudal vena cava, blood from the hindquarters returns through a greatly enlarged azygos vein instead, which matters when such dogs undergo surgery for a portosystemic shunt."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Pulmonary_veins",
+   "title": "Pulmonary veins",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The pulmonary veins drain the lungs. Veins from neighbouring parts of a lung often join before they reach the heart, so the number of openings into the left atrium differs between species and between individuals. They are thin-walled, have no valves, and after birth they are the only veins that carry oxygenated blood."
+    },
+    {
+     "heading": "Position",
+     "body": "They enter the dorsal and caudal walls of the left atrium from both sides, at the heart base, close to the roots of the lungs. In the model they are cut short, as in a heart removed from the chest."
+    },
+    {
+     "heading": "Function",
+     "body": "They return oxygenated blood from the lungs to the left heart in a steady flow. Without valves, they pass pressure changes straight back: when left atrial pressure rises, pressure also rises in the pulmonary veins and in the capillaries of the lungs."
+    },
+    {
+     "heading": "In the dog",
+     "body": "The dog model shows five pulmonary vein openings, a simplified arrangement: the veins of the dog's six lung lobes (four on the right, two on the left) join into fewer trunks before they enter the left atrium. The dromedary model, by comparison, has eight."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "When mitral regurgitation raises left atrial pressure, the pulmonary veins become distended, which can be seen on chest radiographs as veins wider than their matching arteries. If pressure keeps rising, fluid leaks from the capillaries into the lungs (cardiogenic pulmonary oedema), the main sign of left-sided congestive heart failure."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nKeene BW et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. <i>J Vet Intern Med</i> 2019; 33: 1127-1140.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Arch_branches",
+   "title": "Branches of the aortic arch",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The model shows two arteries leaving the top of the aortic arch. The first and larger is the brachiocephalic trunk (<i>truncus brachiocephalicus</i>), which gives off the common carotid arteries and the right subclavian artery. The second is the left subclavian artery (<i>a. subclavia sinistra</i>). The subclavian arteries supply the forelimbs, the base of the neck and the chest wall, and give off the vertebral arteries to the brain."
+    },
+    {
+     "heading": "Position",
+     "body": "They leave the convex, cranial side of the arch and run cranially in the cranial mediastinum, ventral to the trachea, towards the thoracic inlet. The brachiocephalic trunk arises first and lies further to the right; the left subclavian arises just beyond it, further to the left."
+    },
+    {
+     "heading": "Function",
+     "body": "Together they carry all the blood for the head, the neck, the forelimbs and much of the chest wall. The internal thoracic arteries, which run along the inside of the sternum, also come from the subclavian arteries. The rest of the body is supplied by the descending aorta beyond them."
+    },
+    {
+     "heading": "In the dog",
+     "body": "In the dog, as in the pig, two separate vessels leave the arch. The brachiocephalic trunk gives off the left common carotid artery first, then the right common carotid, and continues as the right subclavian artery. The left subclavian artery arises from the arch separately, just beyond it."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "A right subclavian artery that arises abnormally from the end of the arch and runs dorsal to the oesophagus can trap the oesophagus, alone or together with a persistent right aortic arch. Affected puppies regurgitate solid food after weaning, and the vessel may have to be divided surgically."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Interatrial_septum",
+   "title": "Interatrial septum",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "A thin partition of muscle and connective tissue between the two atria. On its right side it carries the fossa ovalis, the sealed remnant of the fetal foramen ovale. Muscle fibres of the atria run across it, and the atrioventricular node lies in its lower part, close to the opening of the coronary sinus."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies at the heart base between the right atrium, which is cranial and to the right, and the left atrium, which is caudal and dorsal. Its ventral edge meets the fibrous skeleton and the top of the interventricular septum, close to the root of the aorta."
+    },
+    {
+     "heading": "Function",
+     "body": "After birth the septum keeps oxygen-poor blood in the right atrium apart from oxygen-rich blood in the left. Before birth it worked as a one-way valve: blood from the placenta, returning in the caudal vena cava, crossed from right to left through the foramen ovale and so bypassed the lungs, which were not yet breathing."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "An atrial septal defect is a hole that remains in the septum after birth. Blood usually shunts from the left atrium to the right, overloading the right side of the heart. Small defects may cause no signs and are found only by echocardiography. A defect low in the septum can be part of a more complex malformation (an atrioventricular septal defect) that also affects the valves."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Fossa_ovalis",
+   "title": "Fossa ovalis",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The fossa ovalis is a shallow depression with a thin floor in the interatrial septum, seen from inside the right atrium. Its raised rim is the <i>limbus fossae ovalis</i>. The floor is the former flap valve of the foramen ovale (<i>valvula foraminis ovalis</i>), which fused with the rest of the septum after birth."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies in the septal wall of the right atrium, close to the opening of the caudal vena cava. In the fetus this placed the foramen ovale in the path of the stream from the caudal vena cava, which carried the best-oxygenated blood from the placenta."
+    },
+    {
+     "heading": "Function",
+     "body": "Before birth, blood passed through the foramen ovale from the right atrium into the left atrium and so bypassed the lungs. At birth the lungs expand, more blood returns to the left atrium, and left atrial pressure rises above right atrial pressure. This presses the flap against the septum and closes the opening; the flap later fuses in place."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "If the flap does not fuse, the foramen ovale stays patent. This usually causes no signs, because the higher pressure on the left keeps the flap shut. But when right atrial pressure rises, for example with pulmonic stenosis or pulmonary hypertension, blood can cross from right to left, bypass the lungs and cause cyanosis."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Right_atrium",
+   "title": "Right atrium and auricle",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The right atrium has two parts. The smooth-walled <i>sinus venarum cavarum</i> receives the cranial and caudal venae cavae, and the right auricle, a pouch lined with pectinate muscles, projects cranially. A ridge inside (<i>crista terminalis</i>), matched by a groove outside (<i>sulcus terminalis</i>), marks the border between them. Between the two caval openings is a ridge, the <i>tuberculum intervenosum</i>. The coronary sinus opens just ventral to the caudal vena cava, and the fossa ovalis lies on the septal wall."
+    },
+    {
+     "heading": "Position",
+     "body": "It forms the right and cranial part of the heart base, and its auricle curves cranially, partly wrapping the root of the aorta. The sinoatrial node lies in its wall where the cranial vena cava enters, and the atrioventricular node lies in the septal wall close to the opening of the coronary sinus."
+    },
+    {
+     "heading": "Function",
+     "body": "It receives blood from the whole body through the venae cavae and from the heart wall itself through the coronary sinus. It holds this blood while the ventricle contracts, then empties into the right ventricle through the right atrioventricular valve, helped by atrial contraction at the end of diastole. The intervenous tubercle is thought to keep the two caval streams from meeting head-on."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "The right atrium and auricle are a common site of haemangiosarcoma, a malignant tumour of blood-vessel cells, in older dogs; German Shepherd Dogs and Golden Retrievers are often affected. Bleeding into the pericardial sac can compress the heart (cardiac tamponade), causing weakness or collapse. In severe heartworm infection, worms may move back into the right atrium and venae cavae (caval syndrome), an emergency."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Left_atrium",
+   "title": "Left atrium and auricle",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The left atrium is a thin-walled chamber with a smooth main part, into which the pulmonary veins open, and a blind pouch, the left auricle. The inner wall of the auricle is ridged by comb-like pectinate muscles (<i>mm. pectinati</i>). The atrium opens into the left ventricle through the left atrioventricular orifice, guarded by the mitral valve."
+    },
+    {
+     "heading": "Position",
+     "body": "It forms the caudal and dorsal part of the heart base. It lies under the bifurcation of the pulmonary trunk and close to the left main bronchus. The left auricle reaches cranially over the coronary groove on the left (auricular) surface, and its tip lies beside the pulmonary trunk."
+    },
+    {
+     "heading": "Function",
+     "body": "It works as a reservoir while the ventricle contracts, as a conduit when the mitral valve opens, and as a booster pump at the end of diastole, when atrial contraction tops up the filling of the ventricle. This final push matters more at high heart rates, when there is little time for passive filling."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "In mitral valve disease, blood leaking back raises left atrial pressure and the atrium enlarges. On echocardiography a left atrium to aorta diameter ratio of 1.6 or more is one of the criteria for clinically important enlargement. A very large atrium can press on the left main bronchus and contribute to coughing, and it predisposes to atrial fibrillation, which is seen especially in large dogs with dilated cardiomyopathy."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nKeene BW et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. <i>J Vet Intern Med</i> 2019; 33: 1127-1140.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Interventricular_septum",
+   "title": "Interventricular septum",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The septum is mostly thick muscle (<i>pars muscularis</i>), continuous with the wall of the left ventricle. Just below the aortic valve is a small, thin fibrous part (<i>pars membranacea</i>). The septum is curved and bulges into the right ventricle, so the left ventricular cavity stays round. Its right surface carries the septomarginal trabecula and the small papillary muscles of the right ventricle."
+    },
+    {
+     "heading": "Position",
+     "body": "It runs obliquely from the base towards the apex. On the surface of the heart its edges are marked by the paraconal interventricular groove on the left (auricular) side and the subsinuosal interventricular groove on the right (atrial) side. Each groove carries an interventricular artery and a cardiac vein."
+    },
+    {
+     "heading": "Function",
+     "body": "Functionally the septum belongs to the left ventricle: it thickens and shortens with it during systole. The atrioventricular bundle runs along its upper edge and divides into the right and left bundle branches, which spread down its two surfaces, so the septum is the first part of the ventricles to be activated."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "A ventricular septal defect is a hole in the septum, usually in or next to the membranous part just below the aortic valve. Blood shunts from the left ventricle to the right, causing a harsh systolic murmur that is often loudest on the right side of the chest. Small defects may cause no illness; large ones overload the lungs and the left heart. In a review of 976 dogs with congenital heart disease it was the fourth most common defect."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999.\nOliveira P et al. Retrospective review of congenital heart disease in 976 dogs. <i>J Vet Intern Med</i> 2011; 25: 477-483."
+    }
+   ]
+  },
+  {
+   "id": "Right_ventricle",
+   "title": "Right ventricle",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The right ventricle is crescent-shaped in cross-section, because the left ventricle bulges into it through the septum. Its wall is much thinner than the left. It has an inflow part below the right atrioventricular valve and an outflow part, the funnel-shaped <i>conus arteriosus</i>, leading up to the pulmonary valve. A muscular ridge, the <i>crista supraventricularis</i>, separates the two. Three groups of papillary muscles and the septomarginal trabecula project into the cavity."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies on the right and cranial side of the ventricular mass and forms the cranial border of the heart (<i>margo ventricularis dexter</i>). It does not reach the apex. The conus arteriosus rises on its left side, so the pulmonary trunk leaves the heart cranial to the aorta and to its left."
+    },
+    {
+     "heading": "Function",
+     "body": "It fills from the right atrium during diastole. As it contracts, it closes the right atrioventricular valve and pushes blood through the pulmonary valve into the lungs. The lungs offer little resistance, so the pressure it needs is much lower than in the left ventricle, and its thin wall is enough for the same volume of blood."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Heartworm disease (<i>Dirofilaria immitis</i>) and other causes of pulmonary hypertension, and pulmonic stenosis, make the right ventricle work against high pressure, so its wall thickens. Boxers can develop arrhythmogenic right ventricular cardiomyopathy, in which muscle is replaced by fat and fibrous tissue and ventricular arrhythmias occur. Fluid round the heart is usually drained from the right side of the chest, through the cardiac notch of the right lung, which keeps the needle away from the main coronary vessels on the left."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Left_ventricle",
+   "title": "Left ventricle",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The left ventricle is a cone-shaped chamber whose wall is two to three times thicker than that of the right ventricle. In cross-section its cavity is nearly circular. The inner surface carries fleshy ridges (<i>trabeculae carneae</i>) and two large papillary muscles. At the base the inflow opening, guarded by the mitral valve, and the outflow opening into the aorta lie side by side, separated only by the septal cusp of the mitral valve."
+    },
+    {
+     "heading": "Position",
+     "body": "It occupies the caudal and left part of the ventricular mass and forms the whole apex. Its outer surface makes up most of the left side of the ventricles and the caudal border of the heart (<i>margo ventricularis sinister</i>). The paraconal interventricular groove on the left surface and the subsinuosal groove on the right mark where it meets the right ventricle."
+    },
+    {
+     "heading": "Function",
+     "body": "During diastole the mitral valve is open and blood from the left atrium fills the chamber. When the ventricle contracts, rising pressure first closes the mitral valve, then opens the aortic valve, and blood is ejected into the aorta. Because it drives blood through the whole systemic circulation, it works at a pressure several times higher than the right ventricle, which is why its wall is so thick."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Dilated cardiomyopathy thins and stretches the wall and weakens contraction; Dobermanns and other large breeds are predisposed, and screening combines echocardiography with a 24-hour ECG (Holter) recording. Mitral valve disease overloads the chamber with blood that leaks back and forth, so it dilates. Subaortic stenosis does the opposite: the wall thickens (concentric hypertrophy) because it must push blood through a narrowed outflow tract."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999.\nWess G et al. European Society of Veterinary Cardiology screening guidelines for dilated cardiomyopathy in Doberman Pinschers. <i>J Vet Cardiol</i> 2017; 19: 405-415.\nKeene BW et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. <i>J Vet Intern Med</i> 2019; 33: 1127-1140."
+    }
+   ]
+  },
+  {
+   "id": "Fibrous_skeleton",
+   "title": "Fibrous skeleton of the heart",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The fibrous skeleton is a framework of dense collagen at the heart base. It consists of four fibrous rings (<i>anuli fibrosi</i>) round the two atrioventricular orifices and the aortic and pulmonary orifices, joined by two fibrous trigones (<i>trigonum fibrosum dextrum</i> and <i>sinistrum</i>) beside the aortic ring. The membranous part of the interventricular septum is continuous with it. In large species it can contain cartilage or bone."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies in the plane between the atria and the ventricles, at the level of the coronary groove. The aortic ring sits in the centre, wedged between the two atrioventricular rings, and the pulmonary ring lies cranial to it and to its left."
+    },
+    {
+     "heading": "Function",
+     "body": "It gives a firm attachment to the valve cusps and to the muscle of the atria and ventricles, and keeps the valve openings in shape as the heart contracts. It is also an electrical insulator: the impulse cannot cross from the atria to the ventricles except through the atrioventricular bundle, which pierces the right fibrous trigone."
+    },
+    {
+     "heading": "In the dog",
+     "body": "The dog's fibrous skeleton normally contains no bone. Heart bones (<i>ossa cordis</i>) are typical of the ox and other ruminants, which have two, while in the horse the trigones contain cartilage that may ossify in old animals. Compare this model with the dromedary heart, which has an os cordis at the same site."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017."
+    }
+   ]
+  },
+  {
+   "id": "Papillary_muscles_left",
+   "title": "Papillary muscles of the left ventricle",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The left ventricle has two papillary muscles, both rising from its outer (parietal) wall: the subauricular papillary muscle (<i>m. papillaris subauricularis</i>) cranially, under the left auricle, and the subatrial papillary muscle (<i>m. papillaris subatrialis</i>) caudally, under the atrium. Each is a stout cone whose tip divides into several heads. Chordae tendineae from each muscle run to the adjacent halves of both mitral cusps."
+    },
+    {
+     "heading": "Position",
+     "body": "They stand on the parietal wall of the left ventricle, below the mitral valve, with their tips pointing towards the base. Each sits beneath one of the two places where the mitral cusps meet (the commissures), so between them they anchor the whole valve."
+    },
+    {
+     "heading": "Function",
+     "body": "They contract with the rest of the ventricle. As pressure rises in systole they pull on the chordae and keep the cusps from being pushed back into the left atrium. They do not open or close the valve, which moves passively with pressure. Because each muscle anchors both cusps, its pull draws the cusps together so that they seal tightly."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "In myxomatous mitral valve disease the chordae attached to these muscles can rupture, often suddenly, which worsens the leak and can cause acute pulmonary oedema. The papillary muscles thicken along with the rest of the wall when the ventricle hypertrophies, for example in subaortic stenosis."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nKeene BW et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. <i>J Vet Intern Med</i> 2019; 33: 1127-1140.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Papillary_muscles_right",
+   "title": "Papillary muscles of the right ventricle",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The right ventricle has three kinds of papillary muscle. The great papillary muscle (<i>m. papillaris magnus</i>) is the largest and rises from the outer wall, where the septomarginal trabecula joins it. Several small papillary muscles (<i>mm. papillares parvi</i>) arise from the septum. The subarterial papillary muscle (<i>m. papillaris subarteriosus</i>) is a small muscle high on the septum. All send chordae tendineae to the cusps of the right atrioventricular valve."
+    },
+    {
+     "heading": "Position",
+     "body": "The great papillary muscle stands on the parietal wall, opposite the septum, at about mid-height of the ventricle. The small papillary muscles lie on the septal surface, and the subarterial muscle sits high on the septum, just below the conus arteriosus that leads to the pulmonary valve."
+    },
+    {
+     "heading": "Function",
+     "body": "They work like the left papillary muscles but against lower pressure. Tensing as the ventricle contracts, they keep the chordae taut so that the cusps meet and do not prolapse into the right atrium. The septomarginal trabecula carries conduction fibres to the great papillary muscle, so that it contracts in time."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "In tricuspid valve dysplasia, a congenital defect seen especially in Labrador Retrievers, the papillary muscles may be malformed, fused or attached directly to the cusps, and the chordae may be short or missing. The valve leaks, and in severe cases the right atrium becomes very large and right-sided heart failure develops."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Septomarginal_trabecula",
+   "title": "Septomarginal trabecula (moderator band)",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "A cord of muscle covered by endocardium that crosses the cavity of the right ventricle like a bridge. It leaves the interventricular septum and ends at the base of the great papillary muscle on the outer wall. Inside it runs part of the right bundle branch of the conduction system. Its older name, moderator band, comes from an early idea that it stopped the ventricle from over-stretching."
+    },
+    {
+     "heading": "Position",
+     "body": "It spans the lower part of the right ventricle, below the right atrioventricular valve, running from the septal wall across to the parietal wall. With the right ventricle opened by the cutaway, it is the free band bridging the chamber between the two walls."
+    },
+    {
+     "heading": "Function",
+     "body": "By carrying the right bundle branch straight across the cavity, it brings the electrical impulse to the great papillary muscle by a short route. The papillary muscle therefore contracts early enough to tighten its chordae as the ventricle begins to contract, and the right atrioventricular valve stays closed."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017."
+    }
+   ]
+  },
+  {
+   "id": "Mitral_valve",
+   "title": "Mitral valve (left atrioventricular valve)",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The mitral valve has two main cusps: a septal cusp (<i>cuspis septalis</i>), which lies between the inflow and the aortic outflow, and a parietal cusp (<i>cuspis parietalis</i>) on the outer wall. The cusps hang from the left fibrous ring. Their free edges and ventricular surfaces are tethered by chordae tendineae to the two papillary muscles of the left ventricle."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies at the left atrioventricular orifice, caudal to the aortic valve and to its left, in the fibrous skeleton of the heart base. The septal cusp is continuous with the root of the aorta, so the mitral and aortic openings sit side by side and blood turns sharply as it passes from one to the other."
+    },
+    {
+     "heading": "Function",
+     "body": "In diastole the cusps hang open into the ventricle and blood flows in from the left atrium. When the ventricle contracts, pressure pushes the cusps together; the papillary muscles and chordae stop them from turning back into the atrium. Closure of the two atrioventricular valves gives the first heart sound."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Myxomatous mitral valve disease is the most common heart disease of dogs, particularly older small-breed dogs; Cavalier King Charles Spaniels are affected early and often. The cusps thicken and become nodular, may prolapse, and the valve leaks. A systolic murmur is heard best over the left apex. Many dogs never develop signs, but in others the left heart enlarges and congestive heart failure follows. ACVIM guidelines stage the disease from A (at risk) to D (refractory heart failure)."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nKeene BW et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. <i>J Vet Intern Med</i> 2019; 33: 1127-1140."
+    }
+   ]
+  },
+  {
+   "id": "Tricuspid_valve",
+   "title": "Tricuspid valve (right atrioventricular valve)",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The cusps hang from the right fibrous ring at the right atrioventricular orifice, and chordae tendineae tie their free edges to the great, small and subarterial papillary muscles. The veterinary nomenclature names three cusps for domestic mammals: angular (<i>cuspis angularis</i>), parietal (<i>cuspis parietalis</i>) and septal (<i>cuspis septalis</i>). How distinct they are differs between species."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies at the right atrioventricular orifice, on the right side of the heart base and to the right of the mitral valve. The septal cusp lies against the interventricular septum, close to its membranous part, where the atrioventricular bundle passes."
+    },
+    {
+     "heading": "Function",
+     "body": "Like the mitral valve, it opens passively in diastole and closes at the start of systole, contributing to the first heart sound. Because right ventricular pressure is low, its cusps and chordae are thinner and more delicate than those on the left."
+    },
+    {
+     "heading": "In the dog",
+     "body": "In the dog the valve has two main cusps: a parietal cusp on the outer wall and a septal cusp on the septum, with only small subsidiary cusps between them. The name tricuspid is therefore misleading in this species. The model shows the two main cusps."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Tricuspid valve dysplasia, a malformation of the cusps, chordae and papillary muscles, is a congenital defect seen especially in Labrador Retrievers. The valve leaks, the right atrium dilates and right-sided heart failure may follow, with fluid in the abdomen. Myxomatous degeneration, the process behind mitral valve disease, can affect this valve too, usually less severely."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999.\nOliveira P et al. Retrospective review of congenital heart disease in 976 dogs. <i>J Vet Intern Med</i> 2011; 25: 477-483."
+    }
+   ]
+  },
+  {
+   "id": "Aortic_valve",
+   "title": "Aortic valve",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The aortic valve has three semilunar cusps: right, left and septal (<i>valvulae semilunares dextra, sinistra et septalis</i>). Each is a thin pocket opening towards the aorta, with a small fibrous nodule in the middle of its free edge and thin crescent-shaped margins (<i>lunulae</i>) on either side. Behind each cusp the aortic wall bulges into a sinus (<i>sinus aortae</i>); the coronary arteries arise from the right and left sinuses."
+    },
+    {
+     "heading": "Position",
+     "body": "It sits in the aortic ring at the centre of the heart base, wedged between the two atrioventricular valves, with the pulmonary valve cranial to it and to its left. The septal cusp of the mitral valve is continuous with its ring."
+    },
+    {
+     "heading": "Function",
+     "body": "When the left ventricle ejects, the cusps are pushed open against the aortic wall. As the ventricle relaxes and its pressure falls below aortic pressure, blood briefly flows back, fills the pockets and closes them, and the nodules seal the centre. Closure of the aortic and pulmonary valves gives the second heart sound. The coronary arteries fill mainly after this, in diastole."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Subaortic stenosis is a ring or ridge of fibrous tissue just below the valve that narrows the outflow tract. It is one of the commonest congenital heart defects of dogs, especially in Newfoundlands, Golden Retrievers, Rottweilers and Boxers. It causes a systolic murmur at the left heart base and thickening of the left ventricular wall, and in severe cases arrhythmias and sudden death. The aortic valve is also, with the mitral, a common site of bacterial endocarditis."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999.\nOliveira P et al. Retrospective review of congenital heart disease in 976 dogs. <i>J Vet Intern Med</i> 2011; 25: 477-483."
+    }
+   ]
+  },
+  {
+   "id": "Pulmonary_valve",
+   "title": "Pulmonary valve",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The pulmonary valve has three semilunar cusps: right, left and intermediate (<i>valvulae semilunares dextra, sinistra et intermedia</i>). It is built like the aortic valve, with pockets, central nodules and lunulae, but its cusps are thinner, matching the lower pressure of the pulmonary circulation. No coronary arteries arise behind them."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies at the top of the conus arteriosus, the outflow funnel of the right ventricle. It is the most cranial and the most leftward of the four valves, cranial to the aortic valve and to its left. Above it the pulmonary trunk curves dorsally round the left side of the aorta."
+    },
+    {
+     "heading": "Function",
+     "body": "It opens when the right ventricle ejects and closes as the ventricle relaxes and pressure in the pulmonary trunk exceeds that in the ventricle. Its closure is the second component of the second heart sound; a slight delay between aortic and pulmonary closure can split this sound."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Pulmonic stenosis was the most common defect in a review of 976 dogs with congenital heart disease, about a third of the defects found. The cusps are usually thickened, fused or poorly formed. The right ventricle thickens and the trunk beyond the valve dilates. English Bulldogs, Boxers and Beagles are among the breeds at risk. Severe cases are often treated by balloon valvuloplasty, but some Bulldogs and Boxers have an abnormal coronary artery encircling the outflow tract, so the coronaries are checked first."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nOliveira P et al. Retrospective review of congenital heart disease in 976 dogs. <i>J Vet Intern Med</i> 2011; 25: 477-483.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Chordae_tendineae_left",
+   "title": "Chordae tendineae of the mitral valve",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "Chordae tendineae are thin cords of dense collagen covered by endocardium. In the left ventricle they run from the tips of the subauricular and subatrial papillary muscles to the mitral cusps. Some insert on the free edge of a cusp (first-order chordae); others branch and attach further back, on its ventricular surface. Each papillary muscle sends chordae to both cusps."
+    },
+    {
+     "heading": "Position",
+     "body": "They fan out in the upper part of the left ventricle, between the papillary muscle tips and the underside of the mitral cusps, forming a net of cords below the valve. The chordae of each papillary muscle reach the halves of both cusps that lie nearest to it."
+    },
+    {
+     "heading": "Function",
+     "body": "They do not stretch, so in systole they act like the rigging of a parachute: they let the cusps billow until they meet but stop them from prolapsing into the left atrium. The first-order chordae control the sealing edges, which is why their failure causes the most severe leaking."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "In myxomatous mitral valve disease the chordae thicken, stretch and may rupture. A ruptured first-order chorda lets part of a cusp flail into the atrium and sharply increases the leak. This can cause sudden pulmonary oedema and is a recognised cause of acute deterioration in small-breed dogs with the disease."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nKeene BW et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. <i>J Vet Intern Med</i> 2019; 33: 1127-1140.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Chordae_tendineae_right",
+   "title": "Chordae tendineae of the tricuspid valve",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "These chordae are finer and more numerous than those on the left. They come from the great, small and subarterial papillary muscles, and some arise directly from the septal wall without a papillary muscle. As on the left, each papillary muscle supplies neighbouring parts of two cusps, so its pull draws the cusps together."
+    },
+    {
+     "heading": "Position",
+     "body": "They lie in the upper part of the right ventricle, between the papillary muscles and the underside of the cusps. Those of the septal cusp run short distances from the septum, while those from the great papillary muscle cross the chamber from the outer wall."
+    },
+    {
+     "heading": "Function",
+     "body": "They hold the cusps of the right atrioventricular valve in place during systole and prevent prolapse into the right atrium. Right ventricular pressure is low, so the load on them is smaller than on the left. Their timing depends on the papillary muscles, which receive the impulse through the right bundle branch and the septomarginal trabecula."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "In tricuspid valve dysplasia, seen especially in Labrador Retrievers, the chordae may be short, thickened or missing, with cusps tethered directly to the papillary muscles or the wall. The cusps cannot close properly and the valve leaks, enlarging the right atrium."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Left_coronary_artery",
+   "title": "Left coronary artery",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "It arises from the left aortic sinus, behind the left semilunar cusp. After a short trunk it divides into the paraconal interventricular branch (<i>ramus interventricularis paraconalis</i>) and the circumflex branch (<i>ramus circumflexus</i>). Both give branches to the walls of the ventricles and to the left atrium."
+    },
+    {
+     "heading": "Position",
+     "body": "The trunk passes between the pulmonary trunk and the left auricle. The paraconal branch descends in the paraconal interventricular groove on the left (auricular) surface towards the apex, accompanied by the great cardiac vein. The circumflex branch runs caudally in the coronary groove, under the left auricle, round the left side of the heart."
+    },
+    {
+     "heading": "Function",
+     "body": "Coronary arteries fill mainly in diastole, because contraction squeezes the vessels inside the wall during systole, most strongly in the thick left ventricle. This is one reason why very fast heart rates, which shorten diastole, can leave the heart muscle short of oxygen."
+    },
+    {
+     "heading": "In the dog",
+     "body": "The dog has left coronary dominance. The circumflex branch continues round the coronary groove and descends as the subsinuosal interventricular branch on the right (atrial) surface. The left coronary artery therefore supplies the whole left ventricle, most of the septum and part of the right ventricle. Cattle and sheep share this pattern; the dromedary does not."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017."
+    }
+   ]
+  },
+  {
+   "id": "Right_coronary_artery",
+   "title": "Right coronary artery",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "It arises from the right aortic sinus, behind the right semilunar cusp. It runs to the right in the coronary groove, giving branches to the right atrium and to the wall of the right ventricle along its way, including branches that descend over the ventricular surface towards the apex."
+    },
+    {
+     "heading": "Position",
+     "body": "From its origin it passes between the pulmonary trunk and the right auricle, then follows the coronary groove round the cranial and right sides of the heart, under the right auricle, towards the caudal (atrial) surface. In an intact heart the auricle and the fat of the groove hide much of it."
+    },
+    {
+     "heading": "Function",
+     "body": "It brings oxygenated blood to the muscle it supplies, filling mainly in diastole like the left coronary artery. Which coronary artery supplies the subsinuosal groove, and with it the caudal part of the septum, differs between species. This is called coronary dominance."
+    },
+    {
+     "heading": "In the dog",
+     "body": "Because the dog has left coronary dominance, its right coronary artery is relatively small. It supplies most of the right ventricular wall and the right atrium, and ends near the subsinuosal interventricular groove, which is supplied by the circumflex branch of the left coronary artery instead."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017."
+    }
+   ]
+  },
+  {
+   "id": "Great_cardiac_vein_and_coronary_sinus",
+   "title": "Great cardiac vein and coronary sinus",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The great cardiac vein begins near the apex and climbs the paraconal interventricular groove beside the paraconal artery. At the coronary groove it turns caudally, following the circumflex artery, and widens into the coronary sinus, a short, wide venous channel. Its opening (<i>ostium sinus coronarii</i>) lies in the right atrium, ventral to the opening of the caudal vena cava."
+    },
+    {
+     "heading": "Position",
+     "body": "The vein lies first on the left (auricular) surface of the ventricles and then in the coronary groove. The coronary sinus lies in the coronary groove on the caudal side of the heart, between the left atrium and the left ventricle, and ends in the right atrium."
+    },
+    {
+     "heading": "Function",
+     "body": "It collects most of the venous blood from the left ventricle and the septum, and receives the middle cardiac vein and smaller veins. Some blood from the heart wall returns instead by small veins that open straight into the chambers."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "A persistent left cranial vena cava, a remnant of a fetal vein, drains into the coronary sinus, which then becomes very wide. It is usually an incidental finding in dogs, seen on echocardiography or during surgery, but the widened sinus should not be mistaken for another defect."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Middle_cardiac_vein",
+   "title": "Middle cardiac vein",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The middle cardiac vein begins near the apex and runs up the subsinuosal interventricular groove beside the subsinuosal interventricular artery. It collects veins from the adjoining walls of both ventricles and the caudal part of the septum, and ends in the coronary sinus close to its opening into the right atrium."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies on the right (atrial) surface of the ventricles, in the subsinuosal groove, which marks the caudal edge of the interventricular septum on the outside of the heart. Like the other coronary vessels, it is partly embedded in the fat of its groove."
+    },
+    {
+     "heading": "Function",
+     "body": "It returns deoxygenated blood from the muscle supplied by the subsinuosal artery. The great and middle cardiac veins together drain most of the ventricular wall, the great vein the left surface and the middle vein the right. Blood from the right ventricular wall also returns by small veins that open directly into the right atrium."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017."
+    }
+   ]
+  },
+  {
+   "id": "Sinoatrial_node",
+   "title": "Sinoatrial node (pacemaker)",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "A small, elongated mass of specialised heart muscle cells lying just under the epicardium, with few contractile fibres, set in connective tissue round a central artery. Its cells depolarise on their own, faster than any other heart tissue. In this model the conduction system is drawn much larger than life so that it can be seen and tapped. The real node is only millimetres thick."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies in the wall of the right atrium at the junction with the cranial vena cava, along the <i>sulcus terminalis</i>. It cannot be seen with the naked eye; its position is known from serial microscopic sections. Vagal and sympathetic nerve fibres reach it here and adjust its rate."
+    },
+    {
+     "heading": "Function",
+     "body": "Each impulse starts here, spreads across both atria so that they contract, and reaches the atrioventricular node. The rate is set by the balance of the autonomic nerves: vagal (parasympathetic) activity slows it and sympathetic activity speeds it up. If the node fails, slower pacemakers further down the conduction system take over."
+    },
+    {
+     "heading": "In the dog",
+     "body": "The resting heart rate of the dog is about 70 to 120 beats per minute. Healthy dogs often have a respiratory sinus arrhythmia: the rate rises during inspiration and falls during expiration as vagal tone changes. This is normal and is not a sign of disease."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Sick sinus syndrome is a disorder of sinus node function seen mostly in older Miniature Schnauzers and West Highland White Terriers. Long pauses without a beat cause weakness or fainting, sometimes alternating with fast rhythms. Dogs that do not respond to drugs are usually treated with an artificial pacemaker."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\n<i>Merck Veterinary Manual</i>: Resting heart rates (table adapted from <i>Dukes' Physiology of Domestic Animals</i>, 12th ed., 2004).\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Atrioventricular_node",
+   "title": "Atrioventricular node",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "A small, compact mass of specialised muscle cells. Its cells are small and have few connections with each other, so the impulse passes through slowly. It continues without a sharp boundary into the atrioventricular bundle. In this model the conduction system is drawn much larger than life so that it can be seen and tapped."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies in the lower part of the interatrial septum, on the right atrial side, close to the opening of the coronary sinus and just above the attachment of the septal cusp of the right atrioventricular valve. From here the bundle runs into the fibrous skeleton."
+    },
+    {
+     "heading": "Function",
+     "body": "It is the only normal gateway from the atria to the ventricles. Its slow conduction delays the impulse briefly, so the atria finish emptying before the ventricles contract; this delay makes up most of the PR interval of the ECG. It also limits how many impulses reach the ventricles when the atria fire very fast, as in atrial fibrillation."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Atrioventricular block occurs when conduction through the node or bundle slows or fails. First-degree block only lengthens the PR interval. In second-degree block some beats are not conducted; occasional blocked beats can occur in healthy dogs at rest when vagal tone is high. In third-degree (complete) block no impulses pass, the ventricles beat slowly from an escape rhythm, and an artificial pacemaker is usually needed."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Atrioventricular_bundle",
+   "title": "Atrioventricular bundle (bundle of His)",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The bundle continues from the atrioventricular node as a short cord of specialised fibres. It pierces the right fibrous trigone of the fibrous skeleton, runs along the top of the interventricular septum at the edge of its membranous part, and divides into the right and left bundle branches. In this model the conduction system is drawn much larger than life so that it can be seen and tapped."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies deep at the heart base, where the atrial and ventricular septa meet, beneath the root of the aorta and close to the septal cusp of the right atrioventricular valve. This is also where most ventricular septal defects occur."
+    },
+    {
+     "heading": "Function",
+     "body": "Because the fibrous skeleton insulates the atria from the ventricles, the bundle is the only route by which the impulse reaches the ventricles. Its fibres conduct fast, so after the delay in the node the impulse reaches both bundle branches almost at once and the two ventricles contract together."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Disease of the bundle, from fibrosis, inflammation or injury near the membranous septum, can cause complete atrioventricular block, so that the ventricles beat slowly from their own escape rhythm. Its position next to the usual site of ventricular septal defects is why surgeons repairing these defects must take care to avoid it."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Left_bundle_branch",
+   "title": "Left bundle branch",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The left bundle branch leaves the atrioventricular bundle at the top of the muscular septum and spreads under the endocardium of the left septal surface as a broad, flat sheet that splits into several fascicles. These run towards the apex and the bases of the two left papillary muscles, then continue as Purkinje fibres. In this model the conduction system is drawn much larger than life so that it can be seen and tapped."
+    },
+    {
+     "heading": "Position",
+     "body": "It lies just under the endocardium on the left side of the interventricular septum, fanning out from below the aortic valve towards the apex. Some of its fibres may cross the cavity in thin strands (false tendons) to reach the outer wall."
+    },
+    {
+     "heading": "Function",
+     "body": "It carries the impulse quickly to the left side of the septum, the apex and the papillary muscles of the left ventricle. Activation of the left ventricle therefore starts on the septum and spreads outwards from the endocardium, and the papillary muscles tense their chordae at the start of contraction."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "If the left bundle branch is blocked, the left ventricle is activated slowly, from muscle cell to muscle cell, starting from the right side. The ECG then shows a wide QRS complex that is positive in lead II. In dogs this usually points to disease of the left ventricle, such as cardiomyopathy or fibrosis, rather than a harmless variant."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Right_bundle_branch",
+   "title": "Right bundle branch",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "The right bundle branch is a narrow, rounded cord, unlike the broad left branch. It leaves the atrioventricular bundle, runs under the endocardium or just within the muscle of the right septal surface, and crosses to the outer wall inside the septomarginal trabecula before breaking up into Purkinje fibres. In this model the conduction system is drawn much larger than life so that it can be seen and tapped."
+    },
+    {
+     "heading": "Position",
+     "body": "It runs down the right side of the interventricular septum, from below the septal cusp of the right atrioventricular valve towards the base of the great papillary muscle, which it reaches through the septomarginal trabecula. Being a thin cord rather than a broad sheet, it can be interrupted by a small lesion."
+    },
+    {
+     "heading": "Function",
+     "body": "It brings the impulse to the right side of the septum and, through the septomarginal trabecula, to the great papillary muscle and the outer wall of the right ventricle. This lets the right ventricle contract together with the left, with its papillary muscles tensed in time."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Right bundle branch block makes the right ventricle activate late, and the ECG shows a wide QRS complex with deep S waves in lead II. In dogs it is often found by chance in otherwise healthy animals, but it can also accompany right heart enlargement or congenital defects, so it is usually checked with echocardiography."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999."
+    }
+   ]
+  },
+  {
+   "id": "Purkinje_fibres",
+   "title": "Purkinje fibres",
+   "sections": [
+    {
+     "heading": "Structure",
+     "body": "Purkinje fibres are large, pale muscle cells, rich in glycogen and with few myofibrils, joined end to end into a network. They continue from the bundle branches and spread beneath the endocardium of both ventricles. In this model they are drawn as a few thick strands, much larger and simpler than life, so that they can be seen and tapped."
+    },
+    {
+     "heading": "Position",
+     "body": "They form a branching net just beneath the endocardium of both ventricles, covering the septum, the papillary muscles and the inner surface of the outer walls. Thin strands also cross the ventricular cavities inside the septomarginal trabecula and in some false tendons."
+    },
+    {
+     "heading": "Function",
+     "body": "They conduct faster than any other heart tissue, so the impulse reaches the whole inner surface of the ventricles very quickly. Contraction starts near the apex and the septum and spreads towards the base, squeezing blood up towards the aortic and pulmonary valves."
+    },
+    {
+     "heading": "Species differences",
+     "body": "How deep the fibres reach into the wall differs between species. In the dog, as in people, they stay mainly near the endocardium, and the wall is activated from the inside outwards. In hoofed animals such as the horse and ox they penetrate deep into the wall, so large areas are activated almost at once. This is why ECG criteria for chamber enlargement are useful in dogs but of little value in horses and cattle. The pattern in the camel is not well documented."
+    },
+    {
+     "heading": "Clinical relevance",
+     "body": "Many ventricular arrhythmias arise in the ventricular muscle or the Purkinje network. In Boxers and Dobermanns with cardiomyopathy, frequent ventricular premature beats and runs of ventricular tachycardia can cause fainting or sudden death, and a 24-hour Holter recording is used to count them."
+    },
+    {
+     "heading": "Sources",
+     "body": "Evans HE, de Lahunta A. <i>Miller's Anatomy of the Dog</i>, 4th ed. Elsevier Saunders, 2013.\nK\u00f6nig HE, Liebich H-G (eds). <i>Veterinary Anatomy of Domestic Animals: Textbook and Colour Atlas</i>, 7th ed. Thieme, 2020.\nDyce KM, Sack WO, Wensing CJG. <i>Textbook of Veterinary Anatomy</i>, 4th ed. Saunders Elsevier, 2010.\nInternational Committee on Veterinary Gross Anatomical Nomenclature. <i>Nomina Anatomica Veterinaria</i>, 6th ed. 2017.\nHamlin RL, Smith CR. Categorization of common domestic mammals based upon their ventricular activation process. <i>Ann N Y Acad Sci</i> 1965; 127: 195-203.\nFox PR, Sisson D, Mo\u00efse NS (eds). <i>Textbook of Canine and Feline Cardiology</i>, 2nd ed. WB Saunders, 1999.\nWess G et al. European Society of Veterinary Cardiology screening guidelines for dilated cardiomyopathy in Doberman Pinschers. <i>J Vet Cardiol</i> 2017; 19: 405-415."
+    }
+   ]
+  }
+ ],
+ "credit": "Text written for this project from veterinary anatomy texts; not reviewed by a veterinarian.",
+ "frame": {
+  "origin": [
+   0.0023,
+   -0.00127,
+   0.00861
+  ],
+  "x": [
+   -0.95106,
+   0.0,
+   0.30902
+  ],
+  "y": [
+   0.22964,
+   0.66913,
+   0.70677
+  ],
+  "z": [
+   0.20677,
+   -0.74314,
+   0.63638
+  ],
+  "scale": 0.072
+ },
+ "flows": [
+  {
+   "blood": "venous",
+   "phase": "always",
+   "points": [
+    0.02864,
+    0.0417,
+    0.03143,
+    0.02827,
+    0.04052,
+    0.03027,
+    0.02788,
+    0.03937,
+    0.02909,
+    0.0275,
+    0.03823,
+    0.0279,
+    0.02711,
+    0.03709,
+    0.02671,
+    0.02672,
+    0.03595,
+    0.02552,
+    0.02634,
+    0.03478,
+    0.02435,
+    0.02597,
+    0.03359,
+    0.02321,
+    0.02562,
+    0.03235,
+    0.02212,
+    0.02528,
+    0.03105,
+    0.02109,
+    0.02497,
+    0.02967,
+    0.02014,
+    0.02471,
+    0.02822,
+    0.01932,
+    0.02447,
+    0.02671,
+    0.0186,
+    0.02426,
+    0.02516,
+    0.01795,
+    0.02407,
+    0.02358,
+    0.01736,
+    0.02389,
+    0.022,
+    0.0168,
+    0.02371,
+    0.0204,
+    0.01625,
+    0.02352,
+    0.01882,
+    0.01567,
+    0.02331,
+    0.01728,
+    0.01502,
+    0.02307,
+    0.01578,
+    0.01427,
+    0.02281,
+    0.01431,
+    0.01347,
+    0.02253,
+    0.01287,
+    0.01262,
+    0.02224,
+    0.01146,
+    0.01174,
+    0.02197,
+    0.01002,
+    0.01088
+   ]
+  },
+  {
+   "blood": "venous",
+   "phase": "always",
+   "points": [
+    0.01262,
+    0.0129,
+    -0.01788,
+    0.01303,
+    0.01262,
+    -0.01663,
+    0.01343,
+    0.01233,
+    -0.01538,
+    0.01384,
+    0.01204,
+    -0.01414,
+    0.01424,
+    0.01176,
+    -0.01289,
+    0.01464,
+    0.01147,
+    -0.01165,
+    0.01505,
+    0.0112,
+    -0.0104,
+    0.01546,
+    0.01092,
+    -0.00915,
+    0.01586,
+    0.01066,
+    -0.0079,
+    0.01627,
+    0.01037,
+    -0.00666,
+    0.01667,
+    0.01007,
+    -0.00541,
+    0.01707,
+    0.00977,
+    -0.00417,
+    0.01748,
+    0.00948,
+    -0.00293,
+    0.01788,
+    0.00921,
+    -0.00168,
+    0.01829,
+    0.00896,
+    -0.00043,
+    0.0187,
+    0.00875,
+    0.00083,
+    0.01911,
+    0.00861,
+    0.0021,
+    0.01953,
+    0.00857,
+    0.00337,
+    0.01994,
+    0.00866,
+    0.00465,
+    0.02035,
+    0.00885,
+    0.00591,
+    0.02075,
+    0.00913,
+    0.00716,
+    0.02116,
+    0.00945,
+    0.00839,
+    0.02156,
+    0.00976,
+    0.00963,
+    0.02197,
+    0.01002,
+    0.01088
+   ]
+  },
+  {
+   "blood": "venous",
+   "phase": "diastole",
+   "points": [
+    0.02197,
+    0.01002,
+    0.01088,
+    0.02131,
+    0.00828,
+    0.01038,
+    0.02066,
+    0.00652,
+    0.00995,
+    0.02,
+    0.00475,
+    0.00955,
+    0.01934,
+    0.00299,
+    0.00914,
+    0.01868,
+    0.00123,
+    0.00867,
+    0.01804,
+    -0.00049,
+    0.0081,
+    0.01741,
+    -0.00217,
+    0.0074,
+    0.0168,
+    -0.00379,
+    0.00654,
+    0.0162,
+    -0.0053,
+    0.00552,
+    0.01558,
+    -0.00671,
+    0.00436,
+    0.01497,
+    -0.00805,
+    0.00311,
+    0.01437,
+    -0.00934,
+    0.00181,
+    0.01379,
+    -0.01062,
+    0.00049,
+    0.01324,
+    -0.01188,
+    -0.00086,
+    0.01275,
+    -0.01317,
+    -0.00221,
+    0.01233,
+    -0.01449,
+    -0.00354,
+    0.01202,
+    -0.01591,
+    -0.00482,
+    0.01195,
+    -0.01745,
+    -0.00596,
+    0.01225,
+    -0.0191,
+    -0.00691,
+    0.01292,
+    -0.02075,
+    -0.00764,
+    0.01381,
+    -0.02236,
+    -0.0082,
+    0.01476,
+    -0.02396,
+    -0.00871,
+    0.01556,
+    -0.0256,
+    -0.00934
+   ]
+  },
+  {
+   "blood": "venous",
+   "phase": "systole",
+   "points": [
+    0.01556,
+    -0.0256,
+    -0.00934,
+    0.01381,
+    -0.02612,
+    -0.00533,
+    0.01205,
+    -0.02676,
+    -0.00135,
+    0.01034,
+    -0.02707,
+    0.0027,
+    0.0088,
+    -0.0266,
+    0.00679,
+    0.00751,
+    -0.02541,
+    0.01083,
+    0.00636,
+    -0.02382,
+    0.01478,
+    0.00529,
+    -0.02196,
+    0.01862,
+    0.00423,
+    -0.01985,
+    0.02235,
+    0.00312,
+    -0.01742,
+    0.02584,
+    0.00202,
+    -0.01454,
+    0.029,
+    0.00109,
+    -0.01138,
+    0.03192,
+    0.00065,
+    -0.00814,
+    0.03486,
+    0.00138,
+    -0.0052,
+    0.03804,
+    0.00194,
+    -0.00154,
+    0.04031,
+    0.00097,
+    0.00271,
+    0.04041,
+    -0.0004,
+    0.00679,
+    0.03949,
+    -0.00192,
+    0.01074,
+    0.03828,
+    -0.0036,
+    0.0146,
+    0.03696,
+    -0.00561,
+    0.01831,
+    0.0357,
+    -0.009,
+    0.02078,
+    0.03506,
+    -0.01336,
+    0.02033,
+    0.03506,
+    -0.01768,
+    0.02044,
+    0.03419,
+    -0.02195,
+    0.02035,
+    0.03313
+   ]
+  },
+  {
+   "blood": "venous",
+   "phase": "systole",
+   "points": [
+    -0.00603,
+    0.01891,
+    0.03552,
+    -0.00563,
+    0.01946,
+    0.03436,
+    -0.00524,
+    0.02002,
+    0.03319,
+    -0.00488,
+    0.02059,
+    0.03203,
+    -0.00452,
+    0.02116,
+    0.03086,
+    -0.00417,
+    0.02174,
+    0.02969,
+    -0.00381,
+    0.02232,
+    0.02853,
+    -0.00345,
+    0.02289,
+    0.02736,
+    -0.00307,
+    0.02345,
+    0.02619,
+    -0.00267,
+    0.02401,
+    0.02503,
+    -0.00224,
+    0.02454,
+    0.02387,
+    -0.00177,
+    0.02506,
+    0.02271,
+    -0.00125,
+    0.02554,
+    0.02157,
+    -0.00065,
+    0.02598,
+    0.02044,
+    3e-05,
+    0.02635,
+    0.01934,
+    0.00081,
+    0.02666,
+    0.01829,
+    0.00168,
+    0.02689,
+    0.01728,
+    0.00262,
+    0.02705,
+    0.01633,
+    0.00362,
+    0.02716,
+    0.01542,
+    0.00464,
+    0.02723,
+    0.01455,
+    0.00569,
+    0.02729,
+    0.0137,
+    0.00673,
+    0.02735,
+    0.01284,
+    0.00775,
+    0.02743,
+    0.01196,
+    0.00873,
+    0.02755,
+    0.01105
+   ]
+  },
+  {
+   "blood": "arterial",
+   "phase": "diastole",
+   "points": [
+    -0.0094,
+    0.02077,
+    0.00987,
+    -0.00933,
+    0.01869,
+    0.00945,
+    -0.00924,
+    0.01659,
+    0.0091,
+    -0.00913,
+    0.01448,
+    0.00878,
+    -0.00903,
+    0.01238,
+    0.00844,
+    -0.00896,
+    0.01029,
+    0.00801,
+    -0.00894,
+    0.00824,
+    0.00746,
+    -0.009,
+    0.00624,
+    0.00673,
+    -0.00915,
+    0.00433,
+    0.00579,
+    -0.00939,
+    0.00253,
+    0.00467,
+    -0.0097,
+    0.00082,
+    0.00344,
+    -0.01004,
+    -0.00082,
+    0.00212,
+    -0.0104,
+    -0.00241,
+    0.00075,
+    -0.01077,
+    -0.00398,
+    -0.00065,
+    -0.01113,
+    -0.00553,
+    -0.00207,
+    -0.01147,
+    -0.00709,
+    -0.00348,
+    -0.01175,
+    -0.00868,
+    -0.00487,
+    -0.01198,
+    -0.01029,
+    -0.00625,
+    -0.01217,
+    -0.01188,
+    -0.00765,
+    -0.01233,
+    -0.01346,
+    -0.00907,
+    -0.01247,
+    -0.01503,
+    -0.01051,
+    -0.0126,
+    -0.0166,
+    -0.01195,
+    -0.01273,
+    -0.01817,
+    -0.01339,
+    -0.01288,
+    -0.01974,
+    -0.01481
+   ]
+  },
+  {
+   "blood": "arterial",
+   "phase": "systole",
+   "points": [
+    -0.01288,
+    -0.01974,
+    -0.01481,
+    -0.0103,
+    -0.01773,
+    -0.01049,
+    -0.00772,
+    -0.01573,
+    -0.00617,
+    -0.0052,
+    -0.01361,
+    -0.00186,
+    -0.00278,
+    -0.01135,
+    0.00243,
+    -0.00041,
+    -0.00901,
+    0.0067,
+    0.00192,
+    -0.00661,
+    0.01097,
+    0.00418,
+    -0.00415,
+    0.01523,
+    0.00631,
+    -0.00197,
+    0.0197,
+    0.00806,
+    5e-05,
+    0.02432,
+    0.00885,
+    0.00492,
+    0.02642,
+    0.00925,
+    0.01024,
+    0.02731,
+    0.00949,
+    0.01563,
+    0.02782,
+    0.00959,
+    0.02105,
+    0.02808,
+    0.00946,
+    0.02646,
+    0.02805,
+    0.00877,
+    0.03178,
+    0.02738,
+    0.007,
+    0.03645,
+    0.02537,
+    0.00449,
+    0.04002,
+    0.02218,
+    0.00166,
+    0.04276,
+    0.01848,
+    -0.00135,
+    0.04463,
+    0.01439,
+    -0.00408,
+    0.04594,
+    0.00989,
+    -0.0061,
+    0.04643,
+    0.0049,
+    -0.00762,
+    0.04623,
+    -0.00029,
+    -0.00914,
+    0.04601,
+    -0.00549
+   ]
+  },
+  {
+   "blood": "arterial",
+   "phase": "always",
+   "points": [
+    0.00625,
+    0.02601,
+    -0.00291,
+    0.00557,
+    0.02578,
+    -0.00236,
+    0.00489,
+    0.02555,
+    -0.0018,
+    0.00421,
+    0.02533,
+    -0.00125,
+    0.00353,
+    0.0251,
+    -0.00069,
+    0.00285,
+    0.02487,
+    -0.00013,
+    0.00217,
+    0.02464,
+    0.00042,
+    0.00149,
+    0.02442,
+    0.00098,
+    0.00081,
+    0.02419,
+    0.00153,
+    0.00013,
+    0.02396,
+    0.00209,
+    -0.00055,
+    0.02373,
+    0.00265,
+    -0.00123,
+    0.02351,
+    0.0032,
+    -0.00192,
+    0.02328,
+    0.00376,
+    -0.0026,
+    0.02305,
+    0.00431,
+    -0.00328,
+    0.02282,
+    0.00487,
+    -0.00396,
+    0.02259,
+    0.00543,
+    -0.00464,
+    0.02237,
+    0.00598,
+    -0.00532,
+    0.02214,
+    0.00654,
+    -0.006,
+    0.02191,
+    0.00709,
+    -0.00668,
+    0.02168,
+    0.00765,
+    -0.00736,
+    0.02146,
+    0.00821,
+    -0.00804,
+    0.02123,
+    0.00876,
+    -0.00872,
+    0.021,
+    0.00932,
+    -0.0094,
+    0.02077,
+    0.00987
+   ]
+  },
+  {
+   "blood": "arterial",
+   "phase": "always",
+   "points": [
+    -0.00219,
+    0.02993,
+    -0.00745,
+    -0.0025,
+    0.02954,
+    -0.0067,
+    -0.00282,
+    0.02914,
+    -0.00594,
+    -0.00313,
+    0.02874,
+    -0.00519,
+    -0.00344,
+    0.02834,
+    -0.00444,
+    -0.00376,
+    0.02794,
+    -0.00368,
+    -0.00407,
+    0.02754,
+    -0.00293,
+    -0.00438,
+    0.02715,
+    -0.00218,
+    -0.0047,
+    0.02675,
+    -0.00142,
+    -0.00501,
+    0.02635,
+    -0.00067,
+    -0.00533,
+    0.02595,
+    8e-05,
+    -0.00564,
+    0.02555,
+    0.00084,
+    -0.00595,
+    0.02516,
+    0.00159,
+    -0.00627,
+    0.02476,
+    0.00234,
+    -0.00658,
+    0.02436,
+    0.0031,
+    -0.00689,
+    0.02396,
+    0.00385,
+    -0.00721,
+    0.02356,
+    0.0046,
+    -0.00752,
+    0.02316,
+    0.00536,
+    -0.00783,
+    0.02277,
+    0.00611,
+    -0.00815,
+    0.02237,
+    0.00686,
+    -0.00846,
+    0.02197,
+    0.00762,
+    -0.00877,
+    0.02157,
+    0.00837,
+    -0.00909,
+    0.02117,
+    0.00912,
+    -0.0094,
+    0.02077,
+    0.00987
+   ]
+  },
+  {
+   "blood": "arterial",
+   "phase": "always",
+   "points": [
+    -0.02881,
+    0.02806,
+    0.00742,
+    -0.02797,
+    0.02775,
+    0.00753,
+    -0.02713,
+    0.02743,
+    0.00764,
+    -0.02628,
+    0.02711,
+    0.00774,
+    -0.02544,
+    0.0268,
+    0.00785,
+    -0.02459,
+    0.02648,
+    0.00796,
+    -0.02375,
+    0.02616,
+    0.00806,
+    -0.02291,
+    0.02585,
+    0.00817,
+    -0.02206,
+    0.02553,
+    0.00828,
+    -0.02122,
+    0.02521,
+    0.00838,
+    -0.02037,
+    0.0249,
+    0.00849,
+    -0.01953,
+    0.02458,
+    0.0086,
+    -0.01869,
+    0.02426,
+    0.0087,
+    -0.01784,
+    0.02394,
+    0.00881,
+    -0.017,
+    0.02363,
+    0.00891,
+    -0.01615,
+    0.02331,
+    0.00902,
+    -0.01531,
+    0.02299,
+    0.00913,
+    -0.01447,
+    0.02268,
+    0.00923,
+    -0.01362,
+    0.02236,
+    0.00934,
+    -0.01278,
+    0.02204,
+    0.00945,
+    -0.01193,
+    0.02173,
+    0.00955,
+    -0.01109,
+    0.02141,
+    0.00966,
+    -0.01025,
+    0.02109,
+    0.00977,
+    -0.0094,
+    0.02077,
+    0.00987
+   ]
+  },
+  {
+   "blood": "arterial",
+   "phase": "always",
+   "points": [
+    -0.02371,
+    0.02699,
+    -0.004,
+    -0.02309,
+    0.02672,
+    -0.00339,
+    -0.02247,
+    0.02645,
+    -0.00279,
+    -0.02185,
+    0.02618,
+    -0.00219,
+    -0.02123,
+    0.02591,
+    -0.00158,
+    -0.0206,
+    0.02564,
+    -0.00098,
+    -0.01998,
+    0.02537,
+    -0.00038,
+    -0.01936,
+    0.0251,
+    0.00022,
+    -0.01874,
+    0.02483,
+    0.00083,
+    -0.01811,
+    0.02456,
+    0.00143,
+    -0.01749,
+    0.02429,
+    0.00203,
+    -0.01687,
+    0.02402,
+    0.00264,
+    -0.01625,
+    0.02375,
+    0.00324,
+    -0.01562,
+    0.02348,
+    0.00384,
+    -0.015,
+    0.02321,
+    0.00445,
+    -0.01438,
+    0.02294,
+    0.00505,
+    -0.01376,
+    0.02267,
+    0.00565,
+    -0.01314,
+    0.0224,
+    0.00626,
+    -0.01251,
+    0.02213,
+    0.00686,
+    -0.01189,
+    0.02186,
+    0.00746,
+    -0.01127,
+    0.02159,
+    0.00807,
+    -0.01065,
+    0.02132,
+    0.00867,
+    -0.01002,
+    0.02105,
+    0.00927,
+    -0.0094,
+    0.02077,
+    0.00987
+   ]
+  },
+  {
+   "blood": "arterial",
+   "phase": "always",
+   "points": [
+    -0.01277,
+    0.02483,
+    -0.01033,
+    -0.01262,
+    0.02465,
+    -0.00945,
+    -0.01248,
+    0.02447,
+    -0.00857,
+    -0.01233,
+    0.0243,
+    -0.00769,
+    -0.01219,
+    0.02412,
+    -0.00682,
+    -0.01204,
+    0.02395,
+    -0.00594,
+    -0.01189,
+    0.02377,
+    -0.00506,
+    -0.01175,
+    0.02359,
+    -0.00418,
+    -0.0116,
+    0.02342,
+    -0.0033,
+    -0.01145,
+    0.02324,
+    -0.00242,
+    -0.01131,
+    0.02306,
+    -0.00155,
+    -0.01116,
+    0.02289,
+    -0.00067,
+    -0.01101,
+    0.02271,
+    0.00021,
+    -0.01087,
+    0.02254,
+    0.00109,
+    -0.01072,
+    0.02236,
+    0.00197,
+    -0.01057,
+    0.02218,
+    0.00285,
+    -0.01043,
+    0.02201,
+    0.00373,
+    -0.01028,
+    0.02183,
+    0.0046,
+    -0.01013,
+    0.02166,
+    0.00548,
+    -0.00999,
+    0.02148,
+    0.00636,
+    -0.00984,
+    0.0213,
+    0.00724,
+    -0.00969,
+    0.02113,
+    0.00812,
+    -0.00955,
+    0.02095,
+    0.009,
+    -0.0094,
+    0.02077,
+    0.00987
+   ]
+  }
+ ],
+ "overview": "The dog's heart is rounded and egg-shaped, with a blunt apex. It lies low in the chest between the lungs, roughly from the third to the sixth rib, with the apex pointing caudally and to the left, close to the sternum. At rest it beats about 70 to 120 times a minute. Look for three canine features: the left coronary artery supplies both interventricular grooves, the right atrioventricular valve has two main cusps, and there is no heart bone. Tap any part to learn more."
+}

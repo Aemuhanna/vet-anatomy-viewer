@@ -1,0 +1,6903 @@
+{
+ "natural": [
+  {
+   "key": "bone",
+   "rgb": [
+    0.86,
+    0.82,
+    0.7
+   ]
+  },
+  {
+   "key": "cartilage",
+   "rgb": [
+    0.7,
+    0.8,
+    0.84
+   ]
+  },
+  {
+   "key": "tooth",
+   "rgb": [
+    0.95,
+    0.93,
+    0.85
+   ]
+  },
+  {
+   "key": "muscle",
+   "rgb": [
+    0.55,
+    0.13,
+    0.12
+   ]
+  },
+  {
+   "key": "tendon",
+   "rgb": [
+    0.88,
+    0.85,
+    0.76
+   ]
+  },
+  {
+   "key": "diaphragm",
+   "rgb": [
+    0.5,
+    0.13,
+    0.13
+   ]
+  },
+  {
+   "key": "skin",
+   "rgb": [
+    0.76,
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "key": "callus",
+   "rgb": [
+    0.3,
+    0.24,
+    0.19
+   ]
+  },
+  {
+   "key": "pad",
+   "rgb": [
+    0.25,
+    0.21,
+    0.18
+   ]
+  },
+  {
+   "key": "nail",
+   "rgb": [
+    0.12,
+    0.11,
+    0.1
+   ]
+  },
+  {
+   "key": "lip",
+   "rgb": [
+    0.45,
+    0.33,
+    0.27
+   ]
+  },
+  {
+   "key": "eye",
+   "rgb": [
+    0.1,
+    0.07,
+    0.05
+   ]
+  },
+  {
+   "key": "heart",
+   "rgb": [
+    0.52,
+    0.1,
+    0.11
+   ]
+  },
+  {
+   "key": "lung",
+   "rgb": [
+    0.86,
+    0.56,
+    0.58
+   ]
+  },
+  {
+   "key": "liver",
+   "rgb": [
+    0.38,
+    0.11,
+    0.09
+   ]
+  },
+  {
+   "key": "spleen",
+   "rgb": [
+    0.42,
+    0.14,
+    0.28
+   ]
+  },
+  {
+   "key": "stomach",
+   "rgb": [
+    0.8,
+    0.68,
+    0.6
+   ]
+  },
+  {
+   "key": "intestine",
+   "rgb": [
+    0.86,
+    0.62,
+    0.56
+   ]
+  },
+  {
+   "key": "kidney",
+   "rgb": [
+    0.48,
+    0.17,
+    0.14
+   ]
+  },
+  {
+   "key": "bladder",
+   "rgb": [
+    0.86,
+    0.78,
+    0.55
+   ]
+  },
+  {
+   "key": "brain",
+   "rgb": [
+    0.88,
+    0.74,
+    0.7
+   ]
+  },
+  {
+   "key": "nerve",
+   "rgb": [
+    0.95,
+    0.9,
+    0.62
+   ]
+  },
+  {
+   "key": "artery",
+   "rgb": [
+    0.75,
+    0.08,
+    0.1
+   ]
+  },
+  {
+   "key": "vein",
+   "rgb": [
+    0.22,
+    0.24,
+    0.55
+   ]
+  },
+  {
+   "key": "trachea",
+   "rgb": [
+    0.86,
+    0.82,
+    0.76
+   ]
+  },
+  {
+   "key": "esophagus",
+   "rgb": [
+    0.74,
+    0.44,
+    0.42
+   ]
+  },
+  {
+   "key": "testis",
+   "rgb": [
+    0.9,
+    0.86,
+    0.8
+   ]
+  },
+  {
+   "key": "gland",
+   "rgb": [
+    0.82,
+    0.62,
+    0.5
+   ]
+  },
+  {
+   "key": "penis",
+   "rgb": [
+    0.72,
+    0.38,
+    0.38
+   ]
+  },
+  {
+   "key": "dulla",
+   "rgb": [
+    0.85,
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "key": "tongue",
+   "rgb": [
+    0.74,
+    0.4,
+    0.42
+   ]
+  },
+  {
+   "key": "fat",
+   "rgb": [
+    0.95,
+    0.86,
+    0.6
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name": "Vertebra_C1",
+   "layer": "Bones",
+   "display": "Atlas (C1)",
+   "latin": "Atlas C1",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.328,
+    0.189
+   ],
+   "tris_hi": 2550,
+   "tris_lo": 1010
+  },
+  {
+   "name": "Vertebra_C2",
+   "layer": "Bones",
+   "display": "Axis (C2)",
+   "latin": "Axis C2",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.397,
+    0.189
+   ],
+   "tris_hi": 2550,
+   "tris_lo": 1010
+  },
+  {
+   "name": "Vertebra_C3",
+   "layer": "Bones",
+   "display": "Cervical vertebra C3",
+   "latin": "Vertebra cervicalis C3",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.466,
+    0.189
+   ],
+   "tris_hi": 2550,
+   "tris_lo": 1010
+  },
+  {
+   "name": "Vertebra_C4",
+   "layer": "Bones",
+   "display": "Cervical vertebra C4",
+   "latin": "Vertebra cervicalis C4",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.535,
+    0.189
+   ],
+   "tris_hi": 2550,
+   "tris_lo": 1010
+  },
+  {
+   "name": "Vertebra_C5",
+   "layer": "Bones",
+   "display": "Cervical vertebra C5",
+   "latin": "Vertebra cervicalis C5",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.605,
+    0.189
+   ],
+   "tris_hi": 2550,
+   "tris_lo": 1010
+  },
+  {
+   "name": "Vertebra_C6",
+   "layer": "Bones",
+   "display": "Cervical vertebra C6",
+   "latin": "Vertebra cervicalis C6",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.628,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 2550,
+   "tris_lo": 1010
+  },
+  {
+   "name": "Vertebra_C7",
+   "layer": "Bones",
+   "display": "Cervical vertebra C7",
+   "latin": "Vertebra cervicalis C7",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.559,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 2550,
+   "tris_lo": 1010
+  },
+  {
+   "name": "Vertebra_T1",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T1",
+   "latin": "Vertebra thoracica T1",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.39,
+    0.225
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T2",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T2",
+   "latin": "Vertebra thoracica T2",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.472,
+    0.225
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T3",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T3",
+   "latin": "Vertebra thoracica T3",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.555,
+    0.225
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T4",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T4",
+   "latin": "Vertebra thoracica T4",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.637,
+    0.225
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T5",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T5",
+   "latin": "Vertebra thoracica T5",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.72,
+    0.225
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T6",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T6",
+   "latin": "Vertebra thoracica T6",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.747,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T7",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T7",
+   "latin": "Vertebra thoracica T7",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.665,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T8",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T8",
+   "latin": "Vertebra thoracica T8",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.488,
+    0.349
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T9",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T9",
+   "latin": "Vertebra thoracica T9",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.557,
+    0.349
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T10",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T10",
+   "latin": "Vertebra thoracica T10",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.626,
+    0.349
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T11",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T11",
+   "latin": "Vertebra thoracica T11",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.696,
+    0.349
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_T12",
+   "layer": "Bones",
+   "display": "Thoracic vertebra T12",
+   "latin": "Vertebra thoracica T12",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.765,
+    0.349
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_L1",
+   "layer": "Bones",
+   "display": "Lumbar vertebra L1",
+   "latin": "Vertebra lumbalis L1",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.788,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_L2",
+   "layer": "Bones",
+   "display": "Lumbar vertebra L2",
+   "latin": "Vertebra lumbalis L2",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.719,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_L3",
+   "layer": "Bones",
+   "display": "Lumbar vertebra L3",
+   "latin": "Vertebra lumbalis L3",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.328,
+    0.189
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_L4",
+   "layer": "Bones",
+   "display": "Lumbar vertebra L4",
+   "latin": "Vertebra lumbalis L4",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.397,
+    0.189
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_L5",
+   "layer": "Bones",
+   "display": "Lumbar vertebra L5",
+   "latin": "Vertebra lumbalis L5",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.466,
+    0.189
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_L6",
+   "layer": "Bones",
+   "display": "Lumbar vertebra L6",
+   "latin": "Vertebra lumbalis L6",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.535,
+    0.189
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Vertebra_L7",
+   "layer": "Bones",
+   "display": "Lumbar vertebra L7",
+   "latin": "Vertebra lumbalis L7",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.605,
+    0.189
+   ],
+   "tris_hi": 1062,
+   "tris_lo": 420
+  },
+  {
+   "name": "Sacrum",
+   "layer": "Bones",
+   "display": "Sacrum (5 fused vertebrae)",
+   "latin": "Os sacrum",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.628,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Vertebra_Cd1",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd1",
+   "latin": "Vertebra caudalis Cd1",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.559,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd2",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd2",
+   "latin": "Vertebra caudalis Cd2",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.39,
+    0.225
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd3",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd3",
+   "latin": "Vertebra caudalis Cd3",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.472,
+    0.225
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd4",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd4",
+   "latin": "Vertebra caudalis Cd4",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.555,
+    0.225
+   ],
+   "tris_hi": 380,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd5",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd5",
+   "latin": "Vertebra caudalis Cd5",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.637,
+    0.225
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd6",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd6",
+   "latin": "Vertebra caudalis Cd6",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.72,
+    0.225
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd7",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd7",
+   "latin": "Vertebra caudalis Cd7",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.747,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd8",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd8",
+   "latin": "Vertebra caudalis Cd8",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.665,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd9",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd9",
+   "latin": "Vertebra caudalis Cd9",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.488,
+    0.349
+   ],
+   "tris_hi": 382,
+   "tris_lo": 150
+  },
+  {
+   "name": "Vertebra_Cd10",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd10",
+   "latin": "Vertebra caudalis Cd10",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.557,
+    0.349
+   ],
+   "tris_hi": 346,
+   "tris_lo": 136
+  },
+  {
+   "name": "Vertebra_Cd11",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd11",
+   "latin": "Vertebra caudalis Cd11",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.626,
+    0.349
+   ],
+   "tris_hi": 286,
+   "tris_lo": 112
+  },
+  {
+   "name": "Vertebra_Cd12",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd12",
+   "latin": "Vertebra caudalis Cd12",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.696,
+    0.349
+   ],
+   "tris_hi": 262,
+   "tris_lo": 102
+  },
+  {
+   "name": "Vertebra_Cd13",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd13",
+   "latin": "Vertebra caudalis Cd13",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.765,
+    0.349
+   ],
+   "tris_hi": 214,
+   "tris_lo": 84
+  },
+  {
+   "name": "Vertebra_Cd14",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd14",
+   "latin": "Vertebra caudalis Cd14",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.788,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 180,
+   "tris_lo": 70
+  },
+  {
+   "name": "Vertebra_Cd15",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd15",
+   "latin": "Vertebra caudalis Cd15",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.719,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 146,
+   "tris_lo": 56
+  },
+  {
+   "name": "Vertebra_Cd16",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd16",
+   "latin": "Vertebra caudalis Cd16",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.328,
+    0.189
+   ],
+   "tris_hi": 142,
+   "tris_lo": 56
+  },
+  {
+   "name": "Vertebra_Cd17",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd17",
+   "latin": "Vertebra caudalis Cd17",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.397,
+    0.189
+   ],
+   "tris_hi": 120,
+   "tris_lo": 48
+  },
+  {
+   "name": "Vertebra_Cd18",
+   "layer": "Bones",
+   "display": "Caudal vertebra Cd18",
+   "latin": "Vertebra caudalis Cd18",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.466,
+    0.189
+   ],
+   "tris_hi": 112,
+   "tris_lo": 48
+  },
+  {
+   "name": "Rib_01_R",
+   "layer": "Bones",
+   "display": "Rib 1, sternal (true) (right)",
+   "latin": "Costa 1",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.651,
+    0.535,
+    0.189
+   ],
+   "tris_hi": 390,
+   "tris_lo": 154
+  },
+  {
+   "name": "Rib_01_L",
+   "layer": "Bones",
+   "display": "Rib 1, sternal (true) (left)",
+   "latin": "Costa 1",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.651,
+    0.605,
+    0.189
+   ],
+   "tris_hi": 390,
+   "tris_lo": 154
+  },
+  {
+   "name": "Rib_02_R",
+   "layer": "Bones",
+   "display": "Rib 2, sternal (true) (right)",
+   "latin": "Costa 2",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.628,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 458,
+   "tris_lo": 180
+  },
+  {
+   "name": "Rib_02_L",
+   "layer": "Bones",
+   "display": "Rib 2, sternal (true) (left)",
+   "latin": "Costa 2",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.559,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 458,
+   "tris_lo": 180
+  },
+  {
+   "name": "Rib_03_R",
+   "layer": "Bones",
+   "display": "Rib 3, sternal (true) (right)",
+   "latin": "Costa 3",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.775,
+    0.39,
+    0.225
+   ],
+   "tris_hi": 534,
+   "tris_lo": 210
+  },
+  {
+   "name": "Rib_03_L",
+   "layer": "Bones",
+   "display": "Rib 3, sternal (true) (left)",
+   "latin": "Costa 3",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.775,
+    0.472,
+    0.225
+   ],
+   "tris_hi": 534,
+   "tris_lo": 210
+  },
+  {
+   "name": "Rib_04_R",
+   "layer": "Bones",
+   "display": "Rib 4, sternal (true) (right)",
+   "latin": "Costa 4",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.775,
+    0.555,
+    0.225
+   ],
+   "tris_hi": 586,
+   "tris_lo": 232
+  },
+  {
+   "name": "Rib_04_L",
+   "layer": "Bones",
+   "display": "Rib 4, sternal (true) (left)",
+   "latin": "Costa 4",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.775,
+    0.637,
+    0.225
+   ],
+   "tris_hi": 586,
+   "tris_lo": 232
+  },
+  {
+   "name": "Rib_05_R",
+   "layer": "Bones",
+   "display": "Rib 5, sternal (true) (right)",
+   "latin": "Costa 5",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.775,
+    0.72,
+    0.225
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_05_L",
+   "layer": "Bones",
+   "display": "Rib 5, sternal (true) (left)",
+   "latin": "Costa 5",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.747,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_06_R",
+   "layer": "Bones",
+   "display": "Rib 6, sternal (true) (right)",
+   "latin": "Costa 6",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.665,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_06_L",
+   "layer": "Bones",
+   "display": "Rib 6, sternal (true) (left)",
+   "latin": "Costa 6",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.811,
+    0.488,
+    0.349
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_07_R",
+   "layer": "Bones",
+   "display": "Rib 7, sternal (true) (right)",
+   "latin": "Costa 7",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.811,
+    0.557,
+    0.349
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_07_L",
+   "layer": "Bones",
+   "display": "Rib 7, sternal (true) (left)",
+   "latin": "Costa 7",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.811,
+    0.626,
+    0.349
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_08_R",
+   "layer": "Bones",
+   "display": "Rib 8, sternal (true) (right)",
+   "latin": "Costa 8",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.811,
+    0.696,
+    0.349
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_08_L",
+   "layer": "Bones",
+   "display": "Rib 8, sternal (true) (left)",
+   "latin": "Costa 8",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.811,
+    0.765,
+    0.349
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_09_R",
+   "layer": "Bones",
+   "display": "Rib 9, asternal (false) (right)",
+   "latin": "Costa 9",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.788,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_09_L",
+   "layer": "Bones",
+   "display": "Rib 9, asternal (false) (left)",
+   "latin": "Costa 9",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.719,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_10_R",
+   "layer": "Bones",
+   "display": "Rib 10, asternal (false) (right)",
+   "latin": "Costa 10",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.651,
+    0.328,
+    0.189
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_10_L",
+   "layer": "Bones",
+   "display": "Rib 10, asternal (false) (left)",
+   "latin": "Costa 10",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.651,
+    0.397,
+    0.189
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_11_R",
+   "layer": "Bones",
+   "display": "Rib 11, asternal (false) (right)",
+   "latin": "Costa 11",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.651,
+    0.466,
+    0.189
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_11_L",
+   "layer": "Bones",
+   "display": "Rib 11, asternal (false) (left)",
+   "latin": "Costa 11",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.651,
+    0.535,
+    0.189
+   ],
+   "tris_hi": 594,
+   "tris_lo": 234
+  },
+  {
+   "name": "Rib_12_R",
+   "layer": "Bones",
+   "display": "Rib 12, asternal (false) (right)",
+   "latin": "Costa 12",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.651,
+    0.605,
+    0.189
+   ],
+   "tris_hi": 526,
+   "tris_lo": 208
+  },
+  {
+   "name": "Rib_12_L",
+   "layer": "Bones",
+   "display": "Rib 12, asternal (false) (left)",
+   "latin": "Costa 12",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone",
+    "cartilage"
+   ],
+   "atlas": [
+    0.628,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 526,
+   "tris_lo": 208
+  },
+  {
+   "name": "Sternum",
+   "layer": "Bones",
+   "display": "Sternum (7 sternebrae)",
+   "latin": "Sternum",
+   "group": "Axial skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.559,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Xiphoid_cartilage",
+   "layer": "Bones",
+   "display": "Xiphoid cartilage",
+   "latin": "Cartilago xiphoidea",
+   "group": "Axial skeleton",
+   "materials": [
+    "cartilage"
+   ],
+   "atlas": [
+    0.7,
+    0.8,
+    0.84
+   ],
+   "tris_hi": 212,
+   "tris_lo": 84
+  },
+  {
+   "name": "Skull",
+   "layer": "Bones",
+   "display": "Skull (cranium)",
+   "latin": "Cranium",
+   "group": "Skull",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.251,
+    0.189
+   ],
+   "tris_hi": 11904,
+   "tris_lo": 4720
+  },
+  {
+   "name": "Mandible",
+   "layer": "Bones",
+   "display": "Mandible (lower jaw)",
+   "latin": "Mandibula",
+   "group": "Skull",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.32,
+    0.189
+   ],
+   "tris_hi": 3826,
+   "tris_lo": 1516
+  },
+  {
+   "name": "Upper_cheek_teeth_R",
+   "layer": "Bones",
+   "display": "Upper cheek teeth P3-M3 (right)",
+   "latin": "Dentes premolares et molares superiores",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 636,
+   "tris_lo": 252
+  },
+  {
+   "name": "Lower_cheek_teeth_R",
+   "layer": "Bones",
+   "display": "Lower cheek teeth P4-M3 (right)",
+   "latin": "Dentes premolares et molares inferiores",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 636,
+   "tris_lo": 252
+  },
+  {
+   "name": "Upper_incisor_I3_R",
+   "layer": "Bones",
+   "display": "Upper incisor I3, caniniform (right)",
+   "latin": "Dens incisivus superior 3",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 64,
+   "tris_lo": 48
+  },
+  {
+   "name": "Upper_canine_R",
+   "layer": "Bones",
+   "display": "Upper canine (right)",
+   "latin": "Dens caninus superior",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 80,
+   "tris_lo": 48
+  },
+  {
+   "name": "Lower_canine_R",
+   "layer": "Bones",
+   "display": "Lower canine (right)",
+   "latin": "Dens caninus inferior",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 80,
+   "tris_lo": 48
+  },
+  {
+   "name": "Upper_cheek_teeth_L",
+   "layer": "Bones",
+   "display": "Upper cheek teeth P3-M3 (left)",
+   "latin": "Dentes premolares et molares superiores",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 636,
+   "tris_lo": 252
+  },
+  {
+   "name": "Lower_cheek_teeth_L",
+   "layer": "Bones",
+   "display": "Lower cheek teeth P4-M3 (left)",
+   "latin": "Dentes premolares et molares inferiores",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 636,
+   "tris_lo": 252
+  },
+  {
+   "name": "Upper_incisor_I3_L",
+   "layer": "Bones",
+   "display": "Upper incisor I3, caniniform (left)",
+   "latin": "Dens incisivus superior 3",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 64,
+   "tris_lo": 48
+  },
+  {
+   "name": "Upper_canine_L",
+   "layer": "Bones",
+   "display": "Upper canine (left)",
+   "latin": "Dens caninus superior",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 80,
+   "tris_lo": 48
+  },
+  {
+   "name": "Lower_canine_L",
+   "layer": "Bones",
+   "display": "Lower canine (left)",
+   "latin": "Dens caninus inferior",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 80,
+   "tris_lo": 48
+  },
+  {
+   "name": "Lower_incisors",
+   "layer": "Bones",
+   "display": "Lower incisors I1-I3",
+   "latin": "Dentes incisivi inferiores",
+   "group": "Skull",
+   "materials": [
+    "tooth"
+   ],
+   "atlas": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "tris_hi": 340,
+   "tris_lo": 134
+  },
+  {
+   "name": "Hyoid",
+   "layer": "Bones",
+   "display": "Hyoid apparatus",
+   "latin": "Apparatus hyoideus",
+   "group": "Skull",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.757,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 254,
+   "tris_lo": 100
+  },
+  {
+   "name": "Scapula_R",
+   "layer": "Bones",
+   "display": "Scapula (right)",
+   "latin": "Scapula",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.189,
+    0.204
+   ],
+   "tris_hi": 1698,
+   "tris_lo": 672
+  },
+  {
+   "name": "Scapula_L",
+   "layer": "Bones",
+   "display": "Scapula (left)",
+   "latin": "Scapula",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.243,
+    0.189
+   ],
+   "tris_hi": 1698,
+   "tris_lo": 672
+  },
+  {
+   "name": "Scapular_cartilage_R",
+   "layer": "Bones",
+   "display": "Scapular cartilage (right)",
+   "latin": "Cartilago scapulae",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "cartilage"
+   ],
+   "atlas": [
+    0.7,
+    0.8,
+    0.84
+   ],
+   "tris_hi": 340,
+   "tris_lo": 134
+  },
+  {
+   "name": "Scapular_cartilage_L",
+   "layer": "Bones",
+   "display": "Scapular cartilage (left)",
+   "latin": "Cartilago scapulae",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "cartilage"
+   ],
+   "atlas": [
+    0.7,
+    0.8,
+    0.84
+   ],
+   "tris_hi": 340,
+   "tris_lo": 134
+  },
+  {
+   "name": "Humerus_R",
+   "layer": "Bones",
+   "display": "Humerus (right)",
+   "latin": "Humerus",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.451,
+    0.189
+   ],
+   "tris_hi": 1700,
+   "tris_lo": 674
+  },
+  {
+   "name": "Humerus_L",
+   "layer": "Bones",
+   "display": "Humerus (left)",
+   "latin": "Humerus",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.52,
+    0.189
+   ],
+   "tris_hi": 1700,
+   "tris_lo": 674
+  },
+  {
+   "name": "Radius_R",
+   "layer": "Bones",
+   "display": "Radius (right)",
+   "latin": "Radius",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.589,
+    0.189
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Radius_L",
+   "layer": "Bones",
+   "display": "Radius (left)",
+   "latin": "Radius",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.225,
+    0.243
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Ulna_R",
+   "layer": "Bones",
+   "display": "Ulna with olecranon (right)",
+   "latin": "Ulna",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.289,
+    0.225
+   ],
+   "tris_hi": 850,
+   "tris_lo": 336
+  },
+  {
+   "name": "Ulna_L",
+   "layer": "Bones",
+   "display": "Ulna with olecranon (left)",
+   "latin": "Ulna",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.372,
+    0.225
+   ],
+   "tris_hi": 850,
+   "tris_lo": 336
+  },
+  {
+   "name": "Carpal_radial_R",
+   "layer": "Bones",
+   "display": "Radial carpal bone (right)",
+   "latin": "Os carpi radiale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.454,
+    0.225
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_radial_L",
+   "layer": "Bones",
+   "display": "Radial carpal bone (left)",
+   "latin": "Os carpi radiale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.537,
+    0.225
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_intermediate_R",
+   "layer": "Bones",
+   "display": "Intermediate carpal bone (right)",
+   "latin": "Os carpi intermedium",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.619,
+    0.225
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_intermediate_L",
+   "layer": "Bones",
+   "display": "Intermediate carpal bone (left)",
+   "latin": "Os carpi intermedium",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.702,
+    0.225
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_ulnar_R",
+   "layer": "Bones",
+   "display": "Ulnar carpal bone (right)",
+   "latin": "Os carpi ulnare",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.349,
+    0.364
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_ulnar_L",
+   "layer": "Bones",
+   "display": "Ulnar carpal bone (left)",
+   "latin": "Os carpi ulnare",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.403,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_accessory_R",
+   "layer": "Bones",
+   "display": "Accessory carpal bone (right)",
+   "latin": "Os carpi accessorium",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.472,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_accessory_L",
+   "layer": "Bones",
+   "display": "Accessory carpal bone (left)",
+   "latin": "Os carpi accessorium",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.541,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_II_R",
+   "layer": "Bones",
+   "display": "Second carpal bone (right)",
+   "latin": "Os carpale II",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.611,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_II_L",
+   "layer": "Bones",
+   "display": "Second carpal bone (left)",
+   "latin": "Os carpale II",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.68,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_III_R",
+   "layer": "Bones",
+   "display": "Third carpal bone (right)",
+   "latin": "Os carpale III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.749,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_III_L",
+   "layer": "Bones",
+   "display": "Third carpal bone (left)",
+   "latin": "Os carpale III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.189,
+    0.204
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_IV_R",
+   "layer": "Bones",
+   "display": "Fourth carpal bone (right)",
+   "latin": "Os carpale IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.243,
+    0.189
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Carpal_IV_L",
+   "layer": "Bones",
+   "display": "Fourth carpal bone (left)",
+   "latin": "Os carpale IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.312,
+    0.189
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Metacarpus_R",
+   "layer": "Bones",
+   "display": "Large metacarpal (cannon bone) (right)",
+   "latin": "Os metacarpale III et IV (fused)",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.381,
+    0.189
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Metacarpus_L",
+   "layer": "Bones",
+   "display": "Large metacarpal (cannon bone) (left)",
+   "latin": "Os metacarpale III et IV (fused)",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.451,
+    0.189
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Fore_P1_digitIII_R",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit III, fore limb (right)",
+   "latin": "Phalanx proximalis digiti III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.52,
+    0.189
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P1_digitIII_L",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit III, fore limb (left)",
+   "latin": "Phalanx proximalis digiti III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.589,
+    0.189
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P2_digitIII_R",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit III, fore limb (right)",
+   "latin": "Phalanx media digiti III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.225,
+    0.243
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P2_digitIII_L",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit III, fore limb (left)",
+   "latin": "Phalanx media digiti III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.289,
+    0.225
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P3_digitIII_R",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit III, fore limb (right)",
+   "latin": "Phalanx distalis digiti III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.372,
+    0.225
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P3_digitIII_L",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit III, fore limb (left)",
+   "latin": "Phalanx distalis digiti III",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.454,
+    0.225
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_sesamoid_digitIII_ax_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, fore limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.537,
+    0.225
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Fore_sesamoid_digitIII_ax_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, fore limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.619,
+    0.225
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Fore_sesamoid_digitIII_ab_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, fore limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.702,
+    0.225
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Fore_sesamoid_digitIII_ab_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, fore limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.349,
+    0.364
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Fore_P1_digitIV_R",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit IV, fore limb (right)",
+   "latin": "Phalanx proximalis digiti IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.403,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P1_digitIV_L",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit IV, fore limb (left)",
+   "latin": "Phalanx proximalis digiti IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.472,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P2_digitIV_R",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit IV, fore limb (right)",
+   "latin": "Phalanx media digiti IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.541,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P2_digitIV_L",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit IV, fore limb (left)",
+   "latin": "Phalanx media digiti IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.611,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P3_digitIV_R",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit IV, fore limb (right)",
+   "latin": "Phalanx distalis digiti IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.68,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_P3_digitIV_L",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit IV, fore limb (left)",
+   "latin": "Phalanx distalis digiti IV",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.749,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Fore_sesamoid_digitIV_ax_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, fore limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.189,
+    0.204
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Fore_sesamoid_digitIV_ax_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, fore limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.243,
+    0.189
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Fore_sesamoid_digitIV_ab_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, fore limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.312,
+    0.189
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Fore_sesamoid_digitIV_ab_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, fore limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Thoracic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.381,
+    0.189
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Os_coxae_R",
+   "layer": "Bones",
+   "display": "Hip bone: ilium, ischium and pubis (right)",
+   "latin": "Os coxae",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.405,
+    0.189
+   ],
+   "tris_hi": 2333,
+   "tris_lo": 924
+  },
+  {
+   "name": "Os_coxae_L",
+   "layer": "Bones",
+   "display": "Hip bone: ilium, ischium and pubis (left)",
+   "latin": "Os coxae",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.474,
+    0.189
+   ],
+   "tris_hi": 2333,
+   "tris_lo": 924
+  },
+  {
+   "name": "Femur_R",
+   "layer": "Bones",
+   "display": "Femur (right)",
+   "latin": "Femur",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.543,
+    0.189
+   ],
+   "tris_hi": 1698,
+   "tris_lo": 672
+  },
+  {
+   "name": "Femur_L",
+   "layer": "Bones",
+   "display": "Femur (left)",
+   "latin": "Femur",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.613,
+    0.189
+   ],
+   "tris_hi": 1698,
+   "tris_lo": 672
+  },
+  {
+   "name": "Patella_R",
+   "layer": "Bones",
+   "display": "Patella (kneecap) (right)",
+   "latin": "Patella",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.62,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Patella_L",
+   "layer": "Bones",
+   "display": "Patella (kneecap) (left)",
+   "latin": "Patella",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.551,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Tibia_R",
+   "layer": "Bones",
+   "display": "Tibia (right)",
+   "latin": "Tibia",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.482,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 1488,
+   "tris_lo": 590
+  },
+  {
+   "name": "Tibia_L",
+   "layer": "Bones",
+   "display": "Tibia (left)",
+   "latin": "Tibia",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.482,
+    0.225
+   ],
+   "tris_hi": 1488,
+   "tris_lo": 590
+  },
+  {
+   "name": "Malleolar_bone_R",
+   "layer": "Bones",
+   "display": "Malleolar bone (vestigial fibula) (right)",
+   "latin": "Os malleolare",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.564,
+    0.225
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Malleolar_bone_L",
+   "layer": "Bones",
+   "display": "Malleolar bone (vestigial fibula) (left)",
+   "latin": "Os malleolare",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.647,
+    0.225
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Talus_R",
+   "layer": "Bones",
+   "display": "Talus (right)",
+   "latin": "Talus",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.729,
+    0.225
+   ],
+   "tris_hi": 254,
+   "tris_lo": 100
+  },
+  {
+   "name": "Talus_L",
+   "layer": "Bones",
+   "display": "Talus (left)",
+   "latin": "Talus",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.738,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 254,
+   "tris_lo": 100
+  },
+  {
+   "name": "Calcaneus_R",
+   "layer": "Bones",
+   "display": "Calcaneus (point of hock) (right)",
+   "latin": "Calcaneus",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.656,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 510,
+   "tris_lo": 202
+  },
+  {
+   "name": "Calcaneus_L",
+   "layer": "Bones",
+   "display": "Calcaneus (point of hock) (left)",
+   "latin": "Calcaneus",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.573,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 510,
+   "tris_lo": 202
+  },
+  {
+   "name": "Tarsal_central_R",
+   "layer": "Bones",
+   "display": "Central tarsal bone (right)",
+   "latin": "Os tarsi centrale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.565,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Tarsal_central_L",
+   "layer": "Bones",
+   "display": "Central tarsal bone (left)",
+   "latin": "Os tarsi centrale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.634,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Tarsal_IV_R",
+   "layer": "Bones",
+   "display": "Fourth tarsal bone (right)",
+   "latin": "Os tarsale IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.703,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Tarsal_IV_L",
+   "layer": "Bones",
+   "display": "Fourth tarsal bone (left)",
+   "latin": "Os tarsale IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.772,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Tarsal_II_III_R",
+   "layer": "Bones",
+   "display": "Second and third tarsal bones (fused) (right)",
+   "latin": "Os tarsale II et III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.78,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Tarsal_II_III_L",
+   "layer": "Bones",
+   "display": "Second and third tarsal bones (fused) (left)",
+   "latin": "Os tarsale II et III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.711,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 170,
+   "tris_lo": 66
+  },
+  {
+   "name": "Tarsal_I_R",
+   "layer": "Bones",
+   "display": "First tarsal bone (right)",
+   "latin": "Os tarsale I",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.642,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Tarsal_I_L",
+   "layer": "Bones",
+   "display": "First tarsal bone (left)",
+   "latin": "Os tarsale I",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.405,
+    0.189
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Metatarsus_R",
+   "layer": "Bones",
+   "display": "Large metatarsal (cannon bone) (right)",
+   "latin": "Os metatarsale III et IV (fused)",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.474,
+    0.189
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Metatarsus_L",
+   "layer": "Bones",
+   "display": "Large metatarsal (cannon bone) (left)",
+   "latin": "Os metatarsale III et IV (fused)",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.543,
+    0.189
+   ],
+   "tris_hi": 1274,
+   "tris_lo": 504
+  },
+  {
+   "name": "Hind_P1_digitIII_R",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit III, hind limb (right)",
+   "latin": "Phalanx proximalis digiti III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.613,
+    0.189
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P1_digitIII_L",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit III, hind limb (left)",
+   "latin": "Phalanx proximalis digiti III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.62,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P2_digitIII_R",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit III, hind limb (right)",
+   "latin": "Phalanx media digiti III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.551,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P2_digitIII_L",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit III, hind limb (left)",
+   "latin": "Phalanx media digiti III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.482,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P3_digitIII_R",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit III, hind limb (right)",
+   "latin": "Phalanx distalis digiti III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.482,
+    0.225
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P3_digitIII_L",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit III, hind limb (left)",
+   "latin": "Phalanx distalis digiti III",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.564,
+    0.225
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_sesamoid_digitIII_ax_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, hind limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.647,
+    0.225
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Hind_sesamoid_digitIII_ax_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, hind limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.775,
+    0.729,
+    0.225
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Hind_sesamoid_digitIII_ab_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, hind limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.738,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Hind_sesamoid_digitIII_ab_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit III, hind limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.656,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Hind_P1_digitIV_R",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit IV, hind limb (right)",
+   "latin": "Phalanx proximalis digiti IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.573,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P1_digitIV_L",
+   "layer": "Bones",
+   "display": "Proximal phalanx (P1), digit IV, hind limb (left)",
+   "latin": "Phalanx proximalis digiti IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.565,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P2_digitIV_R",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit IV, hind limb (right)",
+   "latin": "Phalanx media digiti IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.634,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P2_digitIV_L",
+   "layer": "Bones",
+   "display": "Middle phalanx (P2), digit IV, hind limb (left)",
+   "latin": "Phalanx media digiti IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.703,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P3_digitIV_R",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit IV, hind limb (right)",
+   "latin": "Phalanx distalis digiti IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.811,
+    0.772,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_P3_digitIV_L",
+   "layer": "Bones",
+   "display": "Distal phalanx (P3), digit IV, hind limb (left)",
+   "latin": "Phalanx distalis digiti IV",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.78,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 296,
+   "tris_lo": 116
+  },
+  {
+   "name": "Hind_sesamoid_digitIV_ax_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, hind limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.711,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Hind_sesamoid_digitIV_ax_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, hind limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.642,
+    0.811,
+    0.349
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Hind_sesamoid_digitIV_ab_R",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, hind limb (right)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.405,
+    0.189
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Hind_sesamoid_digitIV_ab_L",
+   "layer": "Bones",
+   "display": "Proximal sesamoid, digit IV, hind limb (left)",
+   "latin": "Os sesamoideum proximale",
+   "group": "Pelvic limb skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.474,
+    0.189
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "Os_diaphragmatis",
+   "layer": "Bones",
+   "display": "Os diaphragmatis (diaphragmatic bone, camelid)",
+   "latin": "Os diaphragmatis",
+   "group": "Visceral skeleton",
+   "materials": [
+    "bone"
+   ],
+   "atlas": [
+    0.651,
+    0.189,
+    0.281
+   ],
+   "tris_hi": 96,
+   "tris_lo": 48
+  },
+  {
+   "name": "M_masseter_R",
+   "layer": "Muscles",
+   "display": "Masseter (right)",
+   "latin": "M. masseter",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.703
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_masseter_L",
+   "layer": "Muscles",
+   "display": "Masseter (left)",
+   "latin": "M. masseter",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.609
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_temporalis_R",
+   "layer": "Muscles",
+   "display": "Temporalis (right)",
+   "latin": "M. temporalis",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.514
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_temporalis_L",
+   "layer": "Muscles",
+   "display": "Temporalis (left)",
+   "latin": "M. temporalis",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.42
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_buccinator_R",
+   "layer": "Muscles",
+   "display": "Buccinator (cheek) (right)",
+   "latin": "M. buccinator",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.325
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_buccinator_L",
+   "layer": "Muscles",
+   "display": "Buccinator (cheek) (left)",
+   "latin": "M. buccinator",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.231
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_levator_nasolabialis_R",
+   "layer": "Muscles",
+   "display": "Levator nasolabialis (right)",
+   "latin": "M. levator nasolabialis",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.136
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_levator_nasolabialis_L",
+   "layer": "Muscles",
+   "display": "Levator nasolabialis (left)",
+   "latin": "M. levator nasolabialis",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.837
+   ],
+   "tris_hi": 346,
+   "tris_lo": 168
+  },
+  {
+   "name": "M_zygomaticus_R",
+   "layer": "Muscles",
+   "display": "Zygomaticus (right)",
+   "latin": "M. zygomaticus",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.725
+   ],
+   "tris_hi": 334,
+   "tris_lo": 162
+  },
+  {
+   "name": "M_zygomaticus_L",
+   "layer": "Muscles",
+   "display": "Zygomaticus (left)",
+   "latin": "M. zygomaticus",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.612
+   ],
+   "tris_hi": 334,
+   "tris_lo": 162
+  },
+  {
+   "name": "M_orbicularis_oris",
+   "layer": "Muscles",
+   "display": "Orbicularis oris (lips; upper lip split)",
+   "latin": "M. orbicularis oris",
+   "group": "Head muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.5
+   ],
+   "tris_hi": 1672,
+   "tris_lo": 818
+  },
+  {
+   "name": "M_splenius_R",
+   "layer": "Muscles",
+   "display": "Splenius (right)",
+   "latin": "M. splenius",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.231
+   ],
+   "tris_hi": 2228,
+   "tris_lo": 1090
+  },
+  {
+   "name": "M_splenius_L",
+   "layer": "Muscles",
+   "display": "Splenius (left)",
+   "latin": "M. splenius",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.136
+   ],
+   "tris_hi": 2228,
+   "tris_lo": 1090
+  },
+  {
+   "name": "M_trapezius_cervicalis_R",
+   "layer": "Muscles",
+   "display": "Trapezius, cervical part (right)",
+   "latin": "M. trapezius pars cervicalis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.168,
+    0.105
+   ],
+   "tris_hi": 1392,
+   "tris_lo": 680
+  },
+  {
+   "name": "M_trapezius_cervicalis_L",
+   "layer": "Muscles",
+   "display": "Trapezius, cervical part (left)",
+   "latin": "M. trapezius pars cervicalis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.262,
+    0.105
+   ],
+   "tris_hi": 1392,
+   "tris_lo": 680
+  },
+  {
+   "name": "M_omotransversarius_R",
+   "layer": "Muscles",
+   "display": "Omotransversarius (right)",
+   "latin": "M. omotransversarius",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.357,
+    0.105
+   ],
+   "tris_hi": 1298,
+   "tris_lo": 634
+  },
+  {
+   "name": "M_omotransversarius_L",
+   "layer": "Muscles",
+   "display": "Omotransversarius (left)",
+   "latin": "M. omotransversarius",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.451,
+    0.105
+   ],
+   "tris_hi": 1298,
+   "tris_lo": 634
+  },
+  {
+   "name": "M_brachiocephalicus_R",
+   "layer": "Muscles",
+   "display": "Brachiocephalicus (right)",
+   "latin": "M. brachiocephalicus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.546,
+    0.105
+   ],
+   "tris_hi": 2228,
+   "tris_lo": 1090
+  },
+  {
+   "name": "M_brachiocephalicus_L",
+   "layer": "Muscles",
+   "display": "Brachiocephalicus (left)",
+   "latin": "M. brachiocephalicus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.275
+   ],
+   "tris_hi": 2228,
+   "tris_lo": 1090
+  },
+  {
+   "name": "M_sternocephalicus_R",
+   "layer": "Muscles",
+   "display": "Sternocephalicus (sternomandibularis) (right)",
+   "latin": "M. sternocephalicus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.162
+   ],
+   "tris_hi": 2102,
+   "tris_lo": 1028
+  },
+  {
+   "name": "M_sternocephalicus_L",
+   "layer": "Muscles",
+   "display": "Sternocephalicus (sternomandibularis) (left)",
+   "latin": "M. sternocephalicus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.2,
+    0.125
+   ],
+   "tris_hi": 2102,
+   "tris_lo": 1028
+  },
+  {
+   "name": "M_sternothyrohyoideus_R",
+   "layer": "Muscles",
+   "display": "Sternothyrohyoideus (right)",
+   "latin": "M. sternothyrohyoideus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.312,
+    0.125
+   ],
+   "tris_hi": 1392,
+   "tris_lo": 680
+  },
+  {
+   "name": "M_sternothyrohyoideus_L",
+   "layer": "Muscles",
+   "display": "Sternothyrohyoideus (left)",
+   "latin": "M. sternothyrohyoideus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.425,
+    0.125
+   ],
+   "tris_hi": 1392,
+   "tris_lo": 680
+  },
+  {
+   "name": "M_semispinalis_capitis_R",
+   "layer": "Muscles",
+   "display": "Semispinalis capitis (complexus) (right)",
+   "latin": "M. semispinalis capitis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.537,
+    0.125
+   ],
+   "tris_hi": 1000,
+   "tris_lo": 488
+  },
+  {
+   "name": "M_semispinalis_capitis_L",
+   "layer": "Muscles",
+   "display": "Semispinalis capitis (complexus) (left)",
+   "latin": "M. semispinalis capitis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.65,
+    0.125
+   ],
+   "tris_hi": 1000,
+   "tris_lo": 488
+  },
+  {
+   "name": "M_longus_colli_R",
+   "layer": "Muscles",
+   "display": "Longus colli (right)",
+   "latin": "M. longus colli",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.391
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_longus_colli_L",
+   "layer": "Muscles",
+   "display": "Longus colli (left)",
+   "latin": "M. longus colli",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.296
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_intertransversarii_R",
+   "layer": "Muscles",
+   "display": "Intertransversarii and multifidus cervicis (right)",
+   "latin": "Mm. intertransversarii cervicis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.328,
+    0.265
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_intertransversarii_L",
+   "layer": "Muscles",
+   "display": "Intertransversarii and multifidus cervicis (left)",
+   "latin": "Mm. intertransversarii cervicis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.422,
+    0.265
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_serratus_ventralis_cervicis_R",
+   "layer": "Muscles",
+   "display": "Serratus ventralis cervicis (right)",
+   "latin": "M. serratus ventralis cervicis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.517,
+    0.265
+   ],
+   "tris_hi": 826,
+   "tris_lo": 404
+  },
+  {
+   "name": "M_serratus_ventralis_cervicis_L",
+   "layer": "Muscles",
+   "display": "Serratus ventralis cervicis (left)",
+   "latin": "M. serratus ventralis cervicis",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.611,
+    0.265
+   ],
+   "tris_hi": 826,
+   "tris_lo": 404
+  },
+  {
+   "name": "M_rhomboideus_R",
+   "layer": "Muscles",
+   "display": "Rhomboideus (right)",
+   "latin": "M. rhomboideus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.706,
+    0.265
+   ],
+   "tris_hi": 498,
+   "tris_lo": 242
+  },
+  {
+   "name": "M_rhomboideus_L",
+   "layer": "Muscles",
+   "display": "Rhomboideus (left)",
+   "latin": "M. rhomboideus",
+   "group": "Neck muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.231
+   ],
+   "tris_hi": 498,
+   "tris_lo": 242
+  },
+  {
+   "name": "M_longissimus_R",
+   "layer": "Muscles",
+   "display": "Longissimus thoracis et lumborum (right)",
+   "latin": "M. longissimus thoracis et lumborum",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.388
+   ],
+   "tris_hi": 1672,
+   "tris_lo": 818
+  },
+  {
+   "name": "M_longissimus_L",
+   "layer": "Muscles",
+   "display": "Longissimus thoracis et lumborum (left)",
+   "latin": "M. longissimus thoracis et lumborum",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.294
+   ],
+   "tris_hi": 1672,
+   "tris_lo": 818
+  },
+  {
+   "name": "M_iliocostalis_R",
+   "layer": "Muscles",
+   "display": "Iliocostalis (right)",
+   "latin": "M. iliocostalis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.2
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_iliocostalis_L",
+   "layer": "Muscles",
+   "display": "Iliocostalis (left)",
+   "latin": "M. iliocostalis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.105
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_spinalis_R",
+   "layer": "Muscles",
+   "display": "Spinalis et semispinalis thoracis (right)",
+   "latin": "M. spinalis et semispinalis thoracis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.199,
+    0.105
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_spinalis_L",
+   "layer": "Muscles",
+   "display": "Spinalis et semispinalis thoracis (left)",
+   "latin": "M. spinalis et semispinalis thoracis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.294,
+    0.105
+   ],
+   "tris_hi": 1002,
+   "tris_lo": 490
+  },
+  {
+   "name": "M_intercostales_R",
+   "layer": "Muscles",
+   "display": "Intercostal muscles (right)",
+   "latin": "Mm. intercostales",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.388,
+    0.105
+   ],
+   "tris_hi": 496,
+   "tris_lo": 242
+  },
+  {
+   "name": "M_intercostales_L",
+   "layer": "Muscles",
+   "display": "Intercostal muscles (left)",
+   "latin": "Mm. intercostales",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.462
+   ],
+   "tris_hi": 496,
+   "tris_lo": 242
+  },
+  {
+   "name": "M_obliquus_externus_R",
+   "layer": "Muscles",
+   "display": "External abdominal oblique (right)",
+   "latin": "M. obliquus externus abdominis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.35
+   ],
+   "tris_hi": 558,
+   "tris_lo": 272
+  },
+  {
+   "name": "M_obliquus_externus_L",
+   "layer": "Muscles",
+   "display": "External abdominal oblique (left)",
+   "latin": "M. obliquus externus abdominis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.238
+   ],
+   "tris_hi": 558,
+   "tris_lo": 272
+  },
+  {
+   "name": "M_obliquus_internus_R",
+   "layer": "Muscles",
+   "display": "Internal abdominal oblique and transversus (right)",
+   "latin": "M. obliquus internus abdominis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.125
+   ],
+   "tris_hi": 478,
+   "tris_lo": 234
+  },
+  {
+   "name": "M_obliquus_internus_L",
+   "layer": "Muscles",
+   "display": "Internal abdominal oblique and transversus (left)",
+   "latin": "M. obliquus internus abdominis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.238,
+    0.125
+   ],
+   "tris_hi": 478,
+   "tris_lo": 234
+  },
+  {
+   "name": "M_rectus_abdominis_R",
+   "layer": "Muscles",
+   "display": "Rectus abdominis (right)",
+   "latin": "M. rectus abdominis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.35,
+    0.125
+   ],
+   "tris_hi": 186,
+   "tris_lo": 90
+  },
+  {
+   "name": "M_rectus_abdominis_L",
+   "layer": "Muscles",
+   "display": "Rectus abdominis (left)",
+   "latin": "M. rectus abdominis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.462,
+    0.125
+   ],
+   "tris_hi": 186,
+   "tris_lo": 90
+  },
+  {
+   "name": "M_latissimus_dorsi_R",
+   "layer": "Muscles",
+   "display": "Latissimus dorsi (right)",
+   "latin": "M. latissimus dorsi",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.548
+   ],
+   "tris_hi": 308,
+   "tris_lo": 150
+  },
+  {
+   "name": "M_latissimus_dorsi_L",
+   "layer": "Muscles",
+   "display": "Latissimus dorsi (left)",
+   "latin": "M. latissimus dorsi",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.454
+   ],
+   "tris_hi": 308,
+   "tris_lo": 150
+  },
+  {
+   "name": "M_serratus_ventralis_thoracis_R",
+   "layer": "Muscles",
+   "display": "Serratus ventralis thoracis (right)",
+   "latin": "M. serratus ventralis thoracis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.359
+   ],
+   "tris_hi": 176,
+   "tris_lo": 86
+  },
+  {
+   "name": "M_serratus_ventralis_thoracis_L",
+   "layer": "Muscles",
+   "display": "Serratus ventralis thoracis (left)",
+   "latin": "M. serratus ventralis thoracis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.265
+   ],
+   "tris_hi": 176,
+   "tris_lo": 86
+  },
+  {
+   "name": "M_pectoralis_profundus_R",
+   "layer": "Muscles",
+   "display": "Deep pectoral (pectoralis ascendens) (right)",
+   "latin": "M. pectoralis profundus",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.359,
+    0.265
+   ],
+   "tris_hi": 216,
+   "tris_lo": 104
+  },
+  {
+   "name": "M_pectoralis_profundus_L",
+   "layer": "Muscles",
+   "display": "Deep pectoral (pectoralis ascendens) (left)",
+   "latin": "M. pectoralis profundus",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.454,
+    0.265
+   ],
+   "tris_hi": 216,
+   "tris_lo": 104
+  },
+  {
+   "name": "M_pectoralis_superficialis_R",
+   "layer": "Muscles",
+   "display": "Superficial pectoral (descending and transverse) (right)",
+   "latin": "M. pectoralis superficialis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.548,
+    0.265
+   ],
+   "tris_hi": 420,
+   "tris_lo": 204
+  },
+  {
+   "name": "M_pectoralis_superficialis_L",
+   "layer": "Muscles",
+   "display": "Superficial pectoral (descending and transverse) (left)",
+   "latin": "M. pectoralis superficialis",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.388
+   ],
+   "tris_hi": 420,
+   "tris_lo": 204
+  },
+  {
+   "name": "M_trapezius_thoracica_R",
+   "layer": "Muscles",
+   "display": "Trapezius, thoracic part (right)",
+   "latin": "M. trapezius pars thoracica",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.294
+   ],
+   "tris_hi": 530,
+   "tris_lo": 258
+  },
+  {
+   "name": "M_trapezius_thoracica_L",
+   "layer": "Muscles",
+   "display": "Trapezius, thoracic part (left)",
+   "latin": "M. trapezius pars thoracica",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.2
+   ],
+   "tris_hi": 530,
+   "tris_lo": 258
+  },
+  {
+   "name": "M_diaphragm",
+   "layer": "Muscles",
+   "display": "Diaphragm",
+   "latin": "Diaphragma",
+   "group": "Trunk muscles",
+   "materials": [
+    "diaphragm"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.105
+   ],
+   "tris_hi": 490,
+   "tris_lo": 238
+  },
+  {
+   "name": "M_sacrocaudalis_R",
+   "layer": "Muscles",
+   "display": "Sacrocaudal (tail) muscles (right)",
+   "latin": "Mm. sacrocaudales",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.199,
+    0.105
+   ],
+   "tris_hi": 920,
+   "tris_lo": 450
+  },
+  {
+   "name": "M_sacrocaudalis_L",
+   "layer": "Muscles",
+   "display": "Sacrocaudal (tail) muscles (left)",
+   "latin": "Mm. sacrocaudales",
+   "group": "Trunk muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.294,
+    0.105
+   ],
+   "tris_hi": 920,
+   "tris_lo": 450
+  },
+  {
+   "name": "M_supraspinatus_R",
+   "layer": "Muscles",
+   "display": "Supraspinatus (right)",
+   "latin": "M. supraspinatus",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.493
+   ],
+   "tris_hi": 468,
+   "tris_lo": 228
+  },
+  {
+   "name": "M_supraspinatus_L",
+   "layer": "Muscles",
+   "display": "Supraspinatus (left)",
+   "latin": "M. supraspinatus",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.399
+   ],
+   "tris_hi": 468,
+   "tris_lo": 228
+  },
+  {
+   "name": "M_infraspinatus_R",
+   "layer": "Muscles",
+   "display": "Infraspinatus (right)",
+   "latin": "M. infraspinatus",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.304
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "M_infraspinatus_L",
+   "layer": "Muscles",
+   "display": "Infraspinatus (left)",
+   "latin": "M. infraspinatus",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.21
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "M_deltoideus_R",
+   "layer": "Muscles",
+   "display": "Deltoideus (right)",
+   "latin": "M. deltoideus",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.115
+   ],
+   "tris_hi": 530,
+   "tris_lo": 258
+  },
+  {
+   "name": "M_deltoideus_L",
+   "layer": "Muscles",
+   "display": "Deltoideus (left)",
+   "latin": "M. deltoideus",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.189,
+    0.105
+   ],
+   "tris_hi": 530,
+   "tris_lo": 258
+  },
+  {
+   "name": "M_triceps_long_R",
+   "layer": "Muscles",
+   "display": "Triceps brachii, long head (right)",
+   "latin": "M. triceps brachii caput longum",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.283,
+    0.105
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "M_triceps_long_L",
+   "layer": "Muscles",
+   "display": "Triceps brachii, long head (left)",
+   "latin": "M. triceps brachii caput longum",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.587
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "M_triceps_lateral_R",
+   "layer": "Muscles",
+   "display": "Triceps brachii, lateral head (right)",
+   "latin": "M. triceps brachii caput laterale",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.475
+   ],
+   "tris_hi": 390,
+   "tris_lo": 190
+  },
+  {
+   "name": "M_triceps_lateral_L",
+   "layer": "Muscles",
+   "display": "Triceps brachii, lateral head (left)",
+   "latin": "M. triceps brachii caput laterale",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.362
+   ],
+   "tris_hi": 390,
+   "tris_lo": 190
+  },
+  {
+   "name": "M_biceps_brachii_R",
+   "layer": "Muscles",
+   "display": "Biceps brachii (right)",
+   "latin": "M. biceps brachii",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.25
+   ],
+   "tris_hi": 654,
+   "tris_lo": 320
+  },
+  {
+   "name": "M_biceps_brachii_L",
+   "layer": "Muscles",
+   "display": "Biceps brachii (left)",
+   "latin": "M. biceps brachii",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.137
+   ],
+   "tris_hi": 654,
+   "tris_lo": 320
+  },
+  {
+   "name": "M_brachialis_R",
+   "layer": "Muscles",
+   "display": "Brachialis (right)",
+   "latin": "M. brachialis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.225,
+    0.125
+   ],
+   "tris_hi": 450,
+   "tris_lo": 220
+  },
+  {
+   "name": "M_brachialis_L",
+   "layer": "Muscles",
+   "display": "Brachialis (left)",
+   "latin": "M. brachialis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.338,
+    0.125
+   ],
+   "tris_hi": 450,
+   "tris_lo": 220
+  },
+  {
+   "name": "M_tensor_fasciae_antebrachii_R",
+   "layer": "Muscles",
+   "display": "Tensor fasciae antebrachii (right)",
+   "latin": "M. tensor fasciae antebrachii",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.653
+   ],
+   "tris_hi": 436,
+   "tris_lo": 212
+  },
+  {
+   "name": "M_tensor_fasciae_antebrachii_L",
+   "layer": "Muscles",
+   "display": "Tensor fasciae antebrachii (left)",
+   "latin": "M. tensor fasciae antebrachii",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.559
+   ],
+   "tris_hi": 436,
+   "tris_lo": 212
+  },
+  {
+   "name": "M_extensor_carpi_radialis_R",
+   "layer": "Muscles",
+   "display": "Extensor carpi radialis (right)",
+   "latin": "M. extensor carpi radialis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.464
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "M_extensor_carpi_radialis_L",
+   "layer": "Muscles",
+   "display": "Extensor carpi radialis (left)",
+   "latin": "M. extensor carpi radialis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.37
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "T_extensor_carpi_radialis_R",
+   "layer": "Muscles",
+   "display": "Tendon of extensor carpi radialis (right)",
+   "latin": "Tendo m. extensoris carpi radialis",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.651,
+    0.289,
+    0.189
+   ],
+   "tris_hi": 186,
+   "tris_lo": 90
+  },
+  {
+   "name": "T_extensor_carpi_radialis_L",
+   "layer": "Muscles",
+   "display": "Tendon of extensor carpi radialis (left)",
+   "latin": "Tendo m. extensoris carpi radialis",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.651,
+    0.358,
+    0.189
+   ],
+   "tris_hi": 186,
+   "tris_lo": 90
+  },
+  {
+   "name": "M_extensor_digitorum_communis_R",
+   "layer": "Muscles",
+   "display": "Common digital extensor (right)",
+   "latin": "M. extensor digitorum communis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.275
+   ],
+   "tris_hi": 514,
+   "tris_lo": 250
+  },
+  {
+   "name": "M_extensor_digitorum_communis_L",
+   "layer": "Muscles",
+   "display": "Common digital extensor (left)",
+   "latin": "M. extensor digitorum communis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.349,
+    0.265
+   ],
+   "tris_hi": 514,
+   "tris_lo": 250
+  },
+  {
+   "name": "T_extensor_digitorum_communis_R",
+   "layer": "Muscles",
+   "display": "Tendon of common digital extensor (right)",
+   "latin": "Tendo m. extensoris digitorum communis",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.651,
+    0.428,
+    0.189
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "T_extensor_digitorum_communis_L",
+   "layer": "Muscles",
+   "display": "Tendon of common digital extensor (left)",
+   "latin": "Tendo m. extensoris digitorum communis",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.651,
+    0.497,
+    0.189
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "M_ulnaris_lateralis_R",
+   "layer": "Muscles",
+   "display": "Ulnaris lateralis (right)",
+   "latin": "M. ulnaris lateralis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.443,
+    0.265
+   ],
+   "tris_hi": 638,
+   "tris_lo": 312
+  },
+  {
+   "name": "M_ulnaris_lateralis_L",
+   "layer": "Muscles",
+   "display": "Ulnaris lateralis (left)",
+   "latin": "M. ulnaris lateralis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.493
+   ],
+   "tris_hi": 638,
+   "tris_lo": 312
+  },
+  {
+   "name": "M_flexor_carpi_ulnaris_R",
+   "layer": "Muscles",
+   "display": "Flexor carpi ulnaris (right)",
+   "latin": "M. flexor carpi ulnaris",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.399
+   ],
+   "tris_hi": 748,
+   "tris_lo": 366
+  },
+  {
+   "name": "M_flexor_carpi_ulnaris_L",
+   "layer": "Muscles",
+   "display": "Flexor carpi ulnaris (left)",
+   "latin": "M. flexor carpi ulnaris",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.304
+   ],
+   "tris_hi": 748,
+   "tris_lo": 366
+  },
+  {
+   "name": "M_flexor_carpi_radialis_R",
+   "layer": "Muscles",
+   "display": "Flexor carpi radialis (right)",
+   "latin": "M. flexor carpi radialis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.21
+   ],
+   "tris_hi": 794,
+   "tris_lo": 388
+  },
+  {
+   "name": "M_flexor_carpi_radialis_L",
+   "layer": "Muscles",
+   "display": "Flexor carpi radialis (left)",
+   "latin": "M. flexor carpi radialis",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.115
+   ],
+   "tris_hi": 794,
+   "tris_lo": 388
+  },
+  {
+   "name": "M_flexores_digitorum_R",
+   "layer": "Muscles",
+   "display": "Superficial and deep digital flexors (right)",
+   "latin": "Mm. flexores digitorum",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.189,
+    0.105
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "M_flexores_digitorum_L",
+   "layer": "Muscles",
+   "display": "Superficial and deep digital flexors (left)",
+   "latin": "Mm. flexores digitorum",
+   "group": "Thoracic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.283,
+    0.105
+   ],
+   "tris_hi": 546,
+   "tris_lo": 266
+  },
+  {
+   "name": "T_flexores_digitorum_R",
+   "layer": "Muscles",
+   "display": "Digital flexor tendons, thoracic limb (right)",
+   "latin": "Tendines mm. flexorum digitorum",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.651,
+    0.566,
+    0.189
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "T_flexores_digitorum_L",
+   "layer": "Muscles",
+   "display": "Digital flexor tendons, thoracic limb (left)",
+   "latin": "Tendines mm. flexorum digitorum",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.651,
+    0.636,
+    0.189
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "T_interosseus_R",
+   "layer": "Muscles",
+   "display": "Suspensory ligament (interosseus) (right)",
+   "latin": "M. interosseus medius",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.597,
+    0.651,
+    0.189
+   ],
+   "tris_hi": 266,
+   "tris_lo": 130
+  },
+  {
+   "name": "T_interosseus_L",
+   "layer": "Muscles",
+   "display": "Suspensory ligament (interosseus) (left)",
+   "latin": "M. interosseus medius",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.775,
+    0.344,
+    0.225
+   ],
+   "tris_hi": 266,
+   "tris_lo": 130
+  },
+  {
+   "name": "M_gluteus_medius_R",
+   "layer": "Muscles",
+   "display": "Middle gluteal (right)",
+   "latin": "M. gluteus medius",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.179
+   ],
+   "tris_hi": 874,
+   "tris_lo": 428
+  },
+  {
+   "name": "M_gluteus_medius_L",
+   "layer": "Muscles",
+   "display": "Middle gluteal (left)",
+   "latin": "M. gluteus medius",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.126,
+    0.105
+   ],
+   "tris_hi": 874,
+   "tris_lo": 428
+  },
+  {
+   "name": "M_gluteobiceps_R",
+   "layer": "Muscles",
+   "display": "Gluteobiceps (biceps femoris fused with the superficial gluteal) (right)",
+   "latin": "M. gluteobiceps",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.22,
+    0.105
+   ],
+   "tris_hi": 1232,
+   "tris_lo": 602
+  },
+  {
+   "name": "M_gluteobiceps_L",
+   "layer": "Muscles",
+   "display": "Gluteobiceps (biceps femoris fused with the superficial gluteal) (left)",
+   "latin": "M. gluteobiceps",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.315,
+    0.105
+   ],
+   "tris_hi": 1232,
+   "tris_lo": 602
+  },
+  {
+   "name": "M_tensor_fasciae_latae_R",
+   "layer": "Muscles",
+   "display": "Tensor fasciae latae (right)",
+   "latin": "M. tensor fasciae latae",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.409,
+    0.105
+   ],
+   "tris_hi": 966,
+   "tris_lo": 472
+  },
+  {
+   "name": "M_tensor_fasciae_latae_L",
+   "layer": "Muscles",
+   "display": "Tensor fasciae latae (left)",
+   "latin": "M. tensor fasciae latae",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.504,
+    0.105
+   ],
+   "tris_hi": 966,
+   "tris_lo": 472
+  },
+  {
+   "name": "M_rectus_femoris_R",
+   "layer": "Muscles",
+   "display": "Rectus femoris (quadriceps) (right)",
+   "latin": "M. rectus femoris",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.599,
+    0.105
+   ],
+   "tris_hi": 608,
+   "tris_lo": 296
+  },
+  {
+   "name": "M_rectus_femoris_L",
+   "layer": "Muscles",
+   "display": "Rectus femoris (quadriceps) (left)",
+   "latin": "M. rectus femoris",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.213
+   ],
+   "tris_hi": 608,
+   "tris_lo": 296
+  },
+  {
+   "name": "M_vastus_lateralis_R",
+   "layer": "Muscles",
+   "display": "Vastus lateralis (quadriceps) (right)",
+   "latin": "M. vastus lateralis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.15,
+    0.125
+   ],
+   "tris_hi": 592,
+   "tris_lo": 288
+  },
+  {
+   "name": "M_vastus_lateralis_L",
+   "layer": "Muscles",
+   "display": "Vastus lateralis (quadriceps) (left)",
+   "latin": "M. vastus lateralis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.262,
+    0.125
+   ],
+   "tris_hi": 592,
+   "tris_lo": 288
+  },
+  {
+   "name": "M_semitendinosus_R",
+   "layer": "Muscles",
+   "display": "Semitendinosus (right)",
+   "latin": "M. semitendinosus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.375,
+    0.125
+   ],
+   "tris_hi": 936,
+   "tris_lo": 458
+  },
+  {
+   "name": "M_semitendinosus_L",
+   "layer": "Muscles",
+   "display": "Semitendinosus (left)",
+   "latin": "M. semitendinosus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.488,
+    0.125
+   ],
+   "tris_hi": 936,
+   "tris_lo": 458
+  },
+  {
+   "name": "M_semimembranosus_R",
+   "layer": "Muscles",
+   "display": "Semimembranosus (right)",
+   "latin": "M. semimembranosus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.6,
+    0.125
+   ],
+   "tris_hi": 888,
+   "tris_lo": 434
+  },
+  {
+   "name": "M_semimembranosus_L",
+   "layer": "Muscles",
+   "display": "Semimembranosus (left)",
+   "latin": "M. semimembranosus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.875,
+    0.713,
+    0.125
+   ],
+   "tris_hi": 888,
+   "tris_lo": 434
+  },
+  {
+   "name": "M_gracilis_R",
+   "layer": "Muscles",
+   "display": "Gracilis (right)",
+   "latin": "M. gracilis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.265,
+    0.339
+   ],
+   "tris_hi": 654,
+   "tris_lo": 320
+  },
+  {
+   "name": "M_gracilis_L",
+   "layer": "Muscles",
+   "display": "Gracilis (left)",
+   "latin": "M. gracilis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.286,
+    0.265
+   ],
+   "tris_hi": 654,
+   "tris_lo": 320
+  },
+  {
+   "name": "M_adductor_R",
+   "layer": "Muscles",
+   "display": "Adductor (right)",
+   "latin": "M. adductor",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.38,
+    0.265
+   ],
+   "tris_hi": 560,
+   "tris_lo": 274
+  },
+  {
+   "name": "M_adductor_L",
+   "layer": "Muscles",
+   "display": "Adductor (left)",
+   "latin": "M. adductor",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.475,
+    0.265
+   ],
+   "tris_hi": 560,
+   "tris_lo": 274
+  },
+  {
+   "name": "M_gastrocnemius_R",
+   "layer": "Muscles",
+   "display": "Gastrocnemius (right)",
+   "latin": "M. gastrocnemius",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.57,
+    0.265
+   ],
+   "tris_hi": 404,
+   "tris_lo": 196
+  },
+  {
+   "name": "M_gastrocnemius_L",
+   "layer": "Muscles",
+   "display": "Gastrocnemius (left)",
+   "latin": "M. gastrocnemius",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.664,
+    0.265
+   ],
+   "tris_hi": 404,
+   "tris_lo": 196
+  },
+  {
+   "name": "T_calcaneus_communis_R",
+   "layer": "Muscles",
+   "display": "Common calcanean tendon (Achilles) (right)",
+   "latin": "Tendo calcaneus communis",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.775,
+    0.427,
+    0.225
+   ],
+   "tris_hi": 168,
+   "tris_lo": 82
+  },
+  {
+   "name": "T_calcaneus_communis_L",
+   "layer": "Muscles",
+   "display": "Common calcanean tendon (Achilles) (left)",
+   "latin": "Tendo calcaneus communis",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.775,
+    0.509,
+    0.225
+   ],
+   "tris_hi": 168,
+   "tris_lo": 82
+  },
+  {
+   "name": "M_flexor_digitorum_superficialis_R",
+   "layer": "Muscles",
+   "display": "Superficial digital flexor (pelvic limb) (right)",
+   "latin": "M. flexor digitorum superficialis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.895,
+    0.759,
+    0.265
+   ],
+   "tris_hi": 404,
+   "tris_lo": 196
+  },
+  {
+   "name": "M_flexor_digitorum_superficialis_L",
+   "layer": "Muscles",
+   "display": "Superficial digital flexor (pelvic limb) (left)",
+   "latin": "M. flexor digitorum superficialis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.179
+   ],
+   "tris_hi": 404,
+   "tris_lo": 196
+  },
+  {
+   "name": "M_flexor_digitorum_profundus_R",
+   "layer": "Muscles",
+   "display": "Deep digital flexor (pelvic limb) (right)",
+   "latin": "M. flexor digitorum profundus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.126,
+    0.105
+   ],
+   "tris_hi": 436,
+   "tris_lo": 212
+  },
+  {
+   "name": "M_flexor_digitorum_profundus_L",
+   "layer": "Muscles",
+   "display": "Deep digital flexor (pelvic limb) (left)",
+   "latin": "M. flexor digitorum profundus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.22,
+    0.105
+   ],
+   "tris_hi": 436,
+   "tris_lo": 212
+  },
+  {
+   "name": "T_flexores_digitorum_pelvini_R",
+   "layer": "Muscles",
+   "display": "Digital flexor tendons, pelvic limb (right)",
+   "latin": "Tendines mm. flexorum digitorum",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.775,
+    0.592,
+    0.225
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "T_flexores_digitorum_pelvini_L",
+   "layer": "Muscles",
+   "display": "Digital flexor tendons, pelvic limb (left)",
+   "latin": "Tendines mm. flexorum digitorum",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.775,
+    0.674,
+    0.225
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "M_tibialis_cranialis_R",
+   "layer": "Muscles",
+   "display": "Cranial tibial (right)",
+   "latin": "M. tibialis cranialis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.315,
+    0.105
+   ],
+   "tris_hi": 420,
+   "tris_lo": 204
+  },
+  {
+   "name": "M_tibialis_cranialis_L",
+   "layer": "Muscles",
+   "display": "Cranial tibial (left)",
+   "latin": "M. tibialis cranialis",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.409,
+    0.105
+   ],
+   "tris_hi": 420,
+   "tris_lo": 204
+  },
+  {
+   "name": "M_extensor_digitorum_longus_R",
+   "layer": "Muscles",
+   "display": "Long digital extensor (right)",
+   "latin": "M. extensor digitorum longus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.504,
+    0.105
+   ],
+   "tris_hi": 420,
+   "tris_lo": 204
+  },
+  {
+   "name": "M_extensor_digitorum_longus_L",
+   "layer": "Muscles",
+   "display": "Long digital extensor (left)",
+   "latin": "M. extensor digitorum longus",
+   "group": "Pelvic limb muscles",
+   "materials": [
+    "muscle"
+   ],
+   "atlas": [
+    0.735,
+    0.599,
+    0.105
+   ],
+   "tris_hi": 420,
+   "tris_lo": 204
+  },
+  {
+   "name": "T_extensor_digitorum_longus_R",
+   "layer": "Muscles",
+   "display": "Tendon of long digital extensor (right)",
+   "latin": "Tendo m. extensoris digitorum longi",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.775,
+    0.757,
+    0.225
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "T_extensor_digitorum_longus_L",
+   "layer": "Muscles",
+   "display": "Tendon of long digital extensor (left)",
+   "latin": "Tendo m. extensoris digitorum longi",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.711,
+    0.775,
+    0.225
+   ],
+   "tris_hi": 278,
+   "tris_lo": 136
+  },
+  {
+   "name": "T_interosseus_pelvini_R",
+   "layer": "Muscles",
+   "display": "Suspensory ligament (interosseus), pelvic limb (right)",
+   "latin": "M. interosseus medius",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.811,
+    0.449,
+    0.349
+   ],
+   "tris_hi": 258,
+   "tris_lo": 126
+  },
+  {
+   "name": "T_interosseus_pelvini_L",
+   "layer": "Muscles",
+   "display": "Suspensory ligament (interosseus), pelvic limb (left)",
+   "latin": "M. interosseus medius",
+   "group": "Tendons",
+   "materials": [
+    "tendon"
+   ],
+   "atlas": [
+    0.811,
+    0.518,
+    0.349
+   ],
+   "tris_hi": 258,
+   "tris_lo": 126
+  },
+  {
+   "name": "Heart",
+   "layer": "Organs",
+   "display": "Heart (about 2.5-3 kg; ribs 3-6)",
+   "latin": "Cor",
+   "group": "Cardiovascular",
+   "materials": [
+    "heart"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.441
+   ],
+   "tris_hi": 5524,
+   "tris_lo": 1842
+  },
+  {
+   "name": "Aorta",
+   "layer": "Organs",
+   "display": "Aorta (arch, thoracic and abdominal)",
+   "latin": "Aorta",
+   "group": "Cardiovascular",
+   "materials": [
+    "artery"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.346
+   ],
+   "tris_hi": 1840,
+   "tris_lo": 612
+  },
+  {
+   "name": "External_iliac_artery_R",
+   "layer": "Organs",
+   "display": "External iliac and femoral artery (right)",
+   "latin": "A. iliaca externa",
+   "group": "Cardiovascular",
+   "materials": [
+    "artery"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.252
+   ],
+   "tris_hi": 490,
+   "tris_lo": 162
+  },
+  {
+   "name": "External_iliac_artery_L",
+   "layer": "Organs",
+   "display": "External iliac and femoral artery (left)",
+   "latin": "A. iliaca externa",
+   "group": "Cardiovascular",
+   "materials": [
+    "artery"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.157
+   ],
+   "tris_hi": 490,
+   "tris_lo": 162
+  },
+  {
+   "name": "Pulmonary_trunk",
+   "layer": "Organs",
+   "display": "Pulmonary trunk",
+   "latin": "Truncus pulmonalis",
+   "group": "Cardiovascular",
+   "materials": [
+    "vein"
+   ],
+   "atlas": [
+    0.735,
+    0.147,
+    0.105
+   ],
+   "tris_hi": 250,
+   "tris_lo": 82
+  },
+  {
+   "name": "Brachiocephalic_trunk",
+   "layer": "Organs",
+   "display": "Brachiocephalic trunk",
+   "latin": "Truncus brachiocephalicus",
+   "group": "Cardiovascular",
+   "materials": [
+    "artery"
+   ],
+   "atlas": [
+    0.735,
+    0.241,
+    0.105
+   ],
+   "tris_hi": 278,
+   "tris_lo": 92
+  },
+  {
+   "name": "Common_carotid_artery_R",
+   "layer": "Organs",
+   "display": "Common carotid artery (right)",
+   "latin": "A. carotis communis",
+   "group": "Cardiovascular",
+   "materials": [
+    "artery"
+   ],
+   "atlas": [
+    0.735,
+    0.336,
+    0.105
+   ],
+   "tris_hi": 490,
+   "tris_lo": 162
+  },
+  {
+   "name": "Common_carotid_artery_L",
+   "layer": "Organs",
+   "display": "Common carotid artery (left)",
+   "latin": "A. carotis communis",
+   "group": "Cardiovascular",
+   "materials": [
+    "artery"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.525
+   ],
+   "tris_hi": 490,
+   "tris_lo": 162
+  },
+  {
+   "name": "External_jugular_vein_R",
+   "layer": "Organs",
+   "display": "External jugular vein (right)",
+   "latin": "V. jugularis externa",
+   "group": "Cardiovascular",
+   "materials": [
+    "vein"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.412
+   ],
+   "tris_hi": 490,
+   "tris_lo": 162
+  },
+  {
+   "name": "External_jugular_vein_L",
+   "layer": "Organs",
+   "display": "External jugular vein (left)",
+   "latin": "V. jugularis externa",
+   "group": "Cardiovascular",
+   "materials": [
+    "vein"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.3
+   ],
+   "tris_hi": 490,
+   "tris_lo": 162
+  },
+  {
+   "name": "Cranial_vena_cava",
+   "layer": "Organs",
+   "display": "Cranial vena cava",
+   "latin": "V. cava cranialis",
+   "group": "Cardiovascular",
+   "materials": [
+    "vein"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.187
+   ],
+   "tris_hi": 220,
+   "tris_lo": 72
+  },
+  {
+   "name": "Caudal_vena_cava",
+   "layer": "Organs",
+   "display": "Caudal vena cava",
+   "latin": "V. cava caudalis",
+   "group": "Cardiovascular",
+   "materials": [
+    "vein"
+   ],
+   "atlas": [
+    0.875,
+    0.175,
+    0.125
+   ],
+   "tris_hi": 920,
+   "tris_lo": 306
+  },
+  {
+   "name": "Lung_R",
+   "layer": "Organs",
+   "display": "Lung (right); not lobated externally in camelids",
+   "latin": "Pulmo dexter",
+   "group": "Respiratory",
+   "materials": [
+    "lung"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.546
+   ],
+   "tris_hi": 5524,
+   "tris_lo": 1842
+  },
+  {
+   "name": "Lung_L",
+   "layer": "Organs",
+   "display": "Lung (left); not lobated externally in camelids",
+   "latin": "Pulmo sinister",
+   "group": "Respiratory",
+   "materials": [
+    "lung"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.452
+   ],
+   "tris_hi": 5524,
+   "tris_lo": 1842
+  },
+  {
+   "name": "Larynx",
+   "layer": "Organs",
+   "display": "Larynx",
+   "latin": "Larynx",
+   "group": "Respiratory",
+   "materials": [
+    "trachea"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.357
+   ],
+   "tris_hi": 1226,
+   "tris_lo": 408
+  },
+  {
+   "name": "Trachea",
+   "layer": "Organs",
+   "display": "Trachea (with cartilage rings)",
+   "latin": "Trachea",
+   "group": "Respiratory",
+   "materials": [
+    "trachea"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.262
+   ],
+   "tris_hi": 5524,
+   "tris_lo": 1842
+  },
+  {
+   "name": "Principal_bronchus_R",
+   "layer": "Organs",
+   "display": "Principal bronchus (right)",
+   "latin": "Bronchus principalis",
+   "group": "Respiratory",
+   "materials": [
+    "trachea"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.168
+   ],
+   "tris_hi": 234,
+   "tris_lo": 78
+  },
+  {
+   "name": "Principal_bronchus_L",
+   "layer": "Organs",
+   "display": "Principal bronchus (left)",
+   "latin": "Bronchus principalis",
+   "group": "Respiratory",
+   "materials": [
+    "trachea"
+   ],
+   "atlas": [
+    0.735,
+    0.136,
+    0.105
+   ],
+   "tris_hi": 234,
+   "tris_lo": 78
+  },
+  {
+   "name": "Tongue",
+   "layer": "Organs",
+   "display": "Tongue",
+   "latin": "Lingua",
+   "group": "Digestive",
+   "materials": [
+    "tongue"
+   ],
+   "atlas": [
+    0.735,
+    0.115,
+    0.105
+   ],
+   "tris_hi": 1840,
+   "tris_lo": 612
+  },
+  {
+   "name": "Dulla",
+   "layer": "Organs",
+   "display": "Dulla, soft-palate diverticulum (male; everted from the mouth in rut)",
+   "latin": "Diverticulum palatinum",
+   "group": "Male reproductive",
+   "materials": [
+    "dulla"
+   ],
+   "atlas": [
+    0.451,
+    0.105,
+    0.735
+   ],
+   "tris_hi": 920,
+   "tris_lo": 306
+  },
+  {
+   "name": "Parotid_gland_R",
+   "layer": "Organs",
+   "display": "Parotid salivary gland (right)",
+   "latin": "Glandula parotis",
+   "group": "Digestive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.21,
+    0.105
+   ],
+   "tris_hi": 382,
+   "tris_lo": 126
+  },
+  {
+   "name": "Parotid_gland_L",
+   "layer": "Organs",
+   "display": "Parotid salivary gland (left)",
+   "latin": "Glandula parotis",
+   "group": "Digestive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.304,
+    0.105
+   ],
+   "tris_hi": 382,
+   "tris_lo": 126
+  },
+  {
+   "name": "Mandibular_gland_R",
+   "layer": "Organs",
+   "display": "Mandibular salivary gland (right)",
+   "latin": "Glandula mandibularis",
+   "group": "Digestive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.399,
+    0.105
+   ],
+   "tris_hi": 382,
+   "tris_lo": 126
+  },
+  {
+   "name": "Mandibular_gland_L",
+   "layer": "Organs",
+   "display": "Mandibular salivary gland (left)",
+   "latin": "Glandula mandibularis",
+   "group": "Digestive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.493,
+    0.105
+   ],
+   "tris_hi": 382,
+   "tris_lo": 126
+  },
+  {
+   "name": "Esophagus",
+   "layer": "Organs",
+   "display": "Esophagus",
+   "latin": "Oesophagus",
+   "group": "Digestive",
+   "materials": [
+    "esophagus"
+   ],
+   "atlas": [
+    0.735,
+    0.588,
+    0.105
+   ],
+   "tris_hi": 1840,
+   "tris_lo": 612
+  },
+  {
+   "name": "Stomach_C1",
+   "layer": "Organs",
+   "display": "Stomach compartment 1 (C1), with glandular saccules",
+   "latin": "Compartimentum 1 (C1)",
+   "group": "Digestive",
+   "materials": [
+    "stomach"
+   ],
+   "atlas": [
+    0.735,
+    0.682,
+    0.105
+   ],
+   "tris_hi": 6138,
+   "tris_lo": 2046
+  },
+  {
+   "name": "Stomach_C2",
+   "layer": "Organs",
+   "display": "Stomach compartment 2 (C2)",
+   "latin": "Compartimentum 2 (C2)",
+   "group": "Digestive",
+   "materials": [
+    "stomach"
+   ],
+   "atlas": [
+    0.875,
+    0.138,
+    0.125
+   ],
+   "tris_hi": 2454,
+   "tris_lo": 818
+  },
+  {
+   "name": "Stomach_C3",
+   "layer": "Organs",
+   "display": "Stomach compartment 3 (C3), tubular, with terminal part",
+   "latin": "Compartimentum 3 (C3)",
+   "group": "Digestive",
+   "materials": [
+    "stomach"
+   ],
+   "atlas": [
+    0.875,
+    0.25,
+    0.125
+   ],
+   "tris_hi": 3068,
+   "tris_lo": 1022
+  },
+  {
+   "name": "Duodenum",
+   "layer": "Organs",
+   "display": "Duodenum",
+   "latin": "Duodenum",
+   "group": "Digestive",
+   "materials": [
+    "intestine"
+   ],
+   "atlas": [
+    0.875,
+    0.362,
+    0.125
+   ],
+   "tris_hi": 1534,
+   "tris_lo": 510
+  },
+  {
+   "name": "Jejunum_ileum",
+   "layer": "Organs",
+   "display": "Jejunum and ileum (small intestine)",
+   "latin": "Jejunum et ileum",
+   "group": "Digestive",
+   "materials": [
+    "intestine"
+   ],
+   "atlas": [
+    0.875,
+    0.475,
+    0.125
+   ],
+   "tris_hi": 5524,
+   "tris_lo": 1842
+  },
+  {
+   "name": "Cecum",
+   "layer": "Organs",
+   "display": "Cecum",
+   "latin": "Caecum",
+   "group": "Digestive",
+   "materials": [
+    "intestine"
+   ],
+   "atlas": [
+    0.875,
+    0.588,
+    0.125
+   ],
+   "tris_hi": 920,
+   "tris_lo": 306
+  },
+  {
+   "name": "Spiral_colon",
+   "layer": "Organs",
+   "display": "Ascending colon (spiral loop)",
+   "latin": "Colon ascendens, ansa spiralis",
+   "group": "Digestive",
+   "materials": [
+    "intestine"
+   ],
+   "atlas": [
+    0.875,
+    0.7,
+    0.125
+   ],
+   "tris_hi": 3682,
+   "tris_lo": 1228
+  },
+  {
+   "name": "Descending_colon_rectum",
+   "layer": "Organs",
+   "display": "Descending colon, rectum and anus",
+   "latin": "Colon descendens et rectum",
+   "group": "Digestive",
+   "materials": [
+    "intestine"
+   ],
+   "atlas": [
+    0.875,
+    0.812,
+    0.125
+   ],
+   "tris_hi": 1192,
+   "tris_lo": 396
+  },
+  {
+   "name": "Liver",
+   "layer": "Organs",
+   "display": "Liver (no gall bladder in camelids)",
+   "latin": "Hepar",
+   "group": "Digestive",
+   "materials": [
+    "liver"
+   ],
+   "atlas": [
+    0.895,
+    0.275,
+    0.265
+   ],
+   "tris_hi": 5524,
+   "tris_lo": 1842
+  },
+  {
+   "name": "Spleen",
+   "layer": "Organs",
+   "display": "Spleen (sickle-shaped)",
+   "latin": "Lien",
+   "group": "Lymphatic",
+   "materials": [
+    "spleen"
+   ],
+   "atlas": [
+    0.294,
+    0.105,
+    0.735
+   ],
+   "tris_hi": 1534,
+   "tris_lo": 510
+  },
+  {
+   "name": "Pancreas",
+   "layer": "Organs",
+   "display": "Pancreas",
+   "latin": "Pancreas",
+   "group": "Digestive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.895,
+    0.37,
+    0.265
+   ],
+   "tris_hi": 920,
+   "tris_lo": 306
+  },
+  {
+   "name": "Kidney_R",
+   "layer": "Organs",
+   "display": "Kidney (right)",
+   "latin": "Ren",
+   "group": "Urinary",
+   "materials": [
+    "kidney"
+   ],
+   "atlas": [
+    0.735,
+    0.346,
+    0.105
+   ],
+   "tris_hi": 1840,
+   "tris_lo": 612
+  },
+  {
+   "name": "Ureter_R",
+   "layer": "Organs",
+   "display": "Ureter (right)",
+   "latin": "Ureter",
+   "group": "Urinary",
+   "materials": [
+    "bladder"
+   ],
+   "atlas": [
+    0.735,
+    0.441,
+    0.105
+   ],
+   "tris_hi": 306,
+   "tris_lo": 102
+  },
+  {
+   "name": "Kidney_L",
+   "layer": "Organs",
+   "display": "Kidney (left)",
+   "latin": "Ren",
+   "group": "Urinary",
+   "materials": [
+    "kidney"
+   ],
+   "atlas": [
+    0.735,
+    0.535,
+    0.105
+   ],
+   "tris_hi": 1840,
+   "tris_lo": 612
+  },
+  {
+   "name": "Ureter_L",
+   "layer": "Organs",
+   "display": "Ureter (left)",
+   "latin": "Ureter",
+   "group": "Urinary",
+   "materials": [
+    "bladder"
+   ],
+   "atlas": [
+    0.735,
+    0.63,
+    0.105
+   ],
+   "tris_hi": 304,
+   "tris_lo": 100
+  },
+  {
+   "name": "Urinary_bladder",
+   "layer": "Organs",
+   "display": "Urinary bladder",
+   "latin": "Vesica urinaria",
+   "group": "Urinary",
+   "materials": [
+    "bladder"
+   ],
+   "atlas": [
+    0.735,
+    0.724,
+    0.105
+   ],
+   "tris_hi": 514,
+   "tris_lo": 170
+  },
+  {
+   "name": "Urethra_pelvic",
+   "layer": "Organs",
+   "display": "Urethra, pelvic part",
+   "latin": "Urethra pars pelvina",
+   "group": "Urinary",
+   "materials": [
+    "bladder"
+   ],
+   "atlas": [
+    0.651,
+    0.735,
+    0.105
+   ],
+   "tris_hi": 274,
+   "tris_lo": 90
+  },
+  {
+   "name": "Testis_R",
+   "layer": "Organs",
+   "display": "Testis (right), in the perineal scrotum",
+   "latin": "Testis",
+   "group": "Male reproductive",
+   "materials": [
+    "testis"
+   ],
+   "atlas": [
+    0.546,
+    0.105,
+    0.735
+   ],
+   "tris_hi": 514,
+   "tris_lo": 170
+  },
+  {
+   "name": "Epididymis_R",
+   "layer": "Organs",
+   "display": "Epididymis (right)",
+   "latin": "Epididymis",
+   "group": "Male reproductive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.64,
+    0.105,
+    0.735
+   ],
+   "tris_hi": 146,
+   "tris_lo": 48
+  },
+  {
+   "name": "Ductus_deferens_R",
+   "layer": "Organs",
+   "display": "Ductus deferens and spermatic cord (right)",
+   "latin": "Ductus deferens",
+   "group": "Male reproductive",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.735
+   ],
+   "tris_hi": 470,
+   "tris_lo": 156
+  },
+  {
+   "name": "Bulbourethral_gland_R",
+   "layer": "Organs",
+   "display": "Bulbourethral gland (right)",
+   "latin": "Glandula bulbourethralis",
+   "group": "Male reproductive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.641
+   ],
+   "tris_hi": 120,
+   "tris_lo": 48
+  },
+  {
+   "name": "Testis_L",
+   "layer": "Organs",
+   "display": "Testis (left), in the perineal scrotum",
+   "latin": "Testis",
+   "group": "Male reproductive",
+   "materials": [
+    "testis"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.546
+   ],
+   "tris_hi": 514,
+   "tris_lo": 170
+  },
+  {
+   "name": "Epididymis_L",
+   "layer": "Organs",
+   "display": "Epididymis (left)",
+   "latin": "Epididymis",
+   "group": "Male reproductive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.452
+   ],
+   "tris_hi": 146,
+   "tris_lo": 48
+  },
+  {
+   "name": "Ductus_deferens_L",
+   "layer": "Organs",
+   "display": "Ductus deferens and spermatic cord (left)",
+   "latin": "Ductus deferens",
+   "group": "Male reproductive",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.537,
+    0.125,
+    0.875
+   ],
+   "tris_hi": 470,
+   "tris_lo": 156
+  },
+  {
+   "name": "Bulbourethral_gland_L",
+   "layer": "Organs",
+   "display": "Bulbourethral gland (left)",
+   "latin": "Glandula bulbourethralis",
+   "group": "Male reproductive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.65,
+    0.125,
+    0.875
+   ],
+   "tris_hi": 120,
+   "tris_lo": 48
+  },
+  {
+   "name": "Prostate",
+   "layer": "Organs",
+   "display": "Prostate",
+   "latin": "Prostata",
+   "group": "Male reproductive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.762,
+    0.125,
+    0.875
+   ],
+   "tris_hi": 220,
+   "tris_lo": 72
+  },
+  {
+   "name": "Penis",
+   "layer": "Organs",
+   "display": "Penis, with prescrotal sigmoid flexure (free part in a caudally directed prepuce)",
+   "latin": "Penis",
+   "group": "Male reproductive",
+   "materials": [
+    "penis"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.875
+   ],
+   "tris_hi": 1414,
+   "tris_lo": 470
+  },
+  {
+   "name": "Crus_penis_R",
+   "layer": "Organs",
+   "display": "Crus of the penis (right)",
+   "latin": "Crus penis",
+   "group": "Male reproductive",
+   "materials": [
+    "penis"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.763
+   ],
+   "tris_hi": 146,
+   "tris_lo": 48
+  },
+  {
+   "name": "Crus_penis_L",
+   "layer": "Organs",
+   "display": "Crus of the penis (left)",
+   "latin": "Crus penis",
+   "group": "Male reproductive",
+   "materials": [
+    "penis"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.65
+   ],
+   "tris_hi": 146,
+   "tris_lo": 48
+  },
+  {
+   "name": "Poll_gland_R",
+   "layer": "Organs",
+   "display": "Poll (occipital) gland (right); active in rut",
+   "latin": "Glandula occipitalis",
+   "group": "Male reproductive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.875,
+    0.125,
+    0.538
+   ],
+   "tris_hi": 176,
+   "tris_lo": 58
+  },
+  {
+   "name": "Poll_gland_L",
+   "layer": "Organs",
+   "display": "Poll (occipital) gland (left); active in rut",
+   "latin": "Glandula occipitalis",
+   "group": "Male reproductive",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.611,
+    0.265,
+    0.895
+   ],
+   "tris_hi": 176,
+   "tris_lo": 58
+  },
+  {
+   "name": "Brain",
+   "layer": "Organs",
+   "display": "Brain",
+   "latin": "Encephalon",
+   "group": "Nervous",
+   "materials": [
+    "brain"
+   ],
+   "atlas": [
+    0.735,
+    0.399,
+    0.105
+   ],
+   "tris_hi": 4910,
+   "tris_lo": 1638
+  },
+  {
+   "name": "Spinal_cord",
+   "layer": "Organs",
+   "display": "Spinal cord",
+   "latin": "Medulla spinalis",
+   "group": "Nervous",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.735,
+    0.493,
+    0.105
+   ],
+   "tris_hi": 1840,
+   "tris_lo": 612
+  },
+  {
+   "name": "Sciatic_nerve_R",
+   "layer": "Organs",
+   "display": "Sciatic nerve (right)",
+   "latin": "N. ischiadicus",
+   "group": "Nervous",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.735,
+    0.588,
+    0.105
+   ],
+   "tris_hi": 428,
+   "tris_lo": 142
+  },
+  {
+   "name": "Sciatic_nerve_L",
+   "layer": "Organs",
+   "display": "Sciatic nerve (left)",
+   "latin": "N. ischiadicus",
+   "group": "Nervous",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.735,
+    0.682,
+    0.105
+   ],
+   "tris_hi": 428,
+   "tris_lo": 142
+  },
+  {
+   "name": "Brachial_plexus_radial_nerve_R",
+   "layer": "Organs",
+   "display": "Brachial plexus and radial nerve (right)",
+   "latin": "Plexus brachialis, N. radialis",
+   "group": "Nervous",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.693,
+    0.735,
+    0.105
+   ],
+   "tris_hi": 428,
+   "tris_lo": 142
+  },
+  {
+   "name": "Brachial_plexus_radial_nerve_L",
+   "layer": "Organs",
+   "display": "Brachial plexus and radial nerve (left)",
+   "latin": "Plexus brachialis, N. radialis",
+   "group": "Nervous",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.598,
+    0.735,
+    0.105
+   ],
+   "tris_hi": 428,
+   "tris_lo": 142
+  },
+  {
+   "name": "Vagus_nerve_R",
+   "layer": "Organs",
+   "display": "Vagus nerve (right)",
+   "latin": "N. vagus",
+   "group": "Nervous",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.504,
+    0.735,
+    0.105
+   ],
+   "tris_hi": 306,
+   "tris_lo": 102
+  },
+  {
+   "name": "Vagus_nerve_L",
+   "layer": "Organs",
+   "display": "Vagus nerve (left)",
+   "latin": "N. vagus",
+   "group": "Nervous",
+   "materials": [
+    "nerve"
+   ],
+   "atlas": [
+    0.875,
+    0.475,
+    0.125
+   ],
+   "tris_hi": 306,
+   "tris_lo": 102
+  },
+  {
+   "name": "Thyroid_lobe_R",
+   "layer": "Organs",
+   "display": "Thyroid gland, lobe (right)",
+   "latin": "Glandula thyroidea",
+   "group": "Endocrine",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.388
+   ],
+   "tris_hi": 306,
+   "tris_lo": 102
+  },
+  {
+   "name": "Thyroid_lobe_L",
+   "layer": "Organs",
+   "display": "Thyroid gland, lobe (left)",
+   "latin": "Glandula thyroidea",
+   "group": "Endocrine",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.294
+   ],
+   "tris_hi": 306,
+   "tris_lo": 102
+  },
+  {
+   "name": "Adrenal_gland_R",
+   "layer": "Organs",
+   "display": "Adrenal gland (right)",
+   "latin": "Glandula adrenalis",
+   "group": "Endocrine",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.2
+   ],
+   "tris_hi": 244,
+   "tris_lo": 80
+  },
+  {
+   "name": "Adrenal_gland_L",
+   "layer": "Organs",
+   "display": "Adrenal gland (left)",
+   "latin": "Glandula adrenalis",
+   "group": "Endocrine",
+   "materials": [
+    "gland"
+   ],
+   "atlas": [
+    0.735,
+    0.105,
+    0.105
+   ],
+   "tris_hi": 244,
+   "tris_lo": 80
+  },
+  {
+   "name": "Skin",
+   "layer": "Skin",
+   "display": "Skin, with hump, callosities and foot pads",
+   "latin": "Integumentum commune",
+   "group": "Integument",
+   "materials": [
+    "skin",
+    "callus",
+    "pad",
+    "lip",
+    "eye"
+   ],
+   "atlas": [
+    0.735,
+    0.136,
+    0.105
+   ],
+   "tris_hi": 57504,
+   "tris_lo": 21086
+  },
+  {
+   "name": "Nail_fore_digitIII_R",
+   "layer": "Skin",
+   "display": "Nail, digit III, fore limb (right)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Nail_fore_digitIII_L",
+   "layer": "Skin",
+   "display": "Nail, digit III, fore limb (left)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Nail_fore_digitIV_R",
+   "layer": "Skin",
+   "display": "Nail, digit IV, fore limb (right)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Nail_fore_digitIV_L",
+   "layer": "Skin",
+   "display": "Nail, digit IV, fore limb (left)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Nail_hind_digitIII_R",
+   "layer": "Skin",
+   "display": "Nail, digit III, hind limb (right)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Nail_hind_digitIII_L",
+   "layer": "Skin",
+   "display": "Nail, digit III, hind limb (left)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Nail_hind_digitIV_R",
+   "layer": "Skin",
+   "display": "Nail, digit IV, hind limb (right)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Nail_hind_digitIV_L",
+   "layer": "Skin",
+   "display": "Nail, digit IV, hind limb (left)",
+   "latin": "Unguicula",
+   "group": "Integument",
+   "materials": [
+    "nail"
+   ],
+   "atlas": [
+    0.12,
+    0.11,
+    0.1
+   ],
+   "tris_hi": 184,
+   "tris_lo": 66
+  },
+  {
+   "name": "Ear_R",
+   "layer": "Skin",
+   "display": "Ear (right)",
+   "latin": "Auricula",
+   "group": "Integument",
+   "materials": [
+    "skin"
+   ],
+   "atlas": [
+    0.875,
+    0.387,
+    0.125
+   ],
+   "tris_hi": 510,
+   "tris_lo": 186
+  },
+  {
+   "name": "Ear_L",
+   "layer": "Skin",
+   "display": "Ear (left)",
+   "latin": "Auricula",
+   "group": "Integument",
+   "materials": [
+    "skin"
+   ],
+   "atlas": [
+    0.875,
+    0.5,
+    0.125
+   ],
+   "tris_hi": 510,
+   "tris_lo": 186
+  },
+  {
+   "name": "Eye_R",
+   "layer": "Organs",
+   "display": "Eye (right)",
+   "latin": "Oculus",
+   "group": "Special senses",
+   "materials": [
+    "eye"
+   ],
+   "atlas": [
+    0.1,
+    0.07,
+    0.05
+   ],
+   "tris_hi": 514,
+   "tris_lo": 170
+  },
+  {
+   "name": "Eye_L",
+   "layer": "Organs",
+   "display": "Eye (left)",
+   "latin": "Oculus",
+   "group": "Special senses",
+   "materials": [
+    "eye"
+   ],
+   "atlas": [
+    0.1,
+    0.07,
+    0.05
+   ],
+   "tris_hi": 514,
+   "tris_lo": 170
+  }
+ ]
+}
